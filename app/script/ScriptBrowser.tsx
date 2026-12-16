@@ -774,7 +774,7 @@ function ScriptBrowserContent() {
   }, [searchScope, selectedRoute, scriptId, showTodokanai]);
 
   useEffect(() => {
-    if (!index || todokanaiErrorIndex) return;
+    if (!index?.comparison || todokanaiErrorIndex) return;
 
     const controller = new AbortController();
     fetch("../todokanai-errors/index.json", { signal: controller.signal })
@@ -1439,7 +1439,7 @@ function ScriptBrowserContent() {
               setCorpusLimit(CORPUS_BATCH_SIZE);
             }}
           />
-          <span>Display Todokanai TL for comparison</span>
+          <span>Compare with Todokanai TL</span>
           <small aria-live="polite">{comparisonStatus}</small>
         </label> : null}
         {showTodokanai ? (
@@ -1459,7 +1459,7 @@ function ScriptBrowserContent() {
                   setShowTodokanaiErrors(nextShowErrors);
                 }}
               />
-              <span>Display Todokanai TL errors</span>
+              <span>Show errors</span>
             </label>
             <small className="comparison-errors-status" aria-live="polite">
               {editorialStatus}

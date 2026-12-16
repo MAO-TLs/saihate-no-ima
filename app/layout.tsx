@@ -3,6 +3,7 @@ import "./wordmark.css";
 import { SITE_BASE_PATH } from "../site-target.mjs";
 import "./globals.css";
 import "./theme.css";
+import "./publication-v2.css";
 export const metadata: Metadata = {
   title: "Saihate no Ima | MAO",
   description: "The MAO English translation of Saihate no Ima, with the full bilingual script reader.",

@@ -48,18 +48,15 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="https://github.com/MAO-TLs/saihate-no-ima/releases/download/v1.1.12/saihate-no-ima-v1.1.12.zip">
-                Download complete release
+                Download English patch
                 <span aria-hidden="true">↓</span>
               </a>
               <a className="button button-secondary" href="./script/">
-                Script
+                Read script
                 <span aria-hidden="true">→</span>
               </a>
             </div>
-            <p className="compatibility">
-              20.3 MB · <a href="https://github.com/MAO-TLs/saihate-no-ima/releases/tag/v1.1.12">Release notes</a>
-              {" · Patch version v1.1.12 · Windows + Wine · Japanese COMPLETE edition required · "}<a href="#install">Installation instructions</a>
-            </p>
+            <p className="compatibility">Japanese COMPLETE edition required · Windows + Wine · 20.3 MB · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/saihate-no-ima/releases/tag/v1.1.12">Release notes</a></p>
           </div>
 
           <div aria-hidden="true" />
@@ -69,16 +66,16 @@ export default function Home() {
       <section className="release-strip" aria-label="Release information">
         <div className="shell release-grid">
           <div>
-            <span className="release-label">Version</span>
+            <span className="release-label">Patch version</span>
             <strong>v1.1.12</strong>
           </div>
           <div>
-            <span className="release-label">Script coverage</span>
+            <span className="release-label">Coverage</span>
             <strong>Main game</strong>
           </div>
           <div>
-            <span className="release-label">Passages</span>
-            <strong>{countLabel(index.totalLines, "passage")}</strong>
+            <span className="release-label">Reader passages</span>
+            <strong>{index.totalLines.toLocaleString("en-US")}</strong>
           </div>
           <div>
             <span className="release-label">Status</span>
@@ -171,6 +168,7 @@ export default function Home() {
             <dd><a href="https://github.com/MAO-TLs/saihate-no-ima/pull/34">desidia-cyber</a></dd>
           </div>
         </dl>
+        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
       </section>
 
       <SiteFooter />

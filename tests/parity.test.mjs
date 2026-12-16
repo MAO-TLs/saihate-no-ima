@@ -19,7 +19,7 @@ test('canonical MAO publication and reader styles are frozen byte-identical copi
 });
 test('public release copy, repository links and credits are correct',()=>{
  const page=read('app/page.tsx');
- assert.match(page, /<span className="release-label">Version<\/span>\s*<strong>v\d+\.\d+\.\d+<\/strong>/);
+ assert.match(page, /<span className="release-label">Patch version<\/span>\s*<strong>v\d+\.\d+\.\d+<\/strong>/);
  for(const s of ['SAIHATE','NO&nbsp;IMA','Project Lead','GPT-6 Astra','gambs','v1.1.12/saihate-no-ima-v1.1.12.zip']) assert.ok(page.includes(s));
  assert.doesNotMatch(page,/Private preview|Unreleased|in preparation/);
  assert.match(read('app/layout.tsx'),/index: true, follow: true/);
@@ -41,11 +41,11 @@ test('read-online description retains the shared heading typography with a sibli
  assert.match(section,/<div className="section-heading">[\s\S]*?<h2>Browse the complete script<\/h2>[\s\S]*?<p>[\s\S]*?<\/p>\s*<\/div>\s*<a className="text-link" href="\.\/script\/">/);
  assert.doesNotMatch(section,/chapter-grid|chapter-card/);
 });
-test('download metadata follows the WA2 size, notes, version and compatibility layout',()=>{
+test('download metadata follows the WA2 edition, platform, size and link layout',()=>{
  const page=read('app/page.tsx');
- assert.match(page,/Download complete release/);
- assert.match(page,/\d+\.\d MB · <a href="https:\/\/github.com\/MAO-TLs\/saihate-no-ima\/releases\/tag\/v1\.1\.12">Release notes<\/a>/);
- assert.match(page,/Patch version v1\.1\.12 · Windows \+ Wine · Japanese COMPLETE edition required/);
+ assert.match(page,/Download English patch/);
+ assert.match(page,/\d+\.\d MB · <a href="#install">Installation instructions<\/a> · <a href="https:\/\/github.com\/MAO-TLs\/saihate-no-ima\/releases\/tag\/v1\.1\.12">Release notes<\/a>/);
+ assert.match(page,/Japanese COMPLETE edition required · Windows \+ Wine/);
 });
 test('reader hides internal categories and implementation warnings without removing image destinations',()=>{
  const browser=read('app/script/ScriptBrowser.tsx');
