@@ -20,7 +20,7 @@ test('canonical MAO publication and reader styles are frozen byte-identical copi
 test('public release copy, repository links and credits are correct',()=>{
  const page=read('app/page.tsx');
  assert.match(page, /<span className="release-label">Patch version<\/span>\s*<strong>v\d+\.\d+\.\d+<\/strong>/);
- for(const s of ['SAIHATE','NO&nbsp;IMA','Project Lead','GPT-6 Astra','gambs','v1.1.12/saihate-no-ima-v1.1.12.zip']) assert.ok(page.includes(s));
+ for(const s of ['SAIHATE','NO&nbsp;IMA','Project Lead','GPT-6 Astra','The People','v1.1.12/saihate-no-ima-v1.1.12.zip']) assert.ok(page.includes(s));
  assert.doesNotMatch(page,/Private preview|Unreleased|in preparation/);
  assert.match(read('app/layout.tsx'),/index: true, follow: true/);
  assert.match(read('app/SiteNav.tsx'),/github.com\/MAO-TLs\/saihate-no-ima/);

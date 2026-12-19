@@ -128,7 +128,7 @@ Download: https://github.com/MAO-TLs/saihate-no-ima/releases/download/v1.1.9/sai
 
 Requires a legally obtained Japanese copy of **Saihate no Ima COMPLETE** (Farthest2015). Follow the patch archive's bundled README. The Windows script installer is `Install.cmd` and requires Python 3.10+. Optional movie-subtitle installation requires external FFmpeg; see the bundled instructions.
 
-Credits: Project Lead — MAO; Translator — GPT-6 Astra; Special Thanks — gambs.
+Credits: Project Lead — MAO; Translator — GPT-6 Astra; Special Thanks — The People.
 
 ## Version 1.1.9 — Text corrections
 

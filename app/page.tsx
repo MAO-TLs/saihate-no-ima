@@ -161,7 +161,7 @@ export default function Home() {
           </div>
           <div>
             <dt>Special Thanks</dt>
-            <dd>gambs</dd>
+            <dd>The People</dd>
           </div>
           <div>
             <dt>Movie Playback Fix</dt>
