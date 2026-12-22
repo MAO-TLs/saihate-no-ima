@@ -168,7 +168,7 @@ export default function Home() {
             <dd><a href="https://github.com/MAO-TLs/saihate-no-ima/pull/34">desidia-cyber</a></dd>
           </div>
         </dl>
-        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
+        <p className="report-link">Found a problem? <a href="mailto:maotranslations@gmail.com">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
       </section>
 
       <SiteFooter />
