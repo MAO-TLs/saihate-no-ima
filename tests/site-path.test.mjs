@@ -28,7 +28,7 @@ test('every primary and alternative bilingual hover destination round-trips unde
       }
     }
   }
-  assert.equal(count, 425, 'deduplicated primary/alternative rendered targets across both languages');
+  assert.equal(count, 426, 'deduplicated primary/alternative rendered targets across both languages');
 });
 test('preview images, chapter data, and navigation remain within the repository mount', () => {
   for (const entry of Object.values(preview.entries)) for (const row of entry.lines) for (const image of row.images ?? []) {

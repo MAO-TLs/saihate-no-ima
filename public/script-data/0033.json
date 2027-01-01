@@ -33,7 +33,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　本日、忍は施設に顔を出すよう命じられている。\n　与えられた仕事のはかどりは、順調とは言えない。",
-      "english": "Today, Shinobu had orders to report to the facility. The work he had been assigned was not exactly progressing smoothly.",
+      "english": "Shinobu had orders to report to the facility today. His assignment wasn’t exactly going well.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが同居している千鳥は、そのことで忍を責める\n様子はない。",
-      "english": "Yet Chidori, who lived with him, showed no sign of blaming Shinobu for it.",
+      "english": "Chidori lived with him, but she showed no inclination to take him to task for it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　食料は業者が郵送してくるのを受け取るだけであ\nり、生活費の支払い等も施設側が手配している。\n　自宅の管理もまた忍の分担となる。",
-      "english": "Their food was delivered by a supplier, while the facility arranged payment of the household expenses and the like. Looking after the house was Shinobu's responsibility as well.",
+      "english": "A supplier sent food by mail. All he had to do was take delivery. The facility saw to the household bills. Management of the house itself fell to Shinobu.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　つきあいで、そういったわずかな小銭が必要にな\nることもある。",
-      "english": "Keeping up with other children might also require a little pocket change.",
+      "english": "Social obligations could call for a little spare change, too.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　誰かと話を会わせるために玩具を要することもあ\nるだろう。",
-      "english": "Sometimes he might need a toy just to have something to talk about with others.",
+      "english": "He might need a toy just to hold up his end of a conversation.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,13 +110,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　円滑に任務を遂行するため、裁量活動資金が毎月\n口座に振り込まれているが、使用したことは一度も\nない。",
-      "english": "To ensure his mission went smoothly, discretionary activity funds were deposited into his account each month, but he had never spent any of them.",
+      "english": "To facilitate the execution of his mission, discretionary activity funds went into his account every month. He’d never spent a single yen.",
       "hyperlinks": [
         {
-          "start": 37,
-          "end": 65,
+          "start": 44,
+          "end": 72,
           "targetRef": "saihate:hyperlinks:0053:000009",
-          "preview": "9,750 yen per month. A sum meticulously calculated by the person in charge so it would not look susp"
+          "preview": "9,750 yen a month. Whoever was in charge calculated the sum precisely so it wouldn’t be high enough to arouse suspicion."
         }
       ],
       "japaneseHyperlinks": [
@@ -124,7 +124,7 @@
           "start": 14,
           "end": 20,
           "targetRef": "saihate:hyperlinks:0053:000009",
-          "preview": "9,750 yen per month. A sum meticulously calculated by the person in charge so it would not look susp"
+          "preview": "9,750 yen a month. Whoever was in charge calculated the sum precisely so it wouldn’t be high enough to arouse suspicion."
         }
       ]
     },
@@ -135,7 +135,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　今日の出頭で、口頭による進捗確認がされること\nは充分に考えられた。",
-      "english": "Today's summons might very well include an oral progress review.",
+      "english": "There was every chance he’d be asked for a verbal progress report when he appeared today.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -157,7 +157,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　自らの有用性を示せないことは、冷たい組織に属\nしている者にとって苦痛である。",
-      "english": "For anyone who belonged to a cold organization, failing to prove useful was painful.",
+      "english": "It hurt to belong to an organization so cold and be unable to prove your usefulness.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -234,7 +234,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　これほど心を殺しても、生きるのは苦しい。\n　もっと冷徹なものにならないといけないのか？",
-      "english": "No matter how much he deadened his heart, living still hurt. Did he need to become colder still?",
+      "english": "He’d deadened his heart this much and it still hurt to live. Did he have to turn into something colder still?",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -245,7 +245,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが心を殺せば判断が成らない。\n　力だけを増幅するならいくらでもできるのだ。",
-      "english": "But if he killed his heart, he could no longer make judgments. If power alone were all that mattered, he could amplify it endlessly.",
+      "english": "But deaden his heart altogether and he’d lose his judgment. If all he needed was power, he could amplify that as much as he pleased.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -256,7 +256,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが人間性は失われていく。\n　いや……加速された果てに、肥大化した力は備わる。",
-      "english": "But his humanity would be lost. No… what waited at the end of that acceleration was power, swollen out of all proportion.",
+      "english": "But his humanity would be lost. No... what waited at the end of that acceleration was power, swollen out of all proportion.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -278,7 +278,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　今あるものをうまく使わねばならない。\n　感情や判断も必要になってくる。\n　楽で安易な手段などないのだ。",
-      "english": "He had to use what he already possessed with care. Emotion and judgment would both be necessary. There was no easy way out.",
+      "english": "He’d have to make good use of what he had. That would take feeling as well as judgment. There was no easy way.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -289,7 +289,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　たまに、ごくたまに、全て投げ出したいと思うこ\nとがある。",
-      "english": "Sometimes—only very rarely—he wanted to throw everything away.",
+      "english": "Once in a while, a very great while, he wanted to throw it all away.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -300,7 +300,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そのような感情は危険であるため、忍は苦労して\n打ち消さなければならない。",
-      "english": "Such feelings were dangerous, and Shinobu had to work hard to extinguish them.",
+      "english": "A dangerous feeling. It took a real effort to stamp it out.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -333,7 +333,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　焦りに呑まれてしまわないよう、忍は自戒する。\n　だが……ヒトの心は果てしなく遠い。",
-      "english": "Shinobu warned himself not to let impatience swallow him. And yet… the human heart remained impossibly far away.",
+      "english": "Don’t let impatience get the better of you, Shinobu warned himself. But... the human heart was so very far away.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -366,7 +366,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　頭蓋の奥がしくと軋んだ。\n　頭痛の兆候を気取り、忍は憂鬱な気分になる。",
-      "english": "Something creaked deep inside his skull. Sensing the onset of a headache, Shinobu's mood darkened.",
+      "english": "A faint, painful creak deep in his skull. The first sign of a headache. His spirits sank.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -388,7 +388,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……！？」",
-      "english": "“…?!”",
+      "english": "“...?!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -410,7 +410,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　咄嗟に、反応しすぎてしまわないよう注意する必\n要がある。",
-      "english": "In that instant, he had to be careful not to overreact.",
+      "english": "He had to be careful not to overreact on instinct.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -421,7 +421,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　普通、子供は緊急時に対応できない。\n　すれば、場合によっては怪しまれるだろう。\n　直感力に秀でた人間はいくらでもある。",
-      "english": "Ordinary children could not respond to an emergency. If he did, he might look suspicious. Plenty of people had sharp instincts.",
+      "english": "Ordinary children didn’t know what to do in an emergency. Knowing might arouse suspicion. There were plenty of people with sharp instincts.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -443,7 +443,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -454,7 +454,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -465,7 +465,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　数メートルの距離に立つのは紅緒あずさだ。\n　非監視対象。\n　貴宮家の隣家の娘。",
-      "english": "Azusa Benio stood several yards away. Not under surveillance. The Atemiyas' next-door neighbor.",
+      "english": "Azusa Benio stood a few meters away. Not a surveillance target. The girl who lived next door to the Atemiyas.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -476,7 +476,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　……草原で、暴行されていた娘。\n　忍はなりゆきで助けた。",
-      "english": "…The girl who had been assaulted in the meadow. Shinobu had helped her almost by accident.",
+      "english": "...The girl who had been assaulted in the meadow. Shinobu had helped her almost by accident.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -498,7 +498,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　助けた時点で、彼女が隣人だとは知らなかった。\n　回避不能の事態といえる。",
-      "english": "When he helped her, he had not known she was his neighbor. That made the present encounter unavoidable.",
+      "english": "He hadn’t known she lived next door when he helped her. This encounter could therefore be classed as unavoidable.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -520,7 +520,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　監視対象外……つまりＵＳＥＲではない。\n　現象力を持たない常人類。",
-      "english": "Not under surveillance… in other words, not a USER. An ordinary human with no phenomenal power.",
+      "english": "Not under surveillance... in other words, not a USER. An ordinary human with no phenomenal power.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -575,7 +575,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　二人は黙して見つめ合う。\n　得体の知れない緊張が伝搬してくる。",
-      "english": "The two stared at each other in silence. An inscrutable tension traveled between them.",
+      "english": "They stared at each other in silence. A tension he couldn’t identify was spreading from her to him.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -597,7 +597,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　自分が今、何に巻き込まれようとしているのか判\n断できない。",
-      "english": "He could not tell what he was about to be caught up in.",
+      "english": "He had no way of telling what he was about to get dragged into.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -630,7 +630,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　肌の感覚だ。忍の理解には遠い。\n　ゆえに言葉を選べない。\n　あずさもまた、何も言わない。",
-      "english": "It was something you felt in your skin, far beyond Shinobu’s understanding. And so he could find no words. Azusa said nothing either.",
+      "english": "You had to have a feel for these things. Shinobu didn’t come close. He couldn’t find the words, and Azusa said nothing either.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -663,7 +663,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「な、なにだまってんだよ」",
-      "english": "“W-why aren't you saying anything?”",
+      "english": "“W-what’re you so quiet for?!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -685,7 +685,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍の方は対応を決めかねて、温度のない視線を向\nけている。",
-      "english": "Shinobu had yet to decide how to respond. He merely watched her with a gaze devoid of warmth.",
+      "english": "Still undecided, Shinobu watched her with cold eyes.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -707,7 +707,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……？」",
-      "english": "“…?”",
+      "english": "“...?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -718,7 +718,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「ジャージだけ、もらったって―――」",
-      "english": "“All I got was the tracksuit—”",
+      "english": "“Just ’cause you gave me a tracksuit doesn’t mean—”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -729,7 +729,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「だから……その……おまえが……」",
-      "english": "“So… um… you…”",
+      "english": "“So... um... you...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -740,7 +740,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「その……えと……」",
-      "english": "“I… well…”",
+      "english": "“I... well...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -751,7 +751,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -762,7 +762,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　自らの動機を確定できず、押し潰されていくあず\nさは、やがて言葉を失ってしまう。",
-      "english": "Unable to make sense of her own motive, Azusa wilted under the strain and eventually fell silent.",
+      "english": "Azusa couldn’t pin down her own motive. Little by little the weight of it crushed her into silence.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -784,7 +784,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……何の用？」",
-      "english": "“…What do you want?”",
+      "english": "“...What do you want?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -795,7 +795,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　態度が冷たかったことが、あずさを燃焼させた。\n　結果的に蘇生させたことになるが、忍は甲高い言\n葉による反撃を受ける。",
-      "english": "Shinobu's cold response set Azusa ablaze. In a sense, it brought her back to life—but at the cost of a shrill counterattack.",
+      "english": "The coldness of his voice set Azusa on fire. In effect, he’d brought her back to life. His reward was a shrill counterattack.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -817,7 +817,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……取った？」",
-      "english": "“…Took it?”",
+      "english": "“...Took it?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -828,7 +828,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「帽子、取った！\n　ぼっとしてるから、とられるんだ！」",
-      "english": "“Your cap! I took it! That's what you get for standing around daydreaming!”",
+      "english": "“Your cap! I took it! That’s what you get for spacing out!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -839,7 +839,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -850,7 +850,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「返して欲しいか！」",
-      "english": "“Want it back?”",
+      "english": "“You want it back, huh?!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -861,7 +861,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　どうでも良かった。",
-      "english": "It did not matter.",
+      "english": "It didn’t matter.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -872,7 +872,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　備品の管理など微々たることだ。\n　損害にも打撃にもならない。",
-      "english": "Keeping track of one minor piece of issued equipment was trivial. Its loss would neither harm nor hinder him.",
+      "english": "Keeping track of issued equipment was a minor concern. Losing it would neither harm nor hinder him.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -883,7 +883,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　あずさの行為はまるっきり無駄であり、究極的に\n愚かであったため、忍はそこに人間心理における整\n合性を見いだすことができないでいた。",
-      "english": "Azusa's act was so utterly pointless, so supremely foolish, that Shinobu could make no sense of it as human behavior.",
+      "english": "Azusa’s act was so utterly pointless, so supremely foolish, that Shinobu could make no sense of it as human behavior.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -916,7 +916,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（だけど……）",
-      "english": "(And yet…)",
+      "english": "(And yet...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -927,7 +927,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「返して欲しかったら……欲しかったら」",
-      "english": "“If you want it back… if you want it…”",
+      "english": "“If you want it back... if you want it...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -938,7 +938,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　泣きそうな顔。\n　幼い忍の心中、急速に低下する驚異度。",
-      "english": "Her face was on the verge of tears. In young Shinobu's mind, her threat level plummeted.",
+      "english": "She looked ready to cry. In young Shinobu’s estimation, the threat level plummeted.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -971,7 +971,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　消え入りそうな、種火。\n　意味はない。",
-      "english": "A pilot flame, ready to gutter out. It meant nothing.",
+      "english": "A tiny flame on the verge of going out. It meant nothing.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -982,7 +982,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが罪もない。\n　死ぬこともない。",
-      "english": "But it was innocent too. Nor did it need to die.",
+      "english": "But it had done nothing wrong, either. It didn’t have to die.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -993,7 +993,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……あげる」",
-      "english": "“…You can have it.”",
+      "english": "“...You can have it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1048,7 +1048,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「なんだよ……逃げるの……？」",
-      "english": "“What… you’re running away…?”",
+      "english": "“What... you’re running away...?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1059,7 +1059,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1081,7 +1081,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1092,7 +1092,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　歩み去る忍のあとに、あずさがついてくる。",
-      "english": "Azusa followed in Shinobu's wake as he walked away.",
+      "english": "Shinobu walked away. Azusa followed.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1103,7 +1103,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（まずいな、ついてこられると）",
-      "english": "(This is bad. If she follows me…)",
+      "english": "(It’ll be a problem if she follows me.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1147,7 +1147,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（いや、それはないか……平気だ）",
-      "english": "(No, that won't happen… It'll be all right.)",
+      "english": "(No, that won’t happen... It’ll be all right.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1180,7 +1180,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（あずさは僕に帽子を返してくる……\n　そして立ち去る……だから平気―――）",
-      "english": "(Azusa is going to give back my cap… Then she'll leave… so it'll be all right—)",
+      "english": "(Azusa is going to give back my cap... Then she’ll leave... so it’ll be all right—)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1213,7 +1213,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　直感はほとんど映像化されていた。\n　いつでも見えるわけではない。",
-      "english": "His intuition had almost become an image. It was not something he could always see.",
+      "english": "He could practically see it happening. His intuition didn’t always take such visible form.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1224,7 +1224,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　時折、未来の出来事が脳内に収束して、光景を再\n現するのである。",
-      "english": "At times, a future event would converge inside his mind and reconstitute itself as a scene.",
+      "english": "Every so often, events yet to come would converge in his mind and play out before his eyes.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1246,7 +1246,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　未来視と呼ばれる力。\n　存在する可能性が理論値としては予測されながら\nも、有する者のいない力。",
-      "english": "The power known as foresight. Its possible existence had been predicted in theory, but no one possessed it.",
+      "english": "The power known as foresight. Theory predicted it could exist. No one possessed it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1268,7 +1268,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「……返す」",
-      "english": "“…I'll give it back.”",
+      "english": "“...I’ll give it back.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1290,7 +1290,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（予知に現実が、追いついてくる……）",
-      "english": "(Reality is catching up with the precognition…)",
+      "english": "(Reality’s catching up with my precognition...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1301,7 +1301,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　あずさは忍の頭上に帽子を叩きつけるように乗せた。",
-      "english": "Azusa jammed the cap back down onto Shinobu's head.",
+      "english": "Azusa all but slapped the cap back onto Shinobu’s head.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1312,7 +1312,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「……ばーか」",
-      "english": "“…Idiot.”",
+      "english": "“...Idiot.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1323,7 +1323,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　とだけ告げると、反対側に走り去っていく。",
-      "english": "Having said only that, she ran off in the opposite direction.",
+      "english": "With that, she ran off in the opposite direction.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1334,7 +1334,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（それでいい……僕に関わると、不幸になる）",
-      "english": "(That's how it should be… Getting involved with me will only make her miserable.)",
+      "english": "(That’s how it should be... Getting involved with me will only make her miserable.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1345,7 +1345,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　また未来視。",
-      "english": "Another vision of the future.",
+      "english": "Foresight again.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1356,7 +1356,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　連続して起こるのは珍しい。",
-      "english": "It was rare for them to come in succession.",
+      "english": "Twice in a row. That was rare.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1367,7 +1367,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　みじかな映像。\n　だがそれは決定的に結末を示唆している。",
-      "english": "A brief image. Yet it gave a decisive indication of how things would end.",
+      "english": "A brief image. But it pointed unmistakably to the end.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1389,7 +1389,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　どうでも良い存在である。\n　仮に何らかの事情で死亡したとしても、忍が心痛\nめることはない。",
-      "english": "She was of no consequence. Even if circumstances led to her death, Shinobu's heart would not ache.",
+      "english": "A person of no consequence. If she died for some reason or other, it wouldn’t pain Shinobu in the least.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1411,7 +1411,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　任務・組織に対する帰属意識は強い。いや……幼い\n忍の世界全てといって良かった。",
-      "english": "His loyalty to his mission and the organization ran deep. No… to the young Shinobu, they were the entire world.",
+      "english": "His sense of belonging to the organization, of commitment to his mission, was strong. No... together they were the whole of young Shinobu’s world.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1422,7 +1422,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（だからこれでいい……そう思っていたはずなのに）",
-      "english": "(So this is for the best… I should have believed that.)",
+      "english": "(So this is for the best... That’s what I thought, and yet...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

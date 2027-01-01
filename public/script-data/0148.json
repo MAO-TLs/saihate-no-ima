@@ -11,13 +11,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　国立微生物資源研究所において、膨大な事務手続きを受け持つ専用棟のこと。\n　正規ゲートに近い位置にあり、南らＵＳＥＲたちの寄宿する施設とは正反対に\nあたる。",
-      "english": "A dedicated building at the National Institute of Microbial Resources, responsible for an immense volume of administrative work. It stands near the main gate, at the opposite end of the grounds from the facility where Minami and the other USERs live.",
+      "english": "The building that handles the vast volume of paperwork at the National Institute of Microbial Resources. It stands by the main gate, at the opposite end of the grounds from the quarters of Minami and the other USERs.",
       "hyperlinks": [
         {
-          "start": 239,
-          "end": 244,
+          "start": 210,
+          "end": 215,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 54,
           "end": 58,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　建物としても別棟に当たり、一般事務職員等も勤務している。\n　女性職員の割合から、南たちからはこう呼ばれる。",
-      "english": "It is a separate building in its own right and is also staffed by ordinary administrative employees. Minami and the others call it this because so many of those employees are women.",
+      "english": "It stands apart from the other buildings and also houses the regular office staff. The high proportion of women on the staff accounts for the nickname Minami and the others have given it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

@@ -17,7 +17,7 @@
           "start": 10,
           "end": 29,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 6,
           "end": 11,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　現象行使者の中でも、薬物投与によってスペックを上昇させることに対応した\nクラスである。",
-      "english": "Among phenomenon operators, this class is equipped for performance enhancement through the administration of drugs.",
+      "english": "Operators in this class can take drugs to enhance their performance.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　本来、現象力は脳内の化学物質の生産量に左右される。\n　脳内生産だけに頼るクラスは、長時間活動するには都合が良いが、短期間に集\n中して高い処理能力を必要とする局面には適さない。",
-      "english": "Phenomenal power ultimately depends on the quantity of chemicals produced in the brain. Classes that rely solely on production within the brain are well suited to sustained activity, but not to short bursts requiring intensive, high-capacity processing.",
+      "english": "Phenomenal power depends on how much of each chemical the brain produces. Classes that rely on the brain’s own production alone can sustain activity over long periods but are ill suited to short bursts of intensive processing.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ほぼ全ての現象行使者は何らかの薬物を服用するが（レシピは個々人の体質に\nよって異なる）、その耐性などは常人とそう変わるものではない。",
-      "english": "Nearly all phenomenon operators take some form of medication—the recipe varies with the individual's constitution—yet their tolerance differs little from an ordinary person's.",
+      "english": "Nearly all phenomenon operators take drugs of some kind (the recipe varies with each individual’s constitution), but their tolerance is much the same as anyone else’s.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -80,7 +80,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　現象行使者も無闇に化学物質を生み出しているわけではない。\n　当人自身に、それなりの知識と経験が必要とされる。",
-      "english": "Phenomenon operators do not simply produce chemicals at random. Doing so requires a certain degree of knowledge and experience on the operator's part.",
+      "english": "Phenomenon operators don’t produce chemicals at random, either. The operators themselves need a certain amount of knowledge and experience.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -91,7 +91,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　クラスＡは、機能が特定された現象行使者を対象とする。",
-      "english": "Class A is intended for phenomenon operators whose functions have been identified.",
+      "english": "Class A is reserved for phenomenon operators whose functions have been identified.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -102,7 +102,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　アクティベーテッド・チルドレンとは、能力者としてのスペックが完全に定位\nされた者に対し、機能増強を実現するための（薬物摂取）パターニング・ブログ\nラムを成立させた能力者群である。",
-      "english": "Activated Children are ability users whose specifications have been fully characterized, allowing a drug-intake patterning blogram to be developed for the purpose of enhancing their functions.",
+      "english": "The Activated Children are a group of ability users whose capabilities have been fully mapped out and for whom a drug intake patterning program has been devised to enhance those functions.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

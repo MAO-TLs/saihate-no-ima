@@ -22,11 +22,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　イマジナリー・ネットに接続されている端末群のアドレッシング（識別）\nならびにルーティング（経路選択）を担当する主要プロトコル。\n　上位規約のＴＣＰを併用することで、意識データ送信の確実性が保証される\n（TCP/IP）。",
-      "english": "The primary protocol for addressing (identification) and routing (path selection) among terminals connected to the Imaginary Network. Used in conjunction with the higher-layer TCP, it guarantees reliable transmission of consciousness data (TCP/IP).",
+      "english": "The primary protocol for addressing (identification) and routing (path selection) among terminals connected to the Imaginary Net. Used in conjunction with the higher-layer TCP, it guarantees reliable transmission of consciousness data (TCP/IP).",
       "hyperlinks": [
         {
-          "start": 240,
-          "end": 246,
+          "start": 236,
+          "end": 242,
           "targetRef": "saihate:hyperlinks:0108:000009",
           "preview": "Transport Control Protocol/Imaginary Protocol"
         }
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　世界中の端末を結びつけるルートを保持していることから、有機ネットの\n根幹モジュールと呼ばれる。",
-      "english": "Because it maintains the routes linking terminals throughout the world, it is known as the core module of the Organic Net.",
+      "english": "It maintains the routes linking terminals the world over, hence its designation as the core module of the Organic Net.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

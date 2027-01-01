@@ -14,7 +14,7 @@
   {
     "ref": "saihate:story:0008:000997",
     "field": "english",
-    "after": "“Shinobu, Francis Theta, too, will leave the underground and transfer to your command.”",
+    "after": "“Shinobu, Francis Theta will also be leaving the underground to serve under your command.”",
     "before": "“Shinobu, Francis θ, too, will leave the underground and transfer to your command.”"
   },
   {
@@ -26,7 +26,7 @@
   {
     "ref": "saihate:story:0008:001202",
     "field": "english",
-    "after": "(I am Francis Theta. I hope we shall be good friends, Shirley.)",
+    "after": "(I’m Francis Theta. It’s a pleasure to meet you, Shirley.)",
     "before": "(I am Francis θ. I hope we shall be good friends, Shirley.)"
   },
   {
@@ -50,7 +50,7 @@
   {
     "ref": "saihate:story:0009:005347",
     "field": "english",
-    "after": "Youko kicked Shouji.\nFueko kicked Shouji.\nSayaka fixed Shouji with a stare.",
+    "after": "Shouji was kicked by Youko.\nShouji was kicked by Fueko.\nShouji was stared at by Sayaka.",
     "before": "Youko kicked Shouji. Fueko kicked Shouji. Sayaka fixed Shouji with a stare."
   },
   {
@@ -134,7 +134,7 @@
   {
     "ref": "saihate:story:0011:004941",
     "field": "english",
-    "after": "When the future's outcome is already known, what, then, is the present?",
+    "after": "If you already know how the future ends, what does that make the present?",
     "before": "When the ending of the future is already known, what, then, is the present?"
   },
   {
@@ -200,7 +200,7 @@
   {
     "ref": "saihate:hyperlinks:0079:000080",
     "field": "english",
-    "after": "Adults, apostles of order, sunk in confusion. Perhaps it lay beyond her comprehension.",
+    "after": "And the confusion the adults had wrought, the very apostles of order. Perhaps it was beyond her comprehension.",
     "before": "adults, apostles of order, sunk in confusion. Perhaps it lay beyond her comprehension."
   },
   {

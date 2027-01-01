@@ -11,7 +11,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……ＥＳセルというは、凄まじい再生能力を持つ\n　ものなんですね」",
-      "english": "“So ES cells possess tremendous regenerative capabilities.”",
+      "english": "“...So ES cells really do have extraordinary powers of regeneration.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -22,7 +22,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「私は前任者ほど詳しくはないが……\n　うむ、そう聞いている」",
-      "english": "“I don't know as much about them as my predecessor did, but… yes, so I hear.”",
+      "english": "“I don’t know as much about them as my predecessor did, but... yes, so I hear.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「主要なスタッフ全員に移植することはできないの\n　ですか？」",
-      "english": "“Couldn't they be implanted in every member of the core staff?”",
+      "english": "“Couldn’t we give everyone on the core staff a transplant?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「……君は仕事熱心だな、南」",
-      "english": "“…You do take your work seriously, Minami.”",
+      "english": "“...You do take your work seriously, Minami.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「で、どうなのです？」",
-      "english": "“Well? Could we?”",
+      "english": "“So, could we?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -77,7 +77,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「結論は簡単で、ラボのキャパシティ次第だ」",
-      "english": "“The answer is simple: it depends on the lab's capacity.”",
+      "english": "“The answer is simple: it depends on the lab’s capacity.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「よほど加速していなければ、ほとんど他のことは\n　できなくなるだろうな。が、そこさえクリアでき\n　れば実装は容易だ」",
-      "english": "“Unless the lab were greatly accelerated, it would leave us virtually no capacity for anything else. But clear that hurdle, and implementation itself would be easy.”",
+      "english": "“Unless you’ve accelerated the lab considerably, it won’t be able to do much else. Get past that, though, and the rest is easy to implement.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,7 +110,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「確かにダメージに対する強度は飛躍的に上がる\n　だろう。\n　が……まだいろいろと問題がある」",
-      "english": "“It would certainly make them dramatically more resistant to injury. But… a great many problems remain.”",
+      "english": "“They’d certainly be able to withstand far more damage. But... there are still a number of problems.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -132,7 +132,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「副作用が強い。再生してもしばらくは苦痛に誤認\n　が残留する」",
-      "english": "“The side effects are severe. Even after the tissue regenerates, a false perception of pain lingers for some time.”",
+      "english": "“Severe side effects. Even after the tissue has regenerated, it still hurts for a while, as if the damage were still there.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -154,7 +154,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「２４時間作用させ続けるわけにもいくまい？」",
-      "english": "“We can hardly keep the analgesics active twenty-four hours a day, can we?”",
+      "english": "“We can hardly keep them on analgesics around the clock, can we?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -165,7 +165,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……そうですね」",
-      "english": "“…No, I suppose not.”",
+      "english": "“...No, I suppose not.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -176,7 +176,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「そして、こちらの方が重い理由なのだが……あれ\n　のモデルとなっているのは胚性幹細胞なのだ」",
-      "english": "“And then there is the more serious objection: those cells are modeled on embryonic stem cells.”",
+      "english": "“Then there’s the more serious objection... You see, the model for those cells is the embryonic stem cell.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -209,7 +209,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……なるほど、モラルの問題ですか」",
-      "english": "“…I see. An ethical issue.”",
+      "english": "“...I see. An ethical issue.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -220,7 +220,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「拒絶反応や処理落ち、慢性的な苦痛と投薬……\n　維持するには、厄介事の塊だよ」",
-      "english": "“Rejection, processing slowdowns, chronic pain, medication… They are a nightmare to maintain.”",
+      "english": "“Rejection, processing slowdowns, chronic pain, medication... Keeping the whole thing going is one headache after another.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -242,7 +242,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「現場に出ることが多いなら、別の方法で生存率を\n　高めた方が良いのではないかと思われる」",
-      "english": "“If you spend a lot of time in the field, I should think it better to improve your odds of survival by other means.”",
+      "english": "“For someone who spends a lot of time in the field, I’d look for other ways to improve the odds of survival.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -264,7 +264,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「そうなるな、今の水準では」",
-      "english": "“Given our present level, yes.”",
+      "english": "“As things stand, yes.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -275,7 +275,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「確かに脳損傷に対する修復速度の速さは目を見は\n　るものがある。擬似骨格の形成プロセスは完璧だ。\n　さすがは貴宮忍といったところか」",
-      "english": "“The speed at which it repairs brain damage is certainly remarkable. Its process for constructing a pseudo-skeleton is flawless. One would expect no less of Shinobu Atemiya.”",
+      "english": "“The speed at which it repairs brain damage is quite remarkable. And the way it builds a pseudo-skeleton is flawless. Just what you’d expect of Shinobu Atemiya, I suppose.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -286,7 +286,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「そうして戻った脳は、シワの一本に至るまで再現\n　されているわけだが……それは果たして、事前の\n　自分と同一のものなのだろうか？」",
-      "english": "“The restored brain reproduces every last wrinkle… but is it really the same self that existed before?”",
+      "english": "“So you get your brain back, right down to the last fold... but are you the same person you were before?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -297,7 +297,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……記憶の再生が完全ではないことがあると？」",
-      "english": "“…You think the restoration of memory may be incomplete?”",
+      "english": "“...You mean you might not get all your memories back?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -308,7 +308,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「バックアップに不備があれば、当然欠落が生じる\n　はずだ。最悪、脳が回復しても人格が戻らない\n　可能性がある」",
-      "english": "“Any flaw in the backup would naturally leave gaps. In the worst case, the brain might recover without the personality ever returning.”",
+      "english": "“Well, if there’s a flaw in the backup, there are bound to be gaps. At worst, the brain could recover and the personality never come back.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -319,7 +319,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「見ている分には、貴宮は変わりないようです」",
-      "english": "“From what I can see, Atemiya seems unchanged.”",
+      "english": "“Atemiya seems the same to me.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -330,7 +330,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「……彼にはわからないことが多い」",
-      "english": "“…There is much about him we do not understand.”",
+      "english": "“...There’s a great deal about him we don’t understand.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -341,7 +341,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「破壊された部分にあった情報を、どこにどうやって\n　保存していたのか？」",
-      "english": "“Where and how could he have stored the information contained in the portions that were destroyed?”",
+      "english": "“Take the information in the parts of his brain that were destroyed. Where did he store it? How?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -352,7 +352,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「仮の領域は、既存の情報で手一杯で、とても全体\n　のバックアップを取れるほどの余裕はないはずだ」",
-      "english": "“The provisional region should already be filled to capacity with existing data. It cannot possibly have room to back up the whole.”",
+      "english": "“The temporary storage area should be full just handling the information that’s already there. There couldn’t possibly be room for a full backup.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -374,7 +374,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「貴宮はたぶん、自らの記憶と意識を、ある程度\n　大気中に置いているんじゃないでしょうか？」",
-      "english": "“Could Atemiya be keeping some portion of his memory and consciousness in the atmosphere itself?”",
+      "english": "“Could Atemiya be keeping some of his memories, even part of his consciousness, in the air around him?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -396,7 +396,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「やりようですかね。確かにハードウェアに対する\n　それなりの知識が必要になりますが……\n　できないことじゃありません」",
-      "english": "“It would depend on the method. It would take a fair knowledge of the hardware, certainly, but… it could be done.”",
+      "english": "“Depends how you go about it, I suppose. You’d need to know your way around the hardware, of course, but... it can be done.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -407,7 +407,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「恐らく脳内と外部の情報を二重化して保存してい\n　て、いざというときは外部からバックアップする\n　わけです。レイドとかミラーと言われる処理です」",
-      "english": "“He probably stores the data in duplicate, inside and outside his brain, then restores it from the external copy when necessary. That kind of process is called RAID or mirroring.”",
+      "english": "“My guess is he keeps two copies of the data, one inside his brain and one outside. When he needs to, he restores it from the outside copy. They call it RAID, or mirroring.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -418,7 +418,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「我々の中には自律神経の異常から入眠困難な者が\n　多いんですが、薬物を使用している者は健忘が出\n　やすいので……」",
-      "english": "“Many of us have difficulty sleeping because of autonomic dysfunction, and those who use medication are especially prone to amnesia, so…”",
+      "english": "“A lot of us have trouble falling asleep because of problems with the autonomic nervous system. And those of us who take medication for it are prone to memory loss, so...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -429,7 +429,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「わりとポピュラーな記憶保持技術です」",
-      "english": "“It's a fairly common technique for preserving memory.”",
+      "english": "“It’s a fairly common technique for preserving memory.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -451,7 +451,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「つまり貴宮にとって脳は処理を行う一時領域に過\n　ぎないということになりますか」",
-      "english": "“Then Atemiya's brain would be no more than a temporary workspace for processing.”",
+      "english": "“So for Atemiya, would that make the brain just a temporary workspace for processing?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -473,7 +473,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「その場合、貴宮忍にとっての自我は頭蓋の内外に\n　同時に存在することになる」",
-      "english": "“In that case, Shinobu Atemiya's self exists both inside and outside his skull at the same time.”",
+      "english": "“That would put Shinobu Atemiya’s self on both sides of his skull at once.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -495,7 +495,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「認識上の自己はひとつだが、片方が壊れればもう\n　片方から複写される……それはある意味、ひと続\n　きの自分を当初から手放しているような状態だ」",
-      "english": "“He perceives a single self, but if one instance is destroyed, it is copied from the other… In a sense, he has relinquished the continuity of the self from the very beginning.”",
+      "english": "“He experiences a single self. But if one is destroyed, it’s copied from the other... In a sense, he’s given up on having one continuous self from the very start.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -506,7 +506,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「最初から存在したオリジナルの貴宮忍はなく、今\n　動いているのはコピーされた人格であるかも知れ\n　ないというわけだ」",
-      "english": "“There may no longer be an original Shinobu Atemiya. The personality now in motion may itself be a copy.”",
+      "english": "“The original Shinobu Atemiya may be gone. The personality at work in him now may be a copy.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -517,7 +517,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「損失の割合にもよるでしょうが……\n　まあ似たような状態ですね」",
-      "english": "“It would depend on how much had been lost, but… yes, something of that kind.”",
+      "english": "“That depends on how much he lost, but... yes, something like that.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -528,7 +528,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「自然に受け入れられるのは、君が若いだけではな\n　いのだろうな」",
-      "english": "“It cannot be merely your youth that allows you to accept the idea so naturally.”",
+      "english": "“I doubt it’s just your youth that makes it so easy for you to accept that.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -561,7 +561,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……ＥＳセルを身に宿すということの重み、こう\n　してみると確かに軽視できませんね」",
-      "english": "“…Seen in that light, the weight of carrying ES cells within one's body can hardly be dismissed.”",
+      "english": "“...When you put it that way, carrying ES cells in your body really isn’t something to take lightly.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -572,7 +572,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「私は御免だ。と言うより、無理だ」",
-      "english": "“I want no part of it. More to the point, I couldn't do it.”",
+      "english": "“I want no part of it. More to the point, I couldn’t do it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -594,7 +594,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「…………」",
-      "english": "“…………”",
+      "english": "“............”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -605,7 +605,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　その孤独を、南レイは理解できない。\n　彼が知る孤独は、あくまで人としてのそれでしか\nなかった。",
-      "english": "Rei Minami cannot comprehend that loneliness. The only loneliness he knows is the loneliness of a human being.",
+      "english": "Rei Minami cannot fathom that loneliness. The only loneliness he knows is human loneliness.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

@@ -33,11 +33,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　さも万能ワクチンを想像させる名称だが、実態はその時々によってワクチン内\n容が変更されるという、予防接種施行令拡大も含む国際的防疫システムである。\n　同防疫の要綱は、\n　\n　『必要に応じたワクチンを地域・国家ごとに保健機構が別途選別・決定する』\n　\n　という横暴なもので、つまりは感染症法ならびに薬事法そのものに抵触するワ\nクチンが用いられる可能性があった。",
-      "english": "Its name may suggest a universal vaccine, but in practice the contents are altered to meet the needs of the moment. It is an international system of epidemic prevention that includes an expansion of the Vaccination Enforcement Ordinance. Its governing principle is as follows:  “The Health Organization shall independently select and determine the vaccines required by each region or nation.”  The high-handed provision meant that vaccines could conceivably be used even when they violated the Infectious Disease Control Law or the Pharmaceutical Affairs Law itself.",
+      "english": "The name suggests a universal vaccine. In fact, Edit is an international system of epidemic prevention that varies the contents of the vaccine as circumstances dictate and extends the scope of the Vaccination Enforcement Ordinance. Its guiding principle is as follows: “The Health Organization shall independently select and determine the vaccines required for each region or country.” Under that high-handed provision, the program could use vaccines in violation of the Infectious Disease Control Law or even the Pharmaceutical Affairs Law.",
       "hyperlinks": [
         {
-          "start": 283,
-          "end": 302,
+          "start": 274,
+          "end": 293,
           "targetRef": "saihate:hyperlinks:0024:000009",
           "preview": "World Health Organization"
         }
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　特にワクチン業者の営利目的と保健機構の癒着が囁かれ、事実いくつかの汚職\n事件がピックアップされたため、各国で大きな非難を受けた。",
-      "english": "In particular, rumors abounded of collusion between the Health Organization and for-profit vaccine suppliers. Several actual corruption scandals came to light, drawing fierce condemnation around the world.",
+      "english": "Rumors of collusion between the Health Organization and vaccine suppliers out for a profit drew particularly fierce criticism around the world, especially after several cases of corruption came to light.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　当初国連と日米政府の提携という形でもたらされたが、内部的な不透明さも\n指摘された結果、当初の計画にあった接種義務化を外す推奨という形におさま\nった。\n　機構の指導を拒否した国も多く、現在は主に環太平洋地域（アメリカ全域含\nむ）で用いられているのみである。",
-      "english": "The program was initially introduced as a partnership between the United Nations and the Japanese and US governments, but criticism of its internal opacity ultimately forced the original compulsory-vaccination plan to be recast as a recommendation. Many countries rejected the Organization’s guidance, and today the program is used mainly around the Pacific Rim —including the Americas in their entirety.",
+      "english": "The program began as a joint effort by the United Nations and the governments of Japan and the United States. Criticism of the lack of transparency within the program led to a change of plan: vaccination would be recommended, not mandatory. Many countries rejected the Organization’s guidance. Today, use is largely confined to the Pacific Rim—including all of the Americas.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -80,7 +80,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　撲滅された感染症については、予防接種は中止される\n　たとえば痘瘡（天然痘）は人類が最初にワクチンを獲得した病気で、１９８０\n年に世界保健機関によって撲滅宣言が出された。\n　国内の予防接種も現在は行われていない。",
-      "english": "Vaccination is discontinued once a disease has been eradicated. Smallpox, for example, was the first disease for which humanity acquired a vaccine, and in 1980 the World Health Organization declared it eradicated. Routine smallpox vaccination is no longer performed domestically.",
+      "english": "Once an infectious disease has been eradicated, vaccination stops. Take smallpox, the first disease for which a vaccine was developed. The World Health Organization declared it eradicated in 1980. Japan no longer vaccinates against it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -113,7 +113,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　国内での反応は、賛否両論となった。\n　国民への情報開示不十分を認識しながら可決に踏み切ろうとしたことが衆目の\n集まるところとなり、該当人員大量更迭に発展する騒動ともなったからだ。\n　しかし国は、批判を浴びつつも強硬に同政策を採用。\n　全ての教育機関ならびに国民に対し、『エディット』の接種をたびたび訴えか\nけている。",
-      "english": "Domestic reaction was sharply divided. The government's attempt to pass the measure despite acknowledging that the public had not been adequately informed became a major controversy and led to the wholesale dismissal of the officials involved. Yet despite the criticism, the government pressed ahead with the policy. It has repeatedly urged every educational institution and every citizen to receive the “Edit” vaccine.",
+      "english": "In Japan, opinion was divided. Officials tried to push the measure through in full knowledge that the public had not been adequately informed. The ensuing uproar cost a great many of them their jobs. The government pressed ahead despite the criticism and has repeatedly appealed to schools and other educational institutions, as well as to the public at large, to support vaccination with “Edit.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -146,7 +146,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　またエディットに選別されるワクチン・プログラムは、従来の予防接種施行令\nとも互換する。\n　例えばジフテリア、百日咳、破傷風などを対象に取った防疫では、従来型ワク\nチンと『エディット』のいずれかを接種すれば良く、どちらも同様の三種混合ワ\nクチンを用いる。",
-      "english": "The vaccine programs selected for Edit are also compatible with the existing Vaccination Enforcement Ordinance. For preventive programs targeting diphtheria, pertussis, tetanus, and similar diseases, for example, patients may receive either the conventional vaccine or Edit; both use the same combined DPT vaccine.",
+      "english": "The vaccination programs selected for Edit are also compatible with the existing Vaccination Enforcement Ordinance. For diphtheria, pertussis and tetanus, for example, either conventional vaccination or “Edit” will suffice. Both use the same three-in-one vaccine.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

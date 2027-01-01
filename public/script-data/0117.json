@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　作用の数値に、目を疑った。\n　次いで、特記事項の一言に納得すると同時に、深\nい諦観に浸された。",
-      "english": "The Effect rating made him doubt his own eyes. Then the single line under Special Notes brought both understanding and a profound sense of resignation.",
+      "english": "At the figure next to Effect, he could hardly believe his eyes. Then a single word under Special Notes made it all clear, and a deep resignation settled over him.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -80,11 +80,11 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（そうか……あの時の、彼女か）",
-      "english": "(I see... So she's the girl from back then.)",
+      "english": "(Oh... It’s her. The girl from back then.)",
       "hyperlinks": [
         {
-          "start": 33,
-          "end": 42,
+          "start": 31,
+          "end": 40,
           "targetRef": "saihate:entries:0117:entry-000153",
           "preview": "Visual game entry"
         }
@@ -105,7 +105,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　問題行動と言われれば、さらに理解は深まる。\n　彼女は……再処置を受けたのだ。\n　忍に対する友好的な行動によって。",
-      "english": "The mention of problematic conduct made it clearer still. She had... been put through the procedure again. For acting friendly toward Shinobu.",
+      "english": "‘Problematic conduct’ explained even more. They’d put her through the procedure... again. For being friendly to Shinobu.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -116,7 +116,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍に関わったばかりに。\n　気づかなかったはずだ。",
-      "english": "All because she’d gotten involved with him. No wonder he hadn’t recognized her.",
+      "english": "Just for getting mixed up with him. No wonder he hadn’t recognized her.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -127,7 +127,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　再インストールによって、人格の再教育が施され\nてしまった。",
-      "english": "Reinstallation had been used to reeducate her entire personality.",
+      "english": "They’d reinstalled her. Reeducated her personality.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -149,7 +149,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「こんな時期に、何の意味がある」",
-      "english": "“What could be the point at a time like this?”",
+      "english": "“What’s the point, this late in the game?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -160,7 +160,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「うに？」",
-      "english": "“Mm?”",
+      "english": "“Hmmm?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -171,7 +171,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　小首をかしげる少女の様子が、痛ましい。\n　意味をと問われれば、明確な答えはある。",
-      "english": "It hurt to see the girl tilt her head. Yet there was a clear answer to the question of its purpose.",
+      "english": "It hurt to see her tilt her head like that. As for the point of it, he knew perfectly well.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -204,7 +204,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　暴れる時は暴れて良い。無茶もしてよい。\n　多少の犯罪は、大目に見よう。\n　だが……いざという時は、命令に従えと。",
-      "english": "They were allowed to run wild. Allowed to be reckless. Minor crimes would be overlooked. But... when the time came, they had to obey orders.",
+      "english": "Go ahead. Run wild. Do something reckless. We’ll even look the other way for a crime or two. But... when the time comes, you follow orders.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -215,7 +215,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　効果的ではある。\n　軍隊的な完全洗脳は、かかる労力に比べいろいろ\nな問題がある。",
-      "english": "It worked. Full military-style brainwashing raised too many problems to justify the effort it demanded.",
+      "english": "It worked. For all the effort it took, thoroughgoing military-style brainwashing came with too many problems.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -226,7 +226,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　またＵＳＥＲであるなら、厳しすぎる教育は感性\nを去勢してしまうこともある。",
-      "english": "And with USERs, excessively harsh conditioning could castrate their sensibilities.",
+      "english": "And in a USER’s case, too strict an education could castrate the very faculty of feeling.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -237,7 +237,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　甘やかせ、恐怖で律する。\n　増長しやすい行使者たちを用いるには、良い手段\nなのだろう。",
-      "english": "Indulge them, then rule them through fear. It was probably a good way to make use of operators so prone to arrogance.",
+      "english": "Spoil them. Rule them by fear. Probably a good way to put operators to work, given how easily they got full of themselves.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -248,7 +248,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　粛正は積極的に行われているに違いない。\n　試しに、検索してみる。",
-      "english": "The purges must have been carried out aggressively. He tried running a search.",
+      "english": "They must be quite zealous about the purges. He ran a search to see.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -259,7 +259,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　カテゴリー３以上の極秘領域に隠されてはいたが、\n忍には無効だ。",
-      "english": "It was hidden in a top-secret domain restricted to Category Three and above, but the restriction meant nothing to Shinobu.",
+      "english": "The information was buried in a top-secret domain, Category Three and up. No barrier to Shinobu.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -303,7 +303,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「どうしたの？」",
-      "english": "“What's wrong?”",
+      "english": "“What’s wrong?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -314,7 +314,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ちょっとね」",
-      "english": "“Just a little something.”",
+      "english": "“Oh, nothing.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -325,7 +325,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　心なしか青ざめた顔に、シャーリーは顔を近づけた。",
-      "english": "His face seemed a little pale. Shirley leaned in for a closer look.",
+      "english": "Shirley leaned in until her face was close to his. He looked a little pale, or so it seemed.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -347,7 +347,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「いいよ。平気」",
-      "english": "“No. I'm fine.”",
+      "english": "“No. I’m fine.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -358,7 +358,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ちょっと、きついものを見ただけ」",
-      "english": "“I just saw something pretty grim.”",
+      "english": "“I just saw something that was a little hard to take.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -369,7 +369,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「え、どこどこ？」",
-      "english": "“What? Where?”",
+      "english": "“Huh? Where? Where?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -391,7 +391,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　体内バランスが崩れないよう、薬の強さには注意\nをはらう。",
-      "english": "He was careful about how strong a drug he used, to avoid upsetting his body’s equilibrium.",
+      "english": "He chose the strength of the drug with care. He couldn’t afford to throw his system off balance.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -402,7 +402,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　なにしろ、数万ルーチンもの常時並列化学処理の\n真っ最中。",
-      "english": "After all, tens of thousands of chemical routines were already running inside him in parallel around the clock.",
+      "english": "After all, he had tens of thousands of chemical routines running in parallel at all times.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -413,7 +413,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　合成相性をチェック。\n　データはすでに持っている。常時更新中で、最新\nのものだ。",
-      "english": "He checked the compounds for compatibility. He already had the data. It was continuously updated, and always current.",
+      "english": "Check for compatibility. He already had the data. Constantly updated. Current to the instant.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -424,7 +424,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍はもう、身体検査を受ける必要もない。\n　検証は数億通りほどで事足りた。\n　その程度の演算なら、一万分の一秒もかからない。",
-      "english": "Shinobu no longer needed physical examinations. A few hundred million test cases were enough. Calculations on that scale took less than a ten-thousandth of a second.",
+      "english": "Shinobu no longer needed a physical. A few hundred million test cases would suffice. He could run that many in less than a ten-thousandth of a second.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -468,7 +468,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　即効性。\n　楽になった。",
-      "english": "Immediate effect. He felt better.",
+      "english": "It took effect at once. He felt better.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -523,7 +523,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　感応１７程度ではたかが知れているのだが。\n　あるいは……忍のそばにいるせいで、知覚が鋭敏\nになっているのかも知れない。",
-      "english": "A Sensitivity of seventeen shouldn't have amounted to much. Or perhaps... being so close to Shinobu was sharpening her perception.",
+      "english": "With a Sensitivity of 17, there was only so much she could pick up. Unless... being near Shinobu was sharpening her senses.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -534,7 +534,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　隣接効果の検証についても、そのうち実行する必\n要があるだろう。",
-      "english": "He would need to test for proximity effects sooner or later.",
+      "english": "Sooner or later he’d have to test for proximity effects, too.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -545,7 +545,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　定期的に自動診断をかける新規クラスタを設定し、\n今の懸案事項を放り込む。",
-      "english": "He configured a new cluster to run periodic automatic diagnostics, then tossed this latest concern into it.",
+      "english": "He set up a new cluster to run automatic diagnostics at regular intervals and tossed the question in with the rest.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -556,7 +556,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（戦争までに、全ての処理が終わるといいんだけど\n　……ね）",
-      "english": "(I hope all of this finishes processing before the war ...)",
+      "english": "(I hope it all finishes processing before the war...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -567,7 +567,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「貴宮くんすごいなあ。超つよそう」",
-      "english": "“You're amazing, Shinobu. You look super strong.”",
+      "english": "“You’re amazing, Shinobu. You look super strong.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -578,7 +578,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「超は使わない」",
-      "english": "“Don’t say ‘super.’”",
+      "english": "“We don’t say ‘super.’”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -600,7 +600,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　不満げだ。",
-      "english": "She looked displeased.",
+      "english": "She didn’t like that.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -622,7 +622,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　こんな会話をしていると、つい思い出してしまう。\n　幸福といえたあの時期が、何年も前の出来事に思\nえた。",
-      "english": "Talking like this, he couldn’t help remembering. That time when he’d been happy felt years in the past.",
+      "english": "Talk like this always brought it back. Those days when he could have called himself happy seemed years ago.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -633,7 +633,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「ねぇねぇ、この男の子、誰ですか？」",
-      "english": "“Hey, hey. Who's this boy?”",
+      "english": "“Hey, hey. Who’s this boy?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -655,7 +655,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だけど今の忍にとって、あらゆる感情は制御下に\nある。",
-      "english": "But now, Shinobu kept every emotion under his control.",
+      "english": "Now every emotion was under Shinobu’s control.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -710,7 +710,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「貴宮くん、めちゃくちゃあたたかいね。熱あるん\n　じゃないかなあ？」",
-      "english": "“Shinobu, you're really warm. Maybe you've got a fever?”",
+      "english": "“Shinobu, you’re really, really warm. Do you think you have a fever?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -732,7 +732,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「そんな熱で平気なんだ」",
-      "english": "“And you're okay with a fever that high?”",
+      "english": "“And you’re okay with a fever that high?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -743,7 +743,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「平気なようにしてるから」",
-      "english": "“Because I've made sure I am.”",
+      "english": "“I’ve made it so I’m okay.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -776,7 +776,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「……人間湯たんぽ」",
-      "english": "“...A human hot-water bottle.”",
+      "english": "“...A human heating pad.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

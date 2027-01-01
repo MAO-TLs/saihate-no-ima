@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　睡眠を定義するならば、身体が休眠段階に入り、外部への刺激が低下している\n状態を指す。\n　睡眠には、深度に応じて段階的であり、レム睡眠とノンレム睡眠に区分けされ\nる。",
-      "english": "Sleep may be defined as a state in which the body enters dormancy and its responsiveness to external stimuli decreases. It proceeds through stages of varying depth and is divided into REM and non-REM sleep.",
+      "english": "Sleep is a state in which the body goes dormant and grows less responsive to outside stimuli. It varies in depth and falls into two categories, REM and non-REM sleep.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　基本的に、眠るという行為は精神の休養をその目的とする。\n　７０時間以上の覚醒により、多くの人間に幻覚・幻聴などの症状がみられるよ\nうになっていく。",
-      "english": "Fundamentally, the purpose of sleep is to rest the mind. After more than seventy hours awake, many people begin to experience visual or auditory hallucinations and similar symptoms.",
+      "english": "The primary purpose of sleep is to rest the mind. After seventy hours or more without sleep, many people begin to experience symptoms such as visual and auditory hallucinations.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -55,7 +55,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　この段階では、すでに正常な思考を維持することは困難であり、意識の配列は\n一時的に乱れている状態と言える。\n　反面、身体については適切な休憩が行われていれば、睡眠不足による影響は受\nけない。",
-      "english": "By this point, normal thought is already difficult to sustain; the organization of consciousness may be said to be temporarily disrupted. The body, on the other hand, suffers no effects from sleep deprivation provided it receives adequate rest.",
+      "english": "By then it is already difficult to think normally. The orderly arrangement of consciousness has, one might say, been temporarily disturbed. The body, by contrast, suffers no ill effects from lack of sleep as long as it gets enough rest.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -77,7 +77,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍の場合、その役割から睡眠を取ることはできない。",
-      "english": "In Shinobu's case, his role makes sleep impossible.",
+      "english": "Shinobu’s duties rule out sleep.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　身体の休息については問題ないが、管理権限を稼働させてしまった以上、精\n神を休眠させることはできない。",
-      "english": "Resting his body poses no difficulty. But now that his administrative authority is active, he cannot allow his mind to enter dormancy.",
+      "english": "He can rest his body easily enough. But once he has activated his administrative authority, he can no longer let his mind go dormant.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　さまざまな支障が発生する上、覚醒時まで凍結されていたさまざまな処理が\n現在急ピッチで算出されている途中だからである。\n　バックアップや同期処理が対策されているため、常時、有線でいる必要はな\nい。",
-      "english": "Not only would that cause all manner of problems; the many processes frozen until his awakening are now being computed at tremendous speed. Backup and synchronization measures are in place, so he need not remain hardwired at all times.",
+      "english": "That would cause any number of problems. For one thing, calculations suspended until he woke are now proceeding at a furious pace. With provisions for backup and synchronization, however, he need not stay hardwired around the clock.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,7 +110,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍はもともと、精神休息のローテーションを可能とするため、生化学的に調\n整されている。\n　忍の持つ高度な分泌系の目的の一つが、それだった。",
-      "english": "Shinobu was biochemically engineered from the outset to permit a rotation of mental rest. That was one purpose of his advanced secretory system.",
+      "english": "From the outset, Shinobu’s biochemistry was adjusted so that his mind could rest in shifts. That was one purpose of his highly developed secretory system.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -121,7 +121,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　技術は暴走し、当時まだ未分化だったイマジナリー・ネットの演算能力は、\nそれに応じた。\n　結果、忍という希有な能力を持つ王が設計された。",
-      "english": "The technology ran out of control, and the processing power of the still-undifferentiated Imaginary Net rose to meet it. The result was the design of a king with Shinobu's extraordinary abilities.",
+      "english": "Technology ran wild, and the processing power of the Imaginary Net, then still undifferentiated, kept pace. The result was the blueprint for Shinobu, a king of extraordinary abilities.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -143,7 +143,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　問題は、それら完全なる生命体を成立させるために行った行為を、収束させら\nれるかどうかだった。",
-      "english": "The question was whether everything done to bring those perfect life-forms into being could ever be made to converge.",
+      "english": "The question was whether they could bring to a close everything they’d set in motion to create those perfect life-forms.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -154,7 +154,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　様々な機能をときほぐし、別の部位に再インストールしたとき……人の意識・\n魂は異なったものになってしまうのではないかと懸念された。",
-      "english": "There were fears that if the various functions were unraveled and reinstalled elsewhere… human consciousness—the human soul—might itself become something different.",
+      "english": "There was a fear that once the various functions had been disentangled and reinstalled elsewhere... human consciousness, the very soul, might no longer be the same.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -165,7 +165,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　平常時、人の心がどこに宿っているかは判明していない。",
-      "english": "Under ordinary conditions, no one knows where the human mind resides.",
+      "english": "No one knows where the mind normally resides.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -176,7 +176,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　心が存在している物的証拠もなく、精神活動を統合する人格が宿る部位も発見\nされていない。\n　だが人格は、無数に存在する脳機能を統合するかのように存在する。",
-      "english": "There is no physical evidence that the mind exists, nor has any site been found that houses the personality integrating all mental activity. Yet personality exists, seeming to unite the brain's countless functions.",
+      "english": "There is no physical evidence for the existence of the mind. No one has located the seat of the personality that coordinates mental activity. Yet personality does exist, seemingly drawing the countless functions of the brain into a whole.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -187,7 +187,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍は、脳機能をカスタマイズしたのだ。\n　それは意識の再定義でもある。",
-      "english": "Shinobu customized his own brain functions. That also meant redefining consciousness.",
+      "english": "Shinobu customized the functions of his brain. In doing so, he redefined consciousness itself.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -242,7 +242,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　乱暴に説明すれば、片方の精神が活動している\n間、もう片方は眠ることができるのだ。",
-      "english": "Put crudely: while one mind is active, the other can sleep.",
+      "english": "In the crudest terms, while one mind is at work, the other can sleep.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -253,7 +253,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　身体の恒常性は、極めて低位の処理と化し、脳の\nリソースは１％も占有しない。",
-      "english": "Bodily homeostasis has been reduced to an extremely low-level process, occupying less than 1% of the brain's resources.",
+      "english": "Bodily homeostasis has been reduced to an extremely low-level process, occupying less than 1% of the brain’s resources.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -275,7 +275,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　意識を閉じることもまた―――",
-      "english": "And so too is closing his consciousness—",
+      "english": "As is closing off his consciousness—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

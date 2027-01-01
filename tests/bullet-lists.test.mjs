@@ -13,10 +13,10 @@ test('all eight source bullet lists retain separate English items',()=>{
   assert.equal(row.japanese.split('\n').filter(line=>/^\s*・/.test(line)).length,(row.english.match(/•/g)??[]).length,row.ref);
  }
 });
-test('v1.1.9 JSON URLs bypass the earlier release browser cache',()=>{
+test('v2.0.0 JSON URLs bypass the earlier release browser cache',()=>{
  for(const file of ['index.json','0008.json','0092.json','concordance.json','hyperlink-entries.json']) {
   const url=new URL(scriptDataHref(file),'https://mao-tls.github.io/saihate-no-ima/script/');
   assert.equal(url.pathname,`/saihate-no-ima/script-data/${file}`);
-  assert.equal(url.searchParams.get('rev'),'v1.1.11-20261029-17020565d812');
+  assert.equal(url.searchParams.get('rev'),'v2.0.0-af9624b2f585f809');
  }
 });

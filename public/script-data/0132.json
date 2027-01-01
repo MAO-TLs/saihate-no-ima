@@ -44,7 +44,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（…………なんだ、ここは？）",
-      "english": "(……What is this place?)",
+      "english": "(............What is this place?)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（何もない）",
-      "english": "(There's nothing here.)",
+      "english": "(There’s nothing here.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（この領域は……なんなんだ？）",
-      "english": "(What… is this domain?)",
+      "english": "(This domain... what is it?)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そこにあったのは無だった。\n　何もない。\n　無情報だった。",
-      "english": "What lay there was nothingness. Nothing at all. An absence of information.",
+      "english": "What he found there was nothing. Nothing at all. No information.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,7 +110,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが、厳密な無とは異なる。\n　心海の無とは、違う無だった。",
-      "english": "Yet it was not nothingness in the strict sense. It was a different void from that of the sea of the mind.",
+      "english": "Not nothing in the strict sense, though. Not the same nothingness as in the sea of the mind.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -121,13 +121,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　情報取得の不可能性に定義される未知なる領域（\nブラック・ドメイン）と、情報自体が存在していな\nい初期化前領域（ホワイト・ドメイン）では、受容",
-      "english": "An unknown domain defined by the impossibility of obtaining information (a Black Domain), and a pre-initialization domain in which information itself does not exist (a White Domain),",
+      "english": "An unknown domain from which no information can be retrieved (a Black Domain) and a domain not yet initialized, where no information exists to begin with (a White Domain)",
       "hyperlinks": [
         {
-          "start": 81,
-          "end": 87,
+          "start": 70,
+          "end": 76,
           "targetRef": "saihate:hyperlinks:0119:000009",
-          "preview": "The word “domain,” as used here, originally denotes a region or territory."
+          "preview": "The word “domain” originally meant a region or territory."
         }
       ],
       "japaneseHyperlinks": [
@@ -135,7 +135,7 @@
           "start": 29,
           "end": 33,
           "targetRef": "saihate:hyperlinks:0119:000009",
-          "preview": "The word “domain,” as used here, originally denotes a region or territory."
+          "preview": "The word “domain” originally meant a region or territory."
         }
       ]
     },
@@ -157,7 +157,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　端的には、黒と白。",
-      "english": "In the simplest terms: black and white.",
+      "english": "Put simply, black and white.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -168,7 +168,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　鋭敏な感性を持った人物であれば、あるいは異な\nった受け方もあるだろう。",
-      "english": "A person of unusually acute sensibility might perhaps perceive them differently.",
+      "english": "Someone with unusually keen senses might perceive the difference another way.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -190,7 +190,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（……思考が、重い気がする）",
-      "english": "(…My thoughts feel sluggish.)",
+      "english": "(...My thoughts feel heavy.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -201,7 +201,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　意識を走らせるのに最適化されていないためだろう。",
-      "english": "Perhaps this place is not optimized for consciousness to move through it.",
+      "english": "Perhaps this place isn’t optimized for consciousness to run through it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -212,7 +212,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　だが、なぜそんな場所にリンクがあったのか。\n　誰が張ったのか？",
-      "english": "But why was there a link to such a place? Who put it there?",
+      "english": "But why was there a link to a place like this? Who put it there?",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -223,7 +223,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　少なくとも、誰かが一度ここに来たことは間違い\nない。",
-      "english": "At least one thing is certain: someone has visited this place before.",
+      "english": "One thing at least is certain. Someone’s been here before.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -234,7 +234,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（ビット腐敗は起こらない……ようだけど）",
-      "english": "(It doesn't seem… as though bit rot occurs here.)",
+      "english": "(No bit rot... as far as I can tell.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -245,7 +245,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　おそらくパーティションが切られているのだろう。",
-      "english": "The domain has likely been partitioned.",
+      "english": "There’s probably a partition.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -256,7 +256,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　外方向に向いて解放された領域であったなら、情\n報の拡散と劣化は防げないためだ。",
-      "english": "If it were a domain left open to the outside, the diffusion and degradation of information would be unavoidable.",
+      "english": "If this domain were open to the outside, nothing could keep the information from dispersing and degrading.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -267,7 +267,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ふと足下を意識すると……テープで線が引かれて\nいた。体育館みたいに。",
-      "english": "When he turns his attention to his feet… he finds a line marked out with tape, like the markings on a gymnasium floor.",
+      "english": "His attention strays to his feet... A line of tape. Like the ones on the gym floor.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -289,7 +289,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　見渡すと、ラインはずっと果てまで続いている。",
-      "english": "Looking around, he finds the line stretching far into the distance.",
+      "english": "He looks around. The line runs as far as he can see.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -300,7 +300,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（ああ、パーティション概念か……）",
-      "english": "(Ah. A conceptual partition…)",
+      "english": "(Oh. The idea of a partition...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -311,7 +311,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　思い至ると忍は、ラインの内側に身を押し戻した。\n　線の外は、未開発地域だ。",
-      "english": "Realizing what it is, Shinobu draws himself back inside the line. Beyond it lies undeveloped territory.",
+      "english": "As soon as it dawns on him, Shinobu pulls himself back inside the line. Outside is undeveloped territory.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -322,7 +322,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（広い）",
-      "english": "(It's vast.)",
+      "english": "(It’s vast.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -355,7 +355,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（誰かが確保した領域なんだろうな）",
-      "english": "(Someone must have reserved this space.)",
+      "english": "(I guess somebody set this space aside.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -366,7 +366,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　いつか、何かをするための建設予定地。\n　示唆していた。",
-      "english": "A future construction site, set aside for some purpose someday. It pointed toward—",
+      "english": "A construction site. Someday, something would go here. It pointed toward—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -377,7 +377,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　未来を―――",
-      "english": "The future—",
+      "english": "the future—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

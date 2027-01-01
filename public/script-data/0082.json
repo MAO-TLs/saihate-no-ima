@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　携行の傾向。",
-      "english": "Carrying patterns.",
+      "english": "Who carries one, and when.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -22,13 +22,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　沙也加……常時。\n　あずさ……不携帯。最近、実装。\n　笛子……常時。\n　葉子……該当期間のみ。",
-      "english": "Sayaka… always. Azusa… does not carry one. Recently implemented. Fueko… always. Youko… only during the period in question.",
+      "english": "Sayaka... always. Azusa... does not carry one. Recently implemented. Fueko... always. Youko... only during the period in question.",
       "hyperlinks": [
         {
-          "start": 23,
-          "end": 41,
+          "start": 27,
+          "end": 45,
           "targetRef": "saihate:hyperlinks:0094:000010",
-          "preview": "It was a sunny afternoon—"
+          "preview": "It was a fine sunny afternoon—"
         }
       ],
       "japaneseHyperlinks": [
@@ -36,7 +36,7 @@
           "start": 18,
           "end": 21,
           "targetRef": "saihate:hyperlinks:0094:000010",
-          "preview": "It was a sunny afternoon—"
+          "preview": "It was a fine sunny afternoon—"
         }
       ]
     }

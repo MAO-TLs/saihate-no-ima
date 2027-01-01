@@ -1,3 +1,24 @@
+# Saihate no Ima COMPLETE v2.0.0
+
+This edition revises the English dialogue and narration, restores recurring phrases across scenes, and updates chapter names, glossary links, and the bilingual script reader. The editorial pass covered 43,836 of 46,618 records. The other 2,782 retain their previous text. Thanks to desidia-cyber for the detailed review and the movie repair included in v1.1.12.
+
+## Installation
+
+You need the original Japanese COMPLETE edition (Farthest2015) and Python 3.10 or newer. No game, audio, or video is included.
+
+1. Close the game. Back up your installation and saves. Keep your previous patch and its backups.
+2. If you have an earlier English patch, restore the Japanese files with its matching package first, or use a clean Japanese installation. Do not install over an older patch.
+3. Extract the entire ZIP. Run Install.cmd, then Verify.cmd. Start Farthest2015.exe. Keep this package and the backups for Restore.cmd.
+4. Optional movie subtitles are separate. See movies/README.md. Keep existing movie receipts and backups.
+
+Start a new game if an old save causes problems. Compatibility with every previous save and a full Windows playthrough have not been verified.
+
+The embedded symbol font is derived from Noto Sans JP under the SIL Open Font License 1.1. See SYMBOL-FONT-LICENSE.txt.
+
+SHA-256: `395b9083633f16725c7288b7c0c5fe3b5a1ac00cab92490208389610bc445f0f`
+
+## Previous releases
+
 # v1.1.12 — Subtitled movie-end repair
 
 Includes the complete English patch for the original Japanese COMPLETE edition.

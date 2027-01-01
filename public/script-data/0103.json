@@ -11,13 +11,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　全てのＵＳＥＲから見て最上位にあたる指揮個体。\n　クラスＳの現象行使者は、ごく数名のみが現存している。",
-      "english": "Command individuals who rank above every other USER. Only a handful of Class S phenomenon operators remain alive.",
+      "english": "Command individuals at the very top of the USER hierarchy. Only a handful of Class S phenomenon operators are still alive.",
       "hyperlinks": [
         {
-          "start": 79,
-          "end": 99,
+          "start": 85,
+          "end": 105,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 31,
           "end": 36,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　フリークス発生当初の混乱で資料が散逸しているため、完全な形のデータが存\n在していない。\n　パーソナルデータの管理が厳重だったこともあり、身元とクラスが一致してい\nるセレクテッド・チルドレンはほとんどいない。\n　また大半が、すでに死亡している。\n　把握されている範囲では、",
-      "english": "Records were lost amid the chaos when the freaks first appeared, leaving no complete data. Personal data was also kept under stringent security, and almost no Selected Children can now be matched conclusively to both an identity and a class. Most of them are already dead. As far as is known:",
+      "english": "Records were scattered in the confusion when the freaks first appeared. No complete set of data survives. Personal information was so closely guarded that in very few cases can we match a Selected Child’s identity to their class. Most are already dead. To the best of our knowledge:",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　具体的な能力についてはまったく資料が存在しない。",
-      "english": "No records whatsoever exist regarding their specific abilities.",
+      "english": "There is no record at all of their specific abilities.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　それは機密だからではなく、単にセレクテッド・チルドレン自身が自らの発展\n方向を定める仕様だからである。\n　ある種の自己進化的な作用によって、環境状況に最適の育ち方をすることが予\n測されるが……当人の意志による偏差が軽視できず、実質予測不能である。",
-      "english": "This is not because the information is classified. Rather, the Selected Children are simply designed to determine their own course of development. Through a form of self-directed evolution, they are expected to develop in the manner best suited to their environment... but deviations arising from their own will are too significant to ignore, rendering meaningful prediction impossible.",
+      "english": "Not because the information is classified, but simply because the Selected Children are designed to choose their own course of development. A kind of self-directed evolution should allow them to develop along the lines best suited to their environment... but their own will introduces too great a margin of error. In practice, prediction is impossible.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -80,7 +80,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　スペックとしてはあらゆる現象行使者の中でも最高値であること、そして個体\n保持のため派生分野から身体増強技術が投じられていることの他、クラスＳ同士\nでもハードウェア的共通点は存在しない。",
-      "english": "Apart from possessing the highest specifications of any phenomenon operator and receiving physical enhancement from derivative fields to preserve the individual, members of Class S share no common hardware even among themselves.",
+      "english": "In terms of hardware, members of Class S have only two things in common. Their specifications are the highest of any phenomenon operator, and each has undergone physical enhancement using technology from derivative fields to preserve the individual.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -91,7 +91,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　ランクＳ……セレクテッド・チルドレンとは、全ての現象行使者たちの頂点に\n君臨する、王である。",
-      "english": "Rank S—the Selected Children—are the kings who reign at the summit of all phenomenon operators.",
+      "english": "Rank S—the Selected Children—are kings. They reign supreme over all phenomenon operators.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

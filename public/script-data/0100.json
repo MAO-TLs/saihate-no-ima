@@ -17,7 +17,7 @@
           "start": 11,
           "end": 30,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 7,
           "end": 12,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　組織管理下にある現象行使者の中でも、特定方向の加減速処置を受けていない\n者、特異な個性を発揮していない者等を指す。\n　端的に言えば、平均的なＵＳＥＲを集めたクラスだ。",
-      "english": "Among phenomenon operators under organizational control, this class includes those who have undergone no targeted acceleration or deceleration, those who display no unusual individual traits, and so on. Put simply, this is the class for average USERs.",
+      "english": "Of the phenomenon operators under organizational control, this class takes in those who have undergone no targeted acceleration or deceleration, those who show no distinctive traits, and so on. In short, it’s the class for average USERs.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　当然ながらその数も最多であり、ＧＶＰの主要なユニットとして機能すること\nが期待されている。",
-      "english": "They are naturally the most numerous and are expected to serve as the GVP's primary units.",
+      "english": "As one would expect, they make up the largest class and are expected to serve as the GVP’s primary units.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　クラスＣ＋……コネクテッド・チルドレンとは、群として機能することが要求\nされる組織の中核となる能力者群である。",
-      "english": "Class C+—the Connected Children—are a core group of ability users within the organization, required to function as a group.",
+      "english": "Class C+—the Connected Children—are the group of ability users at the heart of the organization. They must function as a group.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

@@ -17,7 +17,7 @@
           "start": 11,
           "end": 30,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 7,
           "end": 12,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　特殊クラスである。\n　ここに属する者は、本来高いスペックを持ってはいるが、様々な要件によって\n減速処置を施されている者たちである。",
-      "english": "This is a special class. Its members originally possessed high specifications but, for various reasons, have undergone deceleration treatment.",
+      "english": "This is a special class. Its members have high specifications by nature but have undergone deceleration treatment for a variety of reasons.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　その理由は無数に存在するが、たとえば投薬ミスによって一部脳機能維持が困\n難になると、その他の健常な部位との歩調が取れなくなることがある。\n　場合によっては自壊に至ることもあり、そのような場合は意図的に各機能を常\n人レベルまで引き落とすことで延命をはかるのである。",
-      "english": "The reasons are innumerable. A medication error may, for example, make it difficult to sustain some brain functions, leaving the affected region unable to keep pace with the other, healthy regions. In some cases this can lead to self-destruction. To prolong life in such cases, each function is deliberately reduced to the level of an ordinary person.",
+      "english": "There are countless reasons for doing so. A medication error, for instance, can make it hard to sustain certain brain functions. The affected areas may fall out of step with the healthy ones, sometimes to the point of self-destruction. In such cases, an attempt is made to prolong life by deliberately reducing all functions to ordinary human levels.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　スペックは低下し現象行使者としての力も激減するが、一個のＵＳＥＲとして\nはカウントされ、有用である。\n　そのため廃棄されることは滅多になく、クラスＤ＋として引退生活を許さ\nれる。",
-      "english": "Their specifications decline and their power as phenomenon operators is drastically reduced, but they still count as individual USERs and retain practical value. They are therefore rarely disposed of and, as members of Class D+, are permitted to live in retirement.",
+      "english": "Their specifications drop and they lose much of their power as phenomenon operators. Each still counts as one USER, however, and is therefore of use. They are seldom disposed of. As members of Class D+, they are permitted to live in retirement.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　多くの場合、他のＵＳＥＲから阻害されるが、敬われる場合もある。\n　投薬その他実験対象から外れ罪悪感が抹消されるためか、それまでチルドレン\nには機械的な対応を見せていた研究員からの感情移入が多く見られる。",
-      "english": "They are often shunned by other USERs, though some instead treat them with respect. Perhaps because removing them from drug trials and other experiments erases the researchers' guilt, those who once treated the Children like machines often develop emotional attachments to them.",
+      "english": "Other USERs often shun them, though some accord them considerable respect. Researchers who once dealt with the Children in a purely mechanical fashion often grow attached to them, perhaps because the researchers feel no more guilt once the Children are taken out of drug trials and other experiments.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　古くは超能力者、サイキッカー、ＰＳＩ能力者、エスパーなどとも呼ばれた。\n　いわゆる超常現象を引き起こす者たちである。",
-      "english": "In the past, they were also called psychics, PSI users, espers, and other names. They are people capable of producing what were once called paranormal phenomena.",
+      "english": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　前世紀のそれは、死者との交心、心霊治療、透視、念動など、メカニズムの解\n明できない、奇跡に近いものとされていた。\n　現象行使者とは、生化学と分子生物学によって人類に実装された、現象操作能\n力保持者のことである。",
-      "english": "In the previous century, communication with the dead, spiritual healing, clairvoyance, psychokinesis, and similar feats were treated as near-miracles whose mechanisms could not be explained. A phenomenon operator, by contrast, is someone endowed through biochemistry and molecular biology with the ability to manipulate phenomena.",
+      "english": "In the last century, communication with the dead, spiritual healing, clairvoyance and psychokinesis were all but miracles. No one could explain how they worked. A phenomenon operator, by contrast, is a human being in whom biochemistry and molecular biology have installed the capacity to manipulate phenomena.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　神への祈願は必要ではない。",
-      "english": "No prayer to a god is required.",
+      "english": "No need to pray to a god.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -77,7 +77,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　呪文の詠唱は必要ではない。",
-      "english": "No incantation need be spoken.",
+      "english": "No need to chant a spell.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　単に現象と呼ばれる。\n　そしてそれを扱う者を、現象行使者と呼ぶ。\n　その力の発現具合や純度に応じて、ランクわけがされる。",
-      "english": "They are called simply phenomena. Those who wield them are known as phenomenon operators. Operators are divided into ranks according to the degree and purity of their powers' manifestation.",
+      "english": "They are simply phenomena. Those who wield them are called phenomenon operators. Their rank depends on how fully and how purely their powers manifest themselves.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -116,7 +116,7 @@
           "start": 0,
           "end": 7,
           "targetRef": "saihate:hyperlinks:0103:000010",
-          "preview": "Command individuals who rank above every other USER. Only a handful of Class S phenomenon operators "
+          "preview": "Command individuals at the very top of the USER hierarchy. Only a handful of Class S phenomenon operators are still alive."
         },
         {
           "start": 8,
@@ -163,40 +163,60 @@
       ],
       "japaneseHyperlinks": [
         {
+          "start": 3,
+          "end": 7,
+          "targetRef": "saihate:hyperlinks:0103:000010",
+          "preview": "Command individuals at the very top of the USER hierarchy. Only a handful of Class S phenomenon operators are still alive.",
+          "alternatives": []
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "targetRef": "saihate:hyperlinks:0097:000010",
+          "preview": "A Class A+ phenomenon operator.",
+          "alternatives": []
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "targetRef": "saihate:hyperlinks:0096:000010",
+          "preview": "A Class A phenomenon operator.",
+          "alternatives": []
+        },
+        {
+          "start": 22,
+          "end": 26,
+          "targetRef": "saihate:hyperlinks:0098:000010",
+          "preview": "A Class B phenomenon operator.",
+          "alternatives": []
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "targetRef": "saihate:hyperlinks:0100:000010",
+          "preview": "A Class C+ phenomenon operator.",
+          "alternatives": []
+        },
+        {
+          "start": 35,
+          "end": 39,
+          "targetRef": "saihate:hyperlinks:0099:000010",
+          "preview": "A Class C phenomenon operator.",
+          "alternatives": []
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "targetRef": "saihate:hyperlinks:0102:000010",
+          "preview": "A Class D+ phenomenon operator.",
+          "alternatives": []
+        },
+        {
           "start": 48,
           "end": 52,
-          "targetRef": "saihate:hyperlinks:0103:000010",
-          "preview": "Command individuals who rank above every other USER. Only a handful of Class S phenomenon operators ",
-          "alternatives": [
-            {
-              "targetRef": "saihate:hyperlinks:0097:000010",
-              "preview": "A Class A+ phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0096:000010",
-              "preview": "A Class A phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0098:000010",
-              "preview": "A Class B phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0100:000010",
-              "preview": "A Class C+ phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0099:000010",
-              "preview": "A Class C phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0102:000010",
-              "preview": "A Class D+ phenomenon operator."
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0101:000010",
-              "preview": "A Class D phenomenon operator."
-            }
-          ]
+          "targetRef": "saihate:hyperlinks:0101:000010",
+          "preview": "A Class D phenomenon operator.",
+          "alternatives": []
         }
       ]
     },
@@ -207,7 +227,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　必ずしも上級クラスは万能性を示すものではないが、総じて上に行くほど強力\nな力を発揮する。",
-      "english": "A higher class does not necessarily indicate greater versatility, but as a rule, the higher the class, the greater the power it can bring to bear.",
+      "english": "A higher class does not necessarily imply greater versatility. As a rule, though, the higher the class, the more power its members can wield.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -218,7 +238,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　彼らは投薬脳改良ならびに特殊な教育による弊害で、人間性にダメージを受け\nることが多い。\n　失うかわりに得た力を行使する者……彼らはＵＳＥＲと呼ばれる。",
-      "english": "Drug-based brain modification and specialized education often damage their humanity. Those who wield the power gained in exchange for what they lost… are known as USERs.",
+      "english": "The drugs used to modify their brains and the special education they receive often cost them some of their humanity. Those who wield the power they gained in exchange for what they lost... are called USERs.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

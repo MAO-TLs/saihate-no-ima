@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　このリンクがあるということは、忍が覚醒しなか\nった場合についての対処が、記録されているという\nことだ。",
-      "english": "The presence of this link meant that someone had recorded what to do if Shinobu failed to awaken.",
+      "english": "If the link was there, someone had left a record of what to do if Shinobu didn’t wake up.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　千鳥の発案だということは聞いている。\n　ならば、記録者は千鳥本人である可能性もあった。",
-      "english": "He had heard that the idea came from Chidori. It was possible, then, that Chidori herself had made the record.",
+      "english": "He’d heard it was Chidori’s idea. Maybe Chidori herself had left it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（…………）",
-      "english": "(…………)",
+      "english": "(............)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ためらいはある。\n　が、躊躇はしない。\n　忍は導かれるに任せた。",
-      "english": "He was reluctant. But he did not hesitate. Shinobu let it guide him.",
+      "english": "He had his doubts. He didn’t hesitate. Shinobu let the link take him where it would.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -55,7 +55,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　一個の情報体となって、忍は距離の概念のない世\n界を目的地に進む。",
-      "english": "As a single information entity, Shinobu moved toward his destination through a world where the concept of distance did not exist.",
+      "english": "A single entity made of information, Shinobu made his way to his destination through a world where distance meant nothing.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -72,7 +72,7 @@
           "start": 35,
           "end": 38,
           "targetRef": "saihate:hyperlinks:0113:000009",
-          "preview": "The Canadian scholar M. McLuhan developed a wide-ranging theory of media, chiefly through his publis"
+          "preview": "In a series of books, the Canadian scholar M. McLuhan developed a wide-ranging theory of media."
         },
         {
           "start": 4,
@@ -83,16 +83,18 @@
       ],
       "japaneseHyperlinks": [
         {
+          "start": 1,
+          "end": 4,
+          "targetRef": "saihate:hyperlinks:0113:000009",
+          "preview": "In a series of books, the Canadian scholar M. McLuhan developed a wide-ranging theory of media.",
+          "alternatives": []
+        },
+        {
           "start": 8,
           "end": 19,
-          "targetRef": "saihate:hyperlinks:0113:000009",
-          "preview": "The Canadian scholar M. McLuhan developed a wide-ranging theory of media, chiefly through his publis",
-          "alternatives": [
-            {
-              "targetRef": "saihate:hyperlinks:0116:000009",
-              "preview": "Also known as the Chemical Network (CN) or the Imaginary Network (IN)."
-            }
-          ]
+          "targetRef": "saihate:hyperlinks:0116:000009",
+          "preview": "Also known as the Chemical Network (CN) or the Imaginary Network (IN).",
+          "alternatives": []
         }
       ]
     },
@@ -103,7 +105,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　環境だけが先攻して存在していたことになる。\n　アクセス制限もない。罰則もない。罰則を実行す\nる機関さえ存在していない。",
-      "english": "The environment had simply come into being ahead of everything else. No access restrictions. No penalties. Not even an institution to enforce them.",
+      "english": "Only the environment itself had come into being ahead of time. No restrictions on access. No penalties. Not even an agency to enforce them.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -114,7 +116,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　アクセスする側がＵＳＥＲであれば、誰でも利用\nできた。",
-      "english": "Anyone could use it, provided the person accessing it was a USER.",
+      "english": "Any USER could use it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -125,7 +127,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　よってトラフィックの流れは、そのまま使用の痕\n跡を意味する。",
-      "english": "Thus the flow of traffic was itself a trace of use.",
+      "english": "The traffic itself told the story of how people used it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -136,7 +138,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　野放図に使用されている、ということだ。",
-      "english": "In short, people used it however they pleased.",
+      "english": "Any way they pleased.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -147,7 +149,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（けど……１１年の間に、\n　よくここまでまとまったもんだ……）",
-      "english": "(Still… it's impressive how well it managed to organize itself over eleven years…)",
+      "english": "(Still... it’s amazing how well they’ve got it all organized in eleven years...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -158,7 +160,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　言ってみれば無法地帯である。\n　もっと殺伐とした環境を予測していた。",
-      "english": "It was lawless territory, in a word. He had expected a far more brutal environment.",
+      "english": "This was lawless territory, after all. He’d expected something a lot nastier.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -169,7 +171,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（掲示板も普通に用いられているみたいだし……）",
-      "english": "(It looks as if people are even using message boards normally…)",
+      "english": "(Even the message boards look pretty normal...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -180,7 +182,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　暗黙の了解というものは、生まれるらしい。\n　いずれ忍が完動した時、労力はそれほど必要ない\nかも知れない。",
-      "english": "It seemed unwritten rules did emerge. Once Shinobu became fully operational, bringing it under control might not require much effort.",
+      "english": "Apparently people did come to an understanding without having to spell it out. Once Shinobu was fully operational, he might not have much work to do.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -191,7 +193,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そして……忍は共有ディレクトリに接触した。",
-      "english": "And then… Shinobu came into contact with the shared directory.",
+      "english": "And then... Shinobu came into contact with the shared directory.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -202,7 +204,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（有志によって、同種の情報がソートされているん\n　だ……）",
-      "english": "(Volunteers are sorting similar kinds of information together…)",
+      "english": "(Volunteers have been sorting the information by type...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -213,7 +215,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　意識を端末とする有機ネットでは、情報の取り込\nみが極めて容易となる。",
-      "english": "On an organic network where conscious minds served as terminals, information was extraordinarily easy to import.",
+      "english": "On the Organic Net, where consciousness itself served as a terminal, importing information was child’s play.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -224,7 +226,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　目にした画像をそのまま取り込み、耳にした内容\nを音声データとして残し、見たままの映像を録画する。",
-      "english": "Images could be taken in exactly as the eye saw them, anything heard preserved as audio data, and scenes recorded exactly as they appeared.",
+      "english": "You could capture a picture just as you saw it, save what you heard as audio data, record a scene exactly as it unfolded before your eyes.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -235,7 +237,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　その有用性に疑問の余地はない。\n　言語の壁さえも、意識の前では対処できない問題\nとはならない。",
-      "english": "Its utility was beyond dispute. Even language barriers were problems consciousness could overcome.",
+      "english": "There was no denying how useful that was. With consciousness involved, even the language barrier was surmountable.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -246,7 +248,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　事実これは、一種の化学反応による対話なのだ。\n　蓄積された情報データもまた、大気中の微生物が\nたくわえているわけではない。",
-      "english": "This was, in fact, communication conducted through a kind of chemical reaction. Nor was the accumulated information actually stored by microorganisms in the atmosphere.",
+      "english": "What took place was, in fact, a kind of conversation by chemical reaction. And it wasn’t as if the microorganisms in the air kept a store of all the information that had accumulated.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -257,11 +259,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　情報は敷衍し、ミーム全体に断片的に保持されて\nいる。",
-      "english": "Information spread outward and was held in fragments across the totality of memes.",
+      "english": "The information spread, and fragments of it were stored throughout the population of memes.",
       "hyperlinks": [
         {
-          "start": 76,
-          "end": 81,
+          "start": 85,
+          "end": 90,
           "targetRef": "saihate:hyperlinks:0124:000009",
           "preview": "• What Is a Meme?"
         }
@@ -282,7 +284,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ユーザーの一人が、データの一部でも記憶してい\nれば、それも有効キャッシュとなる。",
-      "english": "If even one user remembered some portion of the data, that too served as a valid cache.",
+      "english": "If a single user remembered even part of the data, that memory too was a valid cache.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -293,7 +295,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（さて、と……もう一階層……）",
-      "english": "(All right… down one more level…)",
+      "english": "(All right... down one more level...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -326,7 +328,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（パスがかかっているんじゃな……検索でもしない\n　といけないのかな？）",
-      "english": "(So there's a password on it… Do I need to run a search or something?)",
+      "english": "(So there’s a password on it... Do I need to run a search or something?)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -348,7 +350,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　検索の概念は、端末ＵＳＥＲの多くが知識として\n持つものであるだろうから、当然それは再現されて\nいるはずだった。",
-      "english": "Most terminal USERs would presumably possess the concept of a search as ordinary knowledge. It should therefore have been reproduced here.",
+      "english": "Most terminal USERs presumably knew what a search was. The concept ought to have been reproduced here as a matter of course.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -359,7 +361,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　プログラマが開発しなければ、機能が追加できな\nいということはＣＮにはない。",
-      "english": "The CN did not require a programmer to develop a function before it could be added.",
+      "english": "On the CN you didn’t have to wait for a programmer to develop a new feature before you could add it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -370,7 +372,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（ＧＶＰに関する共有ディレクトリにかかっている\n　パスについて……か）",
-      "english": "(Let's see… the password on the GVP shared directory.)",
+      "english": "(Let’s see... the password on the GVP shared directory.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -381,7 +383,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ローカル検索と同じ要領で、忍はコマンドを発した。",
-      "english": "Shinobu issued the command in the same manner as a local search.",
+      "english": "Shinobu issued the command just as he would for a local search.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -425,7 +427,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（すごいや。万歳。さっそく見よう）",
-      "english": "(Amazing. Hooray. Let's take a look.)",
+      "english": "(Wow. Hooray. Let’s see it.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -436,7 +438,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　なーんちゃって、うっちょっぱらっぴ！！\n　騙された哀れなる童貞よ、ここには貴様の求めるも\nのはないぞよ？\n　貴様のような低レベルＵＳＥＲは―――（言語化不\n可能な概念的悪口雑言＋罵詈讒謗）！！\n　そーいうわけで、俺の尻を舐めたかったら顔を洗っ\nて出直しな。\n　よだれを垂らしてるうちは、ペロペロさせてやるわ\nけにはいかないぜ！\n　じゃあな、嘴の黄色いヒヨコちゃん！",
-      "english": "Psych! Gotcha, sucker!! O wretched virgin, duped by the bait: what you seek is not to be found here! A low-level USER like you deserves—(conceptual abuse and slander that cannot be put into words)!! So if you want to lick my ass, wash your face and come back when you've gotten your act together. As long as you're still drooling, there's no way I'm letting you lick away! Later, little yellow-beaked chick!",
+      "english": "Siiiike! Made ya look!! O thou poor deluded virgin, that which thou seekest is not here! A low-level USER like thee—(conceptual insults, abuse and slander beyond the power of language to express)!! So if you wanna lick my ass, go wash your face and try again. I’m not letting you get a single lick in while you’re still drooling! Bye-bye, little chickie, still yellow around the beak!",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -458,7 +460,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（……………………）",
-      "english": "(……………………)",
+      "english": "(........................)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -469,7 +471,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（すごく……腹立つ…………）",
-      "english": "(That was… incredibly irritating…………)",
+      "english": "(That really... pisses me off............)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -480,7 +482,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（……いつか絶対、\n　当事者を見つけて罰してやる……）",
-      "english": "(…Someday, I swear, I'll find whoever did that and punish them…)",
+      "english": "(...One of these days I’m going to find whoever did that and punish them...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -491,7 +493,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（とにかく、もう一度パス入力画面に飛んでみよう）",
-      "english": "(For now, I'll try jumping back to the password screen.)",
+      "english": "(Anyway, back to the password screen.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -502,7 +504,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（さて……）",
-      "english": "(Right…)",
+      "english": "(Right...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -535,7 +537,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（適当に、打ち込んでみようか？）",
-      "english": "(Should I try putting in something at random?)",
+      "english": "(Maybe I’ll just try something at random.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -590,7 +592,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　無数の可能性が脳裏をよぎって、げんなりする忍。",
-      "english": "Countless possibilities raced through Shinobu's mind. His heart sank.",
+      "english": "Countless possibilities raced through Shinobu’s mind. His heart sank.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -601,7 +603,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍個人の演算能力で、パターニングを継続して試\nすことはできるだろうが……考え得る組み合わせは\n無限に近い。",
-      "english": "Shinobu's individual processing power might let him keep trying patterns indefinitely, but… the number of conceivable combinations was all but infinite.",
+      "english": "With his own processing power, Shinobu could probably go on trying one pattern after another... but the number of possible combinations was practically infinite.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -612,7 +614,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　正解につきあたる可能性は、天文学的な地平の彼\n方だ。",
-      "english": "The odds of landing on the correct answer lay somewhere beyond an astronomical horizon.",
+      "english": "His chances of hitting on the right one lay somewhere beyond the astronomical horizon.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -689,7 +691,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（……パスは？）",
-      "english": "(…What about the password?)",
+      "english": "(...What about the password?)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -711,7 +713,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（バグ？　そんなことが……………………あるか。\n　管理人いないし）",
-      "english": "(A bug? Could something like that… happen? Sure. There's no administrator.)",
+      "english": "(A bug? Is that even........................ Yeah, I guess it is. No one’s running the place.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -722,7 +724,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（復帰したら、仕事、積まれていそうだな……）",
-      "english": "(I'll probably have a mountain of work waiting when I'm back…)",
+      "english": "(Bet the work’s piling up for me while I’m gone...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -733,7 +735,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ともあれ、情報を探ることにした。\n　ただし黒く塗りつぶされたチェック・ボックス概\n念は、選ぶことが出来ない。",
-      "english": "In any event, he began examining the information. The conceptual check boxes that had been blacked out, however, could not be selected.",
+      "english": "Anyway, he decided to look through the information. The blacked-out boxes were concepts he couldn’t select.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -744,31 +746,31 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "□ＧＶＰ\n　\n□軍用概念／投射弾道学によるスタティック・エナジーの研究報告\n　\n□医療概念／ＥＳセルの問題点\n　\n□心海探査船こころうみ６０００＋／グレーター・ワーム感知記録\n　\n■ライブカメラ／ホワイトハウス\n　\n■ライブカメラ／国会議事堂\n　\n■ライブカメラ／その他\n　\n□空き領域",
-      "english": "□ GVP\n\n□ Military Concepts / Research Report on Static Energy under Projection Ballistics\n\n□ Medical Concepts / Problems with ES Cells\n\n□ Sea-of-the-Mind Survey Vessel Kokoroumi 6000+ / Greater Worm Detection Log\n\n■ Live Camera / White House\n\n■ Live Camera / National Diet Building\n\n■ Live Camera / Other\n\n□ Blank Area",
+      "english": "□ GVP\n\n□ Military Concepts / Research Report on Static Energy under Projection Ballistics\n\n□ Medical Concepts / Problems with ES Cells\n\n□ Sea-of-the-Mind Survey Vessel Kokoroumi 6000+ / Greater Worm Detection Log\n\n■ Live Camera / White House\n\n■ Live Camera / National Diet Building\n\n■ Live Camera / Other\n\n□ Free Space",
       "hyperlinks": [
         {
           "start": 2,
           "end": 5,
           "targetRef": "saihate:hyperlinks:0113:000009",
-          "preview": "The Canadian scholar M. McLuhan developed a wide-ranging theory of media, chiefly through his publis"
+          "preview": "In a series of books, the Canadian scholar M. McLuhan developed a wide-ranging theory of media."
         },
         {
           "start": 9,
           "end": 89,
           "targetRef": "saihate:hyperlinks:0135:000009",
-          "preview": "This document contains extracts from a report on research into the military applications of phenomen"
+          "preview": "The following excerpts are from a report by the Seventh Institute of Derivative Phenomenology in Arizona on its research into military applications of phenomenal power."
         },
         {
           "start": 93,
           "end": 134,
           "targetRef": "saihate:hyperlinks:0129:000013",
-          "preview": "Minami"
+          "preview": "“...So ES cells really do have extraordinary powers of regeneration.”"
         },
         {
           "start": 138,
           "end": 212,
           "targetRef": "saihate:hyperlinks:0143:000009",
-          "preview": "Whether or not one accepts Jung's theories wholesale, the existence of the collective unconscious ha"
+          "preview": "Whether or not one takes the whole of Jung’s teaching on faith, the existence of the collective unconscious has been confirmed."
         },
         {
           "start": 308,
@@ -779,28 +781,39 @@
       ],
       "japaneseHyperlinks": [
         {
+          "start": 1,
+          "end": 4,
+          "targetRef": "saihate:hyperlinks:0113:000009",
+          "preview": "In a series of books, the Canadian scholar M. McLuhan developed a wide-ranging theory of media.",
+          "alternatives": []
+        },
+        {
+          "start": 8,
+          "end": 37,
+          "targetRef": "saihate:hyperlinks:0135:000009",
+          "preview": "The following excerpts are from a report by the Seventh Institute of Derivative Phenomenology in Arizona on its research into military applications of phenomenal power.",
+          "alternatives": []
+        },
+        {
+          "start": 41,
+          "end": 54,
+          "targetRef": "saihate:hyperlinks:0129:000013",
+          "preview": "“...So ES cells really do have extraordinary powers of regeneration.”",
+          "alternatives": []
+        },
+        {
+          "start": 58,
+          "end": 87,
+          "targetRef": "saihate:hyperlinks:0143:000009",
+          "preview": "Whether or not one takes the whole of Jung’s teaching on faith, the existence of the collective unconscious has been confirmed.",
+          "alternatives": []
+        },
+        {
           "start": 139,
           "end": 143,
-          "targetRef": "saihate:hyperlinks:0113:000009",
-          "preview": "The Canadian scholar M. McLuhan developed a wide-ranging theory of media, chiefly through his publis",
-          "alternatives": [
-            {
-              "targetRef": "saihate:hyperlinks:0135:000009",
-              "preview": "This document contains extracts from a report on research into the military applications of phenomen"
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0129:000013",
-              "preview": "Minami"
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0143:000009",
-              "preview": "Whether or not one accepts Jung's theories wholesale, the existence of the collective unconscious ha"
-            },
-            {
-              "targetRef": "saihate:hyperlinks:0132:000011",
-              "preview": "…"
-            }
-          ]
+          "targetRef": "saihate:hyperlinks:0132:000011",
+          "preview": "......",
+          "alternatives": []
         }
       ]
     }

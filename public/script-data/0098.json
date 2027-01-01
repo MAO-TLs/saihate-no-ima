@@ -17,7 +17,7 @@
           "start": 10,
           "end": 29,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 6,
           "end": 11,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　現象行使者の力は、脳内活動によって発現されるものである。\n　外界に備わった既存の力に干渉することで熱力を生むものも多いが、いずれに\nしてもそれを起動するためのイグニッションキーはユーザー側にある。",
-      "english": "A phenomenon operator's power manifests through activity within the brain. Many generate thermal power by interfering with forces already present in the outside world, but in every case, the ignition key lies with the user.",
+      "english": "A phenomenon operator’s power manifests itself through brain activity. Many operators generate heat by interfering with forces already at work in the outside world. In every case, though, it’s the user who holds the ignition key.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　情報処理のために分化したこの細胞は、球形の本体と長い突起（神経軸索）か\nら構成されている。\n　各種イオンチャンネル（神経伝達物質の遊離機構）を有し、電気的パルスを送\n信する機能、他の神経細胞からのパルスを受信する受容体を持つ。",
-      "english": "This cell, specialized for processing information, consists of a spherical body and a long projection known as an axon. It has various ion channels—the mechanisms that release neurotransmitters—and can transmit electrical impulses; it also has receptors that receive impulses from other nerve cells.",
+      "english": "Specialized for processing information, this cell consists of a spherical body and a long projection (the axon). It has a variety of ion channels (mechanisms for releasing neurotransmitters), the ability to send electrical impulses and receptors that pick up impulses from other nerve cells.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -91,7 +91,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　送信情報は、軸索を通って末端に向かう。\n　隣のニューロンとの間には、わずかの距離があり、これを越境するため神経伝\n達物質を用いることは有名である。\n　こちらの速度に干渉することは難しい。\n　しかし軸索を伝わる速度を調整することはそう複雑ではない。",
-      "english": "The information being transmitted travels down the axon toward its terminal. A minute gap separates that terminal from the neighboring neuron; as is well known, neurotransmitters bridge that gap. The speed of this process is difficult to alter. The speed at which a signal travels along the axon, however, is not so difficult to adjust.",
+      "english": "The signal travels down the axon to its tip. As is well known, neurotransmitters carry it across the tiny gap that separates it from the next neuron. It’s hard to change the speed at which the signal crosses that gap. Adjusting the speed at which it travels down the axon is a much simpler matter.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -102,7 +102,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　神経細胞の軸索は、シュワン細胞（オリゴデンドログリア細胞）によって被覆\nされ、絶縁されている。\n　これをミエリン鞘と呼び、被覆された神経を有髄線維と称する。\n　鞘は完全に軸索を取り巻いているわけではなく、一定間隔でわずかな隙間を空\nけている。\n　このランビエ絞輪と呼ばれる隙間を利用して、跳躍伝導が行われる。",
-      "english": "The axon of a nerve cell is covered and insulated by Schwann cells—or oligodendroglia. This covering is called the myelin sheath, and nerves so covered are known as myelinated fibers. The sheath does not surround the axon without interruption, but leaves small gaps at regular intervals. These gaps, known as nodes of Ranvier, enable saltatory conduction.",
+      "english": "Schwann cells (oligodendroglia) cover and insulate the axon. This covering is called the myelin sheath, and nerves with such a sheath are known as myelinated fibers. The sheath isn’t continuous. It leaves tiny gaps at regular intervals. These gaps, the nodes of Ranvier, make saltatory conduction possible.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -113,7 +113,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　絶縁されていない場合、近隣の神経繊維との電気的干渉によって混信が\n起こる。\n　たとえば無髄神経しか持たない単純な構造の生物には、この不効率を補うため\n神経そのものを太くして伝導速度を稼いでいるものもいる。",
-      "english": "Without insulation, electrical interference from nearby nerve fibers produces crosstalk. Some simple organisms possessing only unmyelinated nerves compensate for this inefficiency by making the nerves themselves thicker to increase conduction speed.",
+      "english": "Without insulation, electrical interference from neighboring nerve fibers causes crosstalk. Some simple organisms with only unmyelinated nerves compensate for this inefficiency with thicker nerves that conduct impulses faster.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -124,7 +124,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　電線は被覆されることで、導電性を高め漏電を抑制する。\n　しかし人体は体液で満たされており、非常に漏電が発生しやすい環境である。\n　特に軸索内部の伝導は、元来極めて効率が悪いのだ。\n　そこで減衰を抑えるため、ランビエ絞輪を利用する。",
-      "english": "Covering an electrical wire improves its conductivity and suppresses current leakage. The human body, however, is filled with fluid and provides an environment highly conducive to such leakage. Conduction within the axon is inherently and exceptionally inefficient. The nodes of Ranvier are therefore used to limit attenuation.",
+      "english": "Insulating a wire improves conductivity and reduces current leakage. The human body, however, is full of fluid, making it particularly prone to leakage. Conduction inside the axon is extremely inefficient to begin with. This is where the nodes of Ranvier come in, limiting attenuation.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -157,7 +157,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　人の神経伝達速度は最大秒速１２０メートルほどである。\n　人体のサイズに対しては充分な速度ではあるし、先に説明した無髄神経では秒\n速１メートル前後にまで下がることを考えれば、望みうる最善の構造であると言\nえる。\n　が、実戦ではそれでも不足することがある。",
-      "english": "Human nerve conduction reaches a maximum speed of approximately 120 meters per second. That is fast enough for a body of human dimensions, and considering that the unmyelinated nerves described above fall to approximately one meter per second, it is arguably the best structure one could hope for. Even so, it sometimes proves insufficient in actual combat.",
+      "english": "In humans, nerve impulses travel at up to about 120 meters per second. That’s plenty fast enough for a body the size of ours. Given that the figure drops to around one meter per second in the unmyelinated nerves described above, it’s arguably the best design we could hope for. In combat, though, even that can be too slow.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -168,7 +168,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そこでランビエ絞輪間の距離を調整し、各種ＡＴＰ等機能面全体に干渉する、\n高度な伝達速度加速技術が存在する。\n　クラスＡでも用いられている加速技術である。",
-      "english": "An advanced technology therefore exists that accelerates transmission by adjusting the intervals between nodes of Ranvier and manipulating the entire functional system, including its various ATP processes. This acceleration technology is also used in Class A.",
+      "english": "Hence the development of an advanced technique that speeds up transmission by adjusting the spacing between nodes of Ranvier and intervening across the full range of functions, including various ATP processes. Class A also makes use of this technique.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -179,7 +179,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　同クラスではさらに化学物質生産速度自体にも調整が加えられているが、クラ\nスＢ＋では情報処速度の向上に主眼が置かれている。\n　スペックは固定され、クラスＡに求められる状況ごとの対応能力はオミットさ\nれている。",
-      "english": "In that class, the rate of chemical production itself is also adjusted. Class B+, however, emphasizes improvement of information-processing speed. Its capabilities are fixed; the capacity to adapt to different situations, required of Class A, has been omitted.",
+      "english": "In Class A, the rate of chemical production itself is adjusted as well. Class B+, on the other hand, focuses on information-processing speed. Its specifications are fixed. Gone is the ability to adapt to changing circumstances required of Class A.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -190,7 +190,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　クラスＢ……ベルテッド・チルドレンとは、生化学的アプローチによってミエ\nリン・ベルトを調整された能力者たちである。",
-      "english": "Class B—the Belted Children—are ability users whose myelin belts have been adjusted through a biochemical approach.",
+      "english": "Class B—the Belted Children—are ability users whose myelin belts have been adjusted by biochemical means.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

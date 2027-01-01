@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　片方は、少年と言って良い年代。私服着用。\n　片方は大人。だがそれでも若い。二十代後半。白衣。",
-      "english": "One was young enough to be called a boy. He wore ordinary clothes. The other was an adult, though still young—late twenties. A lab coat.",
+      "english": "One still a boy, or near enough. Street clothes. The other a grown man, though still young. Late twenties. Lab coat.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　結線された冷たい機械同士の、送受信を思わせる\n会話。",
-      "english": "Their conversation called to mind cold machines, wired together, sending and receiving.",
+      "english": "A conversation like the exchange of signals between two cold machines wired together.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "若い男",
       "speakerEn": "Young Man",
       "japanese": "「ナンセンス、じゃありませんか？」",
-      "english": "“Isn't that... nonsense?”",
+      "english": "“Isn’t that... nonsense?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,7 +110,7 @@
       "speakerJa": "若い男",
       "speakerEn": "Young Man",
       "japanese": "「適切かどうか気になります」",
-      "english": "“I'm concerned it may not be appropriate.”",
+      "english": "“I question whether it’s appropriate.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -121,7 +121,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「君は完璧主義者だとは聞いている。しかし過ぎた\n　管理は、モチベーションを低下させることを知る\n　べきだ。もう君は、実験体ではないのだから」",
-      "english": "“I hear you're a perfectionist. But you should know that too much control erodes motivation. You are no longer a test subject yourself.”",
+      "english": "“I hear you’re a perfectionist. But you should know that too much control erodes motivation. You are no longer a test subject yourself.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -143,7 +143,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「自分が気にならないからといって、そこにある病\n　巣を無視することの方が不適切ではないかな？」",
-      "english": "“Isn't it more inappropriate to ignore a pathology simply because it doesn't trouble you?”",
+      "english": "“Would it not be rather less appropriate to ignore a pathology simply because it gives you no trouble?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -220,7 +220,7 @@
       "speakerJa": "若い男",
       "speakerEn": "Young Man",
       "japanese": "「それはもちろん。ですが言っていることに間違い\n　はないと思います」",
-      "english": "“Of course I do. But I don't think that makes what I said any less true.”",
+      "english": "“Of course I do. But I don’t think that makes what I said any less true.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -231,7 +231,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「感情を取り払うことはリスクだらけだ。\n　うまく適合するかどうかは、微妙だな」",
-      "english": "“Removing emotion carries enormous risk. There is no guarantee the subject will adapt.”",
+      "english": "“Removing emotion entails any number of risks. Whether the subject will adapt is an open question.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -253,7 +253,7 @@
       "speakerJa": "若い男",
       "speakerEn": "Young Man",
       "japanese": "「まさか……」",
-      "english": "“You can't mean...”",
+      "english": "“You can’t mean...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -275,7 +275,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「強い恐怖や闘争本能などもその一つだが、\n　たとえば肉親の喪失を前にした心象領域の活動は、\n　最大限に達する」",
-      "english": "“Intense fear and the instinct to fight are two examples. Facing the loss of a family member, for instance, can bring activity in the mental-image domain to its maximum.”",
+      "english": "“Consider intense fear, or the instinct to fight. When a person faces the loss of a close relative, for instance, activity in the mindscape peaks.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -286,7 +286,7 @@
       "speakerJa": "若い男",
       "speakerEn": "Young Man",
       "japanese": "「それは、いずれ技術が解決する問題ではないので\n　しょうか？」",
-      "english": "“Isn't that a problem technology will eventually solve?”",
+      "english": "“Isn’t that a problem technology will eventually solve?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -297,7 +297,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「薬物によるアプローチはまた研究の予知があるが、\n　基盤が弱い」",
-      "english": "“Drug-based approaches remain open to study, but their foundations are weak.”",
+      "english": "“There’s room for further research into drugs, but little to build on.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -308,7 +308,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「さらに本人の内分泌系を調整することでも同じ\n　効果を達成できるが、効率が良いのは生来の感情\n　を利用する方だ」",
-      "english": "“The same effect can be achieved by regulating the subject's endocrine system. It is more efficient, however, to make use of the subject's natural emotions.”",
+      "english": "“The same effect can be achieved by regulating the subject’s endocrine system. It is more efficient, however, to make use of the subject’s natural emotions.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -330,7 +330,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「熱く静かな状態……怒りも悲しみも超越していな\n　がら、決して萎縮することのない発火状態」",
-      "english": "“A state both hot and still... a firing state beyond anger and grief, yet one that never recoils.”",
+      "english": "“Heat and stillness at once... a firing state in which one has passed beyond anger and grief and yet does not shrink back in the slightest.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -341,7 +341,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「ある種の決意や、悟りと呼ばれる領域だよ」",
-      "english": "“That is the domain known as a kind of resolve—or enlightenment.”",
+      "english": "“You might call it a kind of resolve. Or enlightenment.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -352,7 +352,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「この段階に達した人間は、それまでとは異なる」",
-      "english": "“A person who reaches that stage is different from who they were before.”",
+      "english": "“Once a person reaches that stage, something changes.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -363,7 +363,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「運動への意志にしても、思考にしても、明確な違\n　いがあらわれてくる」",
-      "english": "“Clear differences emerge in both the will to act and thought itself.”",
+      "english": "“The difference is marked, both in the impulse to move and in thought itself.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -374,7 +374,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「人為的に操作された感情は、自然界には存在しな\n　い欠損を生むだろう」",
-      "english": "“Artificially manipulated emotion will produce defects that do not exist in nature.”",
+      "english": "“Tamper with emotion and you will introduce defects unknown in nature.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -385,7 +385,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「本人の意気を高揚する、いわゆる洗脳の効果は\n　絶大だ」",
-      "english": "“What we call brainwashing—raising the subject's morale—can have a tremendous effect.”",
+      "english": "“What we call brainwashing—raising the subject’s morale—can have a tremendous effect.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -407,7 +407,7 @@
       "speakerJa": "白衣の男",
       "speakerEn": "Man in Lab Coat",
       "japanese": "「いや、だとしても、当人が懊悩の末に到達した\n　結論ほど、顕著なものはない」",
-      "english": "“No. Even so, nothing is as potent as a conclusion one reaches at the end of one's own anguish.”",
+      "english": "“No. Even then, nothing has quite the force of a conclusion a person has agonized over and reached alone.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -440,7 +440,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「君は優秀だ。これからの数年間、あるいは十数年\n　間、国防的に……いや、より大きな意味で活躍し\n　てくれるだろう」",
-      "english": "“You are exceptional. For the next several years—perhaps the next decade or more—you will serve our national defense with distinction... No. Something greater than that.”",
+      "english": "“You are exceptional. Over the next several years, perhaps a decade or more, you will render distinguished service to the defense of this country... No, to a larger cause.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -451,7 +451,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「そのことを、我々は数値として予測している」",
-      "english": "“Our numerical projections say as much.”",
+      "english": "“We can predict that in numerical terms.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -462,7 +462,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「大勢の者が、用意された。来るべき日のために」",
-      "english": "“Many have been prepared for the day to come.”",
+      "english": "“A great many have been prepared. For the day to come.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -506,7 +506,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「君はあらゆる感情を麻痺させたようでありながら、\n　鋼鉄の意志が備わっている。稀有なことだ。だが\n　それも、元からの素養に依存したに過ぎない」",
-      "english": "“You appear to have numbed every emotion, and yet you possess a will of steel. That is exceedingly rare. But even that is no more than a product of your natural disposition.”",
+      "english": "“To all appearances you’ve numbed yourself to every emotion. Yet you have a will of steel. A rarity. But even that we owe entirely to your innate disposition.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -517,7 +517,7 @@
       "speakerJa": "灰野",
       "speakerEn": "Haino",
       "japanese": "「自分は、本来ならば人としては出来損ないなのだ\n　と、聞いています」",
-      "english": "“I have been told that, as a human being, I would ordinarily be considered defective.”",
+      "english": "“I am told that by ordinary human standards I am defective.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -583,7 +583,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「……すまない。このあいだから、少しな……」",
-      "english": "“...Forgive me. Lately, I've been a little...”",
+      "english": "“...Forgive me. Lately, I’ve been a little...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -605,7 +605,7 @@
       "speakerJa": "灰野",
       "speakerEn": "Haino",
       "japanese": "「はい。自分はしばらく、テスト運用されるそうで\n　す」",
-      "english": "“Yes. I understand I am to undergo a test deployment for the time being.”",
+      "english": "“Yes. I understand I’m slated for test deployment for a time.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -616,7 +616,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「君たちの実力が発揮される環境も、ごく一部をの\n　ぞきまだ完全には整えられていない。\n　個としての……資質が問われるだろう」",
-      "english": "“With only a few exceptions, the conditions needed for all of you to exercise your full abilities are not yet in place. Your qualities as an individual... will be put to the test.”",
+      "english": "“With very few exceptions, we have yet to put all the conditions in place for you and the others to realize your full potential. It is your qualities as an individual... that will be put to the test.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -715,7 +715,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「……全てがそうではない。彼らには彼らなりの、\n　より普遍的な教育が必要だ」",
-      "english": "“...Not all of them are like you. They require their own more generally applicable form of education.”",
+      "english": "“...The others are not all miracles. What they need is a form of education suited to a broader range of subjects.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -726,7 +726,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「職住一致を強いられればストレスも出る。\n　それは適切にコントロールされねばならん」",
-      "english": "“Being made to live where they work causes stress, too. That stress must be managed appropriately.”",
+      "english": "“Make them live where they work and you can expect some stress. We must see that it’s properly managed.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -770,7 +770,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「彼らは秘密を共有し、その心に同質の構成要素を\n　共有する」",
-      "english": "“They share a secret, and with it a common element within their minds.”",
+      "english": "“They share a secret. And so their minds come to share a common element.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -781,7 +781,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「全てが同じである必要はない。個性はあって良い。\n　だがこうした、仲間意識とでも呼ぶべき資質を植\n　え付けることには、意味がある」",
-      "english": "“They need not all be the same. There is nothing wrong with individuality. But there is value in instilling the quality one might call a sense of fellowship.”",
+      "english": "“They needn’t be identical in every respect. Individuality is permissible. But there is a point to instilling in them what one might call a sense of fellowship.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -913,7 +913,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「少年たちにはある程度のプライドは必要だ」",
-      "english": "“The boys require a certain amount of pride.”",
+      "english": "“The boys need a measure of pride.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -924,7 +924,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「だから施設での日々を、それが大半気にくわない\n　ものだとしても、ほんの少しは好意的に受け取ら\n　せるシステムが必要なのだ」",
-      "english": "“That is why we need a system that lets them view life here at least a little more favorably, even if they dislike most of it.”",
+      "english": "“So we need a system that gives them something to like about their days at the institution, however little, however much they may dislike the rest.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -957,7 +957,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「学ぶと良い。今までよりさらに客観的な視座から、\n　少年たちのあやふやなロジックを」",
-      "english": "“Then learn. Study the boys' inchoate logic from a vantage point even more objective than before.”",
+      "english": "“You can learn. Study the boys' shaky logic from a still more objective standpoint.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -979,7 +979,7 @@
       "speakerJa": "邑西",
       "speakerEn": "Yuuzai",
       "japanese": "「灰野君、卒業生代表として君に問うのだが」",
-      "english": "“Haino, I have a question for you in your capacity as our graduates’ representative.”",
+      "english": "“Haino, you represent the graduating class. Let me put a question to you.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

@@ -17,7 +17,7 @@
           "start": 10,
           "end": 29,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 6,
           "end": 11,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　これは組織の管理下にある者以外に、自然発現という形で存在している可能性\nがあるからである。\n　在野とも呼ばれるが、これらの潜在的なＵＳＥＲ数は膨大なものと見られてい\nる。",
-      "english": "Some may have developed their abilities naturally, outside organizational control. Also known as unaffiliated USERs, these latent USERs are believed to exist in enormous numbers.",
+      "english": "In addition to those under organizational control, there may be others whose abilities emerge naturally. These latent USERs, also called unaffiliated USERs, are thought to exist in vast numbers.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　彼らの能力は当然不明であり、その最適なクラスも判定できない。\n　そこで暫定的な処置として、管理下にない全ての在野ＵＳＥＲを一時的に含め\nるクラスが必要となった。\n　仕様上の問題である。",
-      "english": "Their abilities are naturally unknown, and the most suitable class cannot be determined. As a provisional measure, therefore, a class was needed to temporarily accommodate every unaffiliated USER outside organizational control. This is simply a matter of system design.",
+      "english": "Since we have no way of knowing what their abilities are, we can’t tell which class would suit them best. Hence the need for a class to hold all unaffiliated USERs outside organizational control pending classification. It’s a matter of system design.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　無論、上位能力者はより適したクラスに再配置した方が効率が良く、現在急ピ\nッチで在野の調査は進められている。\n　しかし手の及ばないものについては、最終的に本クラスにて扱われる。",
-      "english": "Naturally, high-level ability users would be used more efficiently if reassigned to a more suitable class, and investigations into unaffiliated USERs are now proceeding at a furious pace. Those beyond the organization's reach, however, are ultimately handled under this class.",
+      "english": "Clearly, a more suitable assignment would make better use of high-level ability users, and the survey of unaffiliated USERs is proceeding at a furious pace. Those who remain out of reach will stay in this class.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -80,7 +80,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　クラスＣ……クローズド・チルドレンとは、閉じた状態に置かれているため現\n象力行使が不完全な、隠れた能力者たちである。",
-      "english": "Class C—the Closed Children—are hidden ability users whose use of phenomenal power remains incomplete because they exist in a closed state.",
+      "english": "Class C—the Closed Children—are hidden ability users who cannot fully exercise their phenomenal power because they are kept in a closed state.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

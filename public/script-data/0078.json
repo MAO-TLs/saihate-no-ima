@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "『首切り事件・被害者について』\n　被害者同士に相関関係は見られない。被２と被６との間に、遠い縁戚関係が見\nられるが、極めて他人に近いものであり、地域的なものと断定できる。",
-      "english": "“Victims in the Beheading Case” No correlation has been found among the victims. Victims 2 and 6 were distantly related, but they were practically strangers; the connection can be attributed to their shared locality.",
+      "english": "“Victims in the Beheading Case” No significant links among the victims. Victims 2 and 6 were distant relatives but virtually strangers. Their kinship can be attributed to geography alone.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　いずれも人目につく可能性が高い場所である。\n　刀剣を所持した犯人が犯行を行えば、目撃されてもおかしくはないが、目下そ\nのような報告は見られない。",
-      "english": "At every location, someone could easily have been seen. It would not be surprising for someone carrying and using a sword to be seen, yet no such sightings have been reported.",
+      "english": "All six sites are in plain view. One would expect witnesses to have seen the perpetrator carrying or using a sword. To date, no such reports have been received.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -132,7 +132,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　当施設スタッフにより現場検証ならびに警察情報の洗い直しを行った結果、予\n測されうる犯人像が検出されたので以下に記す。\n　なお担当者不在のため、規定の犯罪分析フィルターを通していない原資料であ\nることを留意。",
-      "english": "Following an inspection of the sites and reanalysis of police intelligence by facility staff, the following offender profile was produced. As the responsible specialist is absent, note that this is raw material and has not been processed through the prescribed criminal-analysis filter.",
+      "english": "Facility staff inspected the scenes and reviewed the police findings to arrive at the following provisional profile. Note: The specialist responsible is absent. These are raw data. The standard criminal analysis filter has not been applied.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -143,13 +143,13 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "『犯人像』\n・残像より\n　身長１７０～１８５（中肉中背）。\n　男性。\n　若年層。１５～２５。\n　刀剣類はシルエットでは確認できない。\n　頭髪は短い。\n　高度な運動技術を有する。軍隊経験あるいは武道の有段者。\n　微弱な妨害の形跡あり。→原Ｕの可能性考慮されたし\n　平時・犯行時、ともに精神状態は極めて穏やか。",
-      "english": "“Offender Profile” • From residual images Height: 170–185 cm; average build. Male. Young; approximately 15–25 years old. No sword or similar weapon visible in silhouette. Short hair. Advanced physical skills; military experience or a rank in martial arts. Traces of weak interference. → Consider possibility of proto-U. Mental state exceptionally calm both at rest and during the crimes.",
+      "english": "“Offender Profile” • From residual images: Height 170–185 cm. Average build. Male. Young, 15–25. No sword or similar weapon discernible in silhouette. Short hair. Highly developed motor skills. Military experience or advanced rank in a martial art. Traces of weak interference. → Consider possibility of proto-U. Exceptionally calm mental state, both under ordinary circumstances and during the crimes.",
       "hyperlinks": [
         {
-          "start": 311,
-          "end": 318,
+          "start": 304,
+          "end": 311,
           "targetRef": "saihate:hyperlinks:0075:000010",
-          "preview": "Short for “prototype USER.” A person who develops a high Effect rating without formal training. The "
+          "preview": "Short for “prototype USER.” Someone who develops a high Effect rating without formal training. The direction this development takes varies from person to person. Some readings are exceptionally high even by USER standards. Many have no idea they are wielders of phenomena. Prototype USERs who also suffer from Synchronous Ego Expansion Syndrome tend to specialize in concealment, mimicry, or killing and are extremely dangerous."
         }
       ],
       "japaneseHyperlinks": [
@@ -157,7 +157,7 @@
           "start": 117,
           "end": 119,
           "targetRef": "saihate:hyperlinks:0075:000010",
-          "preview": "Short for “prototype USER.” A person who develops a high Effect rating without formal training. The "
+          "preview": "Short for “prototype USER.” Someone who develops a high Effect rating without formal training. The direction this development takes varies from person to person. Some readings are exceptionally high even by USER standards. Many have no idea they are wielders of phenomena. Prototype USERs who also suffer from Synchronous Ego Expansion Syndrome tend to specialize in concealment, mimicry, or killing and are extremely dangerous."
         }
       ]
     },
@@ -190,7 +190,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　肩に手を置く。",
-      "english": "Places a hand on the victim's shoulder.",
+      "english": "Places a hand on the victim’s shoulder.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -223,7 +223,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　被害者は地面に膝をつく。\n（ここでビジョンは乱れる）",
-      "english": "The victim falls to their knees. (Vision becomes disrupted at this point.)",
+      "english": "The victim drops to their knees. (Vision breaks up here.)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -267,7 +267,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "『コメント』\n　この人ははっきり言って強いでしょう。\n　出会ったら逃げてください。\n　武器を持っていなくても、逃げてくさい。（原文まま／誤字と思われる）\n　捕獲の際は、複数でおこなってください。危険な殺人術を身につけている可能\n性大です。",
-      "english": "“Comments” To be blunt, this person is probably strong. If you encounter him, run. Even if he isn’t armed, pleese run. [sic; presumed typographical error in original] Any attempt at capture should be made by multiple personnel. There is a strong possibility that he possesses lethal combat training.",
+      "english": "“Comments” Frankly, I’d say this man is strong. If you see him, run. Even if he’s unarmed, pleese run. [sic; presumed typographical error in original] Don’t try to take him in alone. There’s a very good chance he’s trained to kill.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -278,11 +278,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　犯行をすごく尊い行いであると考えている……儀式的な行動としているのでは\nないかと思います。\n　首切りについて調べてください。私はそのあたりにあまり詳しくありません。\n　日本の古い習慣とか、そうゆう匂いがします。\n　可能であれば、電極コード伸びる銃を捜査員に携帯させてください。",
-      "english": "He seems to regard the murders as something profoundly noble… as ritual acts. Please investigate beheading. I don't know much about it myself. It smells like some old Japanese custom or somethin'. If possible, have investigators carry one of those guns that shoots wired electrodes.",
+      "english": "He seems to regard the murders as something profoundly noble... as ritual acts. Please investigate beheading. I don’t know much about it myself. It smells like some old Japanese custom or somethin'. If possible, have investigators carry one of those guns that shoots wired electrodes.",
       "hyperlinks": [
         {
-          "start": 235,
-          "end": 281,
+          "start": 237,
+          "end": 283,
           "targetRef": "saihate:hyperlinks:0077:000009",
           "preview": "A TASER."
         }

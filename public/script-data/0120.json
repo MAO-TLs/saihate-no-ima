@@ -11,11 +11,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　TCP/IPというプロトコルによって世界全域に張り巡らされたネットワークの\nこと。",
-      "english": "A network spanning the entire world through the TCP/IP protocol.",
+      "english": "A network that spans the globe by means of a protocol called TCP/IP.",
       "hyperlinks": [
         {
-          "start": 48,
-          "end": 54,
+          "start": 61,
+          "end": 67,
           "targetRef": "saihate:hyperlinks:0107:000009",
           "preview": "Transmission Control Protocol/Internet Protocol"
         }

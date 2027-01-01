@@ -20,7 +20,7 @@ test('canonical MAO publication and reader styles are frozen byte-identical copi
 test('public release copy, repository links and credits are correct',()=>{
  const page=read('app/page.tsx');
  assert.match(page, /<span className="release-label">Patch version<\/span>\s*<strong>v\d+\.\d+\.\d+<\/strong>/);
- for(const s of ['SAIHATE','NO&nbsp;IMA','Project Lead','GPT-6 Astra','The People','v1.1.12/saihate-no-ima-v1.1.12.zip']) assert.ok(page.includes(s));
+ for(const s of ['SAIHATE','NO&nbsp;IMA','Project Lead','GPT-6.3 Astra','The People','v2.0.0/saihate-no-ima-v2.0.0.zip']) assert.ok(page.includes(s));
  assert.doesNotMatch(page,/Private preview|Unreleased|in preparation/);
  assert.match(read('app/layout.tsx'),/index: true, follow: true/);
  assert.match(read('app/SiteNav.tsx'),/github.com\/MAO-TLs\/saihate-no-ima/);
@@ -44,7 +44,7 @@ test('read-online description retains the shared heading typography with a sibli
 test('download metadata follows the WA2 edition, platform, size and link layout',()=>{
  const page=read('app/page.tsx');
  assert.match(page,/Download English patch/);
- assert.match(page,/\d+\.\d MB · <a href="#install">Installation instructions<\/a> · <a href="https:\/\/github.com\/MAO-TLs\/saihate-no-ima\/releases\/tag\/v1\.1\.12">Release notes<\/a>/);
+ assert.match(page,/\d+\.\d MB · <a href="#install">Installation instructions<\/a> · <a href="https:\/\/github.com\/MAO-TLs\/saihate-no-ima\/releases\/tag\/v2\.0\.0">Release notes<\/a>/);
  assert.match(page,/Japanese COMPLETE edition required · Windows \+ Wine/);
 });
 test('reader hides internal categories and implementation warnings without removing image destinations',()=>{
@@ -58,6 +58,6 @@ test('reader hides internal categories and implementation warnings without remov
  for (const file of ['app/script/ScriptBrowser.tsx','app/script/HyperlinkPreview.tsx','app/script/page.tsx']) {
   assert.doesNotMatch(read(file),/not emulated|再現していません|<figcaption>/);
  }
- assert.equal(JSON.parse(read('public/script-data/index.json')).version,'1.1.11');
+ assert.equal(JSON.parse(read('public/script-data/index.json')).version,'2.0.0');
  assert.match(read('app/script/HyperlinkPreview.tsx'),/line.images\?\.map/);
 });

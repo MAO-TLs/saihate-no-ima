@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　ＩＰによって各端末に振り分けられた、識別概念。\n　ＩＰパターンとも。\n　慣習上アドレスとも呼ばれている。",
-      "english": "An identifying concept assigned to each terminal by IP. Also known as an IP pattern. Conventionally called an address as well.",
+      "english": "An identifying concept assigned to each terminal by IP. Also called an IP pattern or, by convention, an address.",
       "hyperlinks": [
         {
           "start": 52,
@@ -58,11 +58,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　イマジナリー・ネットは軍用概念であり、匿名性は重視されない。",
-      "english": "The Imaginary Network is a military construct, and anonymity is not a priority.",
+      "english": "The Imaginary Net is a military construct, and anonymity is not a priority.",
       "hyperlinks": [
         {
           "start": 4,
-          "end": 21,
+          "end": 17,
           "targetRef": "saihate:hyperlinks:0116:000009",
           "preview": "Also known as the Chemical Network (CN) or the Imaginary Network (IN)."
         }
@@ -83,7 +83,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ただし管理者側からの視点であり、端末同士の送受信においてはこの限りで\nはない。",
-      "english": "That is the view from the administrator's side; it does not necessarily apply to transmissions between terminals.",
+      "english": "That, however, is the administrator’s perspective. The same need not hold for exchanges between terminals.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -94,7 +94,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　ＩＰパターンが特定されることは、個人への直接アクセスが可能になること\nを意味している。\n　生体ハッキングは容易なことではないが、少なくともターゲッティングされ\nれば危険性が増すことは確かである。",
-      "english": "Once an IP pattern has been identified, the individual can be accessed directly. Biological hacking is no simple matter, but there is no question that being targeted at least increases the risk.",
+      "english": "Identifying an IP pattern makes direct access to the individual possible. Biological hacking is far from easy, but one thing is certain: being targeted increases the risk.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

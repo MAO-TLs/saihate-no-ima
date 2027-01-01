@@ -47,7 +47,7 @@ export default function Home() {
               accuracy, character voice, and natural literary English.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="https://github.com/MAO-TLs/saihate-no-ima/releases/download/v1.1.12/saihate-no-ima-v1.1.12.zip">
+              <a className="button button-primary" href="https://github.com/MAO-TLs/saihate-no-ima/releases/download/v2.0.0/saihate-no-ima-v2.0.0.zip">
                 Download English patch
                 <span aria-hidden="true">↓</span>
               </a>
@@ -56,7 +56,7 @@ export default function Home() {
                 <span aria-hidden="true">→</span>
               </a>
             </div>
-            <p className="compatibility">Japanese COMPLETE edition required · Windows + Wine · 20.3 MB · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/saihate-no-ima/releases/tag/v1.1.12">Release notes</a></p>
+            <p className="compatibility">Japanese COMPLETE edition required · Windows + Wine · 21.3 MB · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/saihate-no-ima/releases/tag/v2.0.0">Release notes</a></p>
           </div>
 
           <div aria-hidden="true" />
@@ -67,7 +67,7 @@ export default function Home() {
         <div className="shell release-grid">
           <div>
             <span className="release-label">Patch version</span>
-            <strong>v1.1.12</strong>
+            <strong>v2.0.0</strong>
           </div>
           <div>
             <span className="release-label">Coverage</span>
@@ -126,8 +126,8 @@ export default function Home() {
               <span>02</span>
               <div>
                 <h3>Apply the English patch</h3>
-                <p>Download and extract the patch. For a fresh installation, run Install.cmd. Already on v1.1.11? The game-data patch is unchanged; use the movie repair instructions in movies/README.md if you installed English movie subtitles. On v1.1.10, run Update-v1.1.10.cmd for the game-data corrections. Older patches must first be restored with their matching package, or updated sequentially with the matching updaters. Keep your backups and follow the bundled README.</p>
-                <p>v1.1.12 repairs the reported subtitled movie-end hang without re-encoding, and corrects future renders automatically. Native Windows success was reported by the contributor and original reporter; the scrolling-text twitch is separate and is not claimed fixed.</p>
+                <p>Close the game and extract the ZIP. If an older English patch is installed, restore the Japanese files with its matching package first. Run Install.cmd on the original Japanese installation, then run Verify.cmd. Keep the package and backups for Restore.cmd.</p>
+                <p>Optional movie subtitles are installed separately. See movies/README.md for installation and the movie-end repair by desidia-cyber. The scrolling-text twitch is separate and is not claimed fixed.</p>
               </div>
             </li>
             <li>
@@ -157,7 +157,7 @@ export default function Home() {
           </div>
           <div>
             <dt>Translator</dt>
-            <dd>GPT-6 Astra</dd>
+            <dd>GPT-6.3 Astra</dd>
           </div>
           <div>
             <dt>Special Thanks</dt>

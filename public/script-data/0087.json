@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　辞書でこの言葉を引くと、",
-      "english": "Look this word up in a dictionary and you will find:",
+      "english": "Look it up in the dictionary.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　と説明される。",
-      "english": "That is how it is defined.",
+      "english": "So runs the definition.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　これは普遍的な概念とされ、すなわち社会的妥当性をファジィに判断するもの\nである。\n　よって伝家の宝刀としては申し分のない切れ味を持ち、論議の場においてはこ\nの見地に寄り添うよう論議内容を組み立てることが、相手を論破する上で重要な\n戦略となる。",
-      "english": "It is treated as a universal concept—in other words, a fuzzy standard for social acceptability. As a rhetorical weapon of last resort, then, it has all the cutting power one could wish for. In debate, constructing one’s argument around this point of view is a vital strategy for demolishing an opponent.",
+      "english": "A universal concept, we are told. In other words, a fuzzy test of social acceptability. As a blade to be drawn in the last resort, it has an admirable edge. One key to demolishing an opponent in debate is to frame one’s argument in just these terms.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -77,7 +77,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そして身近な人間に対し臆することなく押しつ\nけるかのような言動を繰り返す。\n　樋口章二のような相手に対しても、怯むことな\nく。",
-      "english": "She repeatedly speaks and acts as though pressing that discipline on everyone close to her. Even when dealing with someone like Shouji Higuchi, she never flinches.",
+      "english": "She has no qualms about imposing it, or so her words and actions would repeatedly suggest, on those closest to her. Even Shouji Higuchi fails to give her pause.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　助言・忠告・説教・注意・意見・苦言等、あり\nとあらゆる形式と高い頻度で投げかけられる笛子の\n言辞は“口うるさい”ものであり、事実彼女が愛した\n進学校の校風ともあいまって、友人は極めて少ない。\n　だが一般社会における正論とはそういった位置に\n置かれがちである。",
-      "english": "Advice, warnings, lectures, reminders, opinions, reproaches—Fueko dispenses them all, and at prodigious frequency. In short, she is a nag. Together with the ethos of the academically rigorous school she loved, this has left her with very few friends indeed. But in society at large, sound arguments often find themselves in precisely that position.",
+      "english": "Advice, warnings, lectures, reminders, opinions, reproaches—Fueko has them all at her disposal and deploys them with great frequency. In a word, she nags. Between that and the prevailing spirit of the college prep school she loved, she has very few friends indeed. Such, however, is often the fate of a sound argument in society at large.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -99,7 +99,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　あまりにも正しすぎる基準線は必ずしも万民の眼前\nに快楽を提供するものではないため、であると考\nえられる。",
-      "english": "Presumably, a standard that is altogether too correct will not necessarily delight everyone who sees it.",
+      "english": "Presumably the sight of a line drawn with too much rectitude is not to everyone’s taste.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -121,7 +121,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　反対に完全な規律のみによって描画される世界\nは、明確な像を結び把握しやすい。",
-      "english": "A world drawn by perfect discipline alone, by contrast, resolves into a clear and readily comprehensible image.",
+      "english": "By contrast, a world drawn according to the dictates of perfect discipline comes into sharp focus. It is easy to grasp.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -138,7 +138,7 @@
           "start": 31,
           "end": 39,
           "targetRef": "saihate:hyperlinks:0091:000016",
-          "preview": "The passage of light, sound, or the like through matter to the surface of another substance. The cas"
+          "preview": "The passage of light, sound, or the like through matter to the surface of another substance. The casting of a shadow, for example."
         }
       ],
       "japaneseHyperlinks": [
@@ -146,7 +146,7 @@
           "start": 14,
           "end": 16,
           "targetRef": "saihate:hyperlinks:0091:000016",
-          "preview": "The passage of light, sound, or the like through matter to the surface of another substance. The cas"
+          "preview": "The passage of light, sound, or the like through matter to the surface of another substance. The casting of a shadow, for example."
         }
       ]
     }

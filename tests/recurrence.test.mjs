@@ -26,5 +26,5 @@ test('fixed repeated passages match without flattening contextual exceptions',()
   }
  }
  for(const exception of fixture.exceptions)assert.equal(hash(rows.get(exception.sourceId).english),exception.englishHash,exception.sourceId);
- assert.ok(rows.get('0011:000734').english.includes('Nothing will change.'));
+ assert.ok(rows.get('0011:000734').english.includes('Nothing would ever change.'));
 });

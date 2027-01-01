@@ -22,7 +22,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……男はバイクだぜ」",
-      "english": "“...A man's gotta have a motorcycle.”",
+      "english": "“...A man needs a motorcycle.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「男は、バイク」",
-      "english": "“A man... and a motorcycle.”",
+      "english": "“A man... needs a motorcycle.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　言葉を反復してみる。\n　いまいち実感が湧かない。",
-      "english": "He repeated the words to himself. They didn't quite ring true.",
+      "english": "He tried saying it himself. He still didn’t quite feel it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「そいつを語るには、言葉は不便すぎるぜ……」",
-      "english": "“Words are too clumsy to explain a thing like that...”",
+      "english": "“Words can only take you so far, man...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -105,7 +105,7 @@
           "start": 5,
           "end": 16,
           "targetRef": "saihate:hyperlinks:0052:000009",
-          "preview": "A condition in which one imagines an ideal shared by some unspecified collection of men, then mistak"
+          "preview": "A condition in which the sufferer imagines an ideal common to men at large and labors under the delusion that nothing in life matters more than living up to it."
         }
       ],
       "japaneseHyperlinks": [
@@ -113,7 +113,7 @@
           "start": 1,
           "end": 4,
           "targetRef": "saihate:hyperlinks:0052:000009",
-          "preview": "A condition in which one imagines an ideal shared by some unspecified collection of men, then mistak"
+          "preview": "A condition in which the sufferer imagines an ideal common to men at large and labors under the delusion that nothing in life matters more than living up to it."
         }
       ]
     },
@@ -124,7 +124,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「バイクと言っても、原付なんかじゃない」",
-      "english": "“And when I say motorcycle, I don't mean some moped.”",
+      "english": "“And when I say motorcycle, I don’t mean some moped.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -135,7 +135,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「じゃあ……やっぱりななはん？」",
-      "english": "“Then... a seven-fifty, naturally?”",
+      "english": "“So... a seven-fifty, I guess?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -179,7 +179,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ナナハンだったら、僕も持ってる」",
-      "english": "“I have a seven-fifty too.”",
+      "english": "“I’ve got a seven-fifty myself.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -212,7 +212,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「古いものだけど」",
-      "english": "“It's old, though.”",
+      "english": "“It’s old, though.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -234,7 +234,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「けっこう乗ったかな」",
-      "english": "“I’ve gotten quite a bit of mileage out of it.”",
+      "english": "“I’ve gotten a lot of mileage out of it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -256,7 +256,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ええと……ＦＴだったかな」",
-      "english": "“Let's see... I think it was the FT.”",
+      "english": "“Let’s see... I think it was the FT.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -267,7 +267,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……オレの知識にはないな。\n　まさか……ビンテージものだとでも言うのか！？」",
-      "english": "“...Never heard of it. Don't tell me... it's some vintage machine!?”",
+      "english": "“...Never heard of that one. Wait... You mean you’ve got a vintage bike!?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -278,7 +278,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　わなわなと震え、",
-      "english": "He quivered all over.",
+      "english": "He was shaking all over.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -355,7 +355,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　少し昂奮している章二。",
-      "english": "Shouji was visibly excited.",
+      "english": "Shouji was getting a little excited.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -366,7 +366,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　いつも無理して作っているクールさが抜けてみっ\nともない感じだ。",
-      "english": "The cool facade he was always straining to maintain had fallen away. It wasn't a pretty sight.",
+      "english": "So much for the cool act he worked so hard at. It was embarrassing to watch.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -377,13 +377,13 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ナナハンＦＴ」",
-      "english": "“The Nanahan FT.”",
+      "english": "“My seven-fifty. The Nanahan FT.”",
       "hyperlinks": [
         {
-          "start": 5,
-          "end": 15,
+          "start": 21,
+          "end": 31,
           "targetRef": "saihate:hyperlinks:0040:000009",
-          "preview": "Made by T○. Sound Nanahan 75○FT. 3-band radio. Manufactured… early 1970s. Capable of FM transmission"
+          "preview": "Made by T○. Sound Nanahan 75○FT. Three-band radio. Manufactured... early 1970s. Built-in FM transmitter. A classic."
         }
       ],
       "japaneseHyperlinks": [
@@ -391,7 +391,7 @@
           "start": 1,
           "end": 7,
           "targetRef": "saihate:hyperlinks:0040:000009",
-          "preview": "Made by T○. Sound Nanahan 75○FT. 3-band radio. Manufactured… early 1970s. Capable of FM transmission"
+          "preview": "Made by T○. Sound Nanahan 75○FT. Three-band radio. Manufactured... early 1970s. Built-in FM transmitter. A classic."
         }
       ]
     },
@@ -424,7 +424,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「もういい……」",
-      "english": "“I'm done...”",
+      "english": "“I’m done...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -435,7 +435,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……なにが乗ってるだ……紛らわしい言い方しや\n　がって……この腹黒野郎が」",
-      "english": "“…‘Quite a bit of mileage,’ my ass… Talk about misleading, you devious bastard.”",
+      "english": "“...‘A lot of mileage,’ my ass... You knew what I’d think, you sneaky bastard.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -490,7 +490,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「アナログラジオじゃねぇか。\n　よくこんなもん取ってあったな」",
-      "english": "“An analog radio? I can't believe you held on to this thing.”",
+      "english": "“An analog radio? I can’t believe you held on to this thing.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -501,7 +501,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「別の意味でびびったぜ」",
-      "english": "“Now I'm shocked for a whole different reason.”",
+      "english": "“Now I’m shocked for a whole different reason.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -512,7 +512,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「とにかく、オレ様が欲しいのはラジオなんかじゃ\n　ない。バイクだ」",
-      "english": "“Anyway, what I want isn't some radio. I want a motorcycle.”",
+      "english": "“Look, I don’t want a damn radio. I want a motorcycle.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -534,7 +534,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……なんとかなる。現物さえありゃいいんだ」",
-      "english": "“...I'll work something out. All that matters is getting the bike.”",
+      "english": "“...I’ll figure something out. First I gotta get my hands on the bike.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -556,7 +556,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍は雑誌をぱらぱらとめくった。閉じた。",
-      "english": "Shinobu flipped through the magazine, then snapped it shut.",
+      "english": "Shinobu leafed through the magazine. He closed it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -589,7 +589,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「こんなの買えるわけない」",
-      "english": "“There's no way you can afford one of these.”",
+      "english": "“There’s no way you can afford one of these.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -600,7 +600,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「バイト頑張れば買える」",
-      "english": "“I can if I work hard enough.”",
+      "english": "“I can if I put in enough hours.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -622,7 +622,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「マシーンがいる……男には自分の世界があるんだ\n　……そのためにマシーンが……マシーン号が……」",
-      "english": "“I need a machine… Every man has a world all his own… and for that he needs a machine… the Machine…”",
+      "english": "“I need a machine... Every man has a world all his own... and for that he needs a machine... the Machine...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -633,7 +633,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　悩み出す。",
-      "english": "He sank into thought.",
+      "english": "He sat there brooding.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -644,7 +644,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "（名前はマシーン号か……）",
-      "english": "(So he’s calling it the Machine…)",
+      "english": "(So he’s calling it the Machine...)",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -655,7 +655,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「ま、見てろ。じきに手に入れてやるさ」",
-      "english": "“Just watch. I'll have one before long.”",
+      "english": "“Just watch. I’ll have one before long.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -666,7 +666,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ま、いいけどね。章二の金だし」",
-      "english": "“Fine by me. It's your money.”",
+      "english": "“Fine by me. It’s your money.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -677,7 +677,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「目標ができるとオレは凄い男だ。見てろよ」",
-      "english": "“Give me a goal and I'm unstoppable. You'll see.”",
+      "english": "“Give me a goal and I’m unstoppable. You’ll see.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -688,7 +688,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　こうして樋口章二のマシーン獲得の長く険しい旅\nがはじまるのである。",
-      "english": "Thus began Shouji Higuchi’s long and arduous quest to acquire a machine.",
+      "english": "Thus began Shouji Higuchi’s long and arduous quest for the Machine.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -721,7 +721,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　顔を出すなりそう宣言した。",
-      "english": "He announced it the moment he appeared.",
+      "english": "That was how he announced his arrival.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -754,7 +754,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ソファの上であずさと対戦型のカードゲームを遊\nんでいた忍に、脇に抱えていた封筒を投げる。",
-      "english": "Shinobu sat on the sofa playing a competitive card game with Azusa. Shouji flung him the envelope tucked under his arm.",
+      "english": "Shinobu and Azusa were squaring off in a card game on the sofa. Shouji pulled an envelope from under his arm and tossed it to Shinobu.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -809,7 +809,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　無様に這いずり、封筒の砂を払う章二だ。",
-      "english": "Shouji scrambled after it on all fours and brushed the sand off the envelope.",
+      "english": "Gone was all dignity as Shouji scrambled after it on all fours and brushed the sand off it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -820,7 +820,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「今いいとこなんだから邪魔すんでね」",
-      "english": "“We're at the good part, so don't bug us.”",
+      "english": "“Hey, we’re just getting to the good part! Butt out!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -853,7 +853,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「まーたやってんのか」",
-      "english": "“Playing that again?”",
+      "english": "“This game again?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -886,7 +886,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　自分の椅子を引き寄せ、背もたれを前に座る。",
-      "english": "He dragged over his chair and sat astride it, facing the backrest.",
+      "english": "He pulled his chair over and sat down backward.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -897,7 +897,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「おまえの負けっぷりを見届けてやる」",
-      "english": "“I'll stick around and watch you lose.”",
+      "english": "“Guess I’ll stay and watch you lose.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -908,7 +908,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「……負けぬ」",
-      "english": "“...I will not lose.”",
+      "english": "“...I shall not lose.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -919,7 +919,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「いざ」",
-      "english": "“Come!”",
+      "english": "“Have at thee!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -941,7 +941,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　無数のカードから選んだ６０枚（カード一種類に\nつき四枚まで）を一つのデッキをそれぞれ持ち寄り、\n対戦するのである。",
-      "english": "Each player assembled a sixty-card deck from countless possibilities (with no more than four copies of any one card) and brought it to battle.",
+      "english": "Each player brought a sixty-card deck chosen from a seemingly endless array of cards (up to four copies of any one card).",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -952,7 +952,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　最初の手札は７枚で、交互に一枚ずつ引いて戦う。\n　いろいろなカードを駆使して、相手のライフを０\nにしたら勝ち。",
-      "english": "They began with seven cards in hand, then took turns drawing one at a time. Using every card at their disposal, they tried to reduce the opponent's life total to zero. Whoever did so won.",
+      "english": "You start with seven cards in hand and take turns drawing one card at a time. Play your cards however you like. Get your opponent’s life total down to zero and you win.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1007,7 +1007,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　先行は忍だ。",
-      "english": "Shinobu had the first turn.",
+      "english": "Shinobu went first.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1073,7 +1073,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「だってね、だってね、なんか最初のターンに０マ\n　ナで出てくるクリーチャーがいて、それ生贄に捧\n　げて４マナとか使えるカードがあってね」",
-      "english": "“But, but, listen! On the first turn he played some creature for zero mana, then sacrificed it and played this card that gives him four mana or something!”",
+      "english": "“But, but, see, on his very first turn there’s this creature that costs zero mana, and he’s got this card where you sacrifice it and you get like four mana, see, and...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1084,7 +1084,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「なんかいろいろぐるぐるまわってこっちに順番\n　まわってくる前にライフなくなっちゃったよ？」",
-      "english": "“Then all this stuff kept going around and around, and I was out of life before I even got a turn!”",
+      "english": "“And then all this stuff goes around and around and before my turn even comes around I’m all out of life?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1095,7 +1095,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「１ターンキルという小さな奇跡が起こったんだ」",
-      "english": "“A small miracle known as a one-turn kill occurred.”",
+      "english": "“We just witnessed a minor miracle known as a one-turn kill.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1106,7 +1106,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……おまえもそんなえげつないの使ってやるな」",
-      "english": "“...You didn't have to use something that nasty on her.”",
+      "english": "“...You didn’t have to use something that nasty on her.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1139,7 +1139,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「もう一個の、ゾンビデッキの方でやる？」",
-      "english": "“Want to try my other deck? The zombie one?”",
+      "english": "“Want me to use my other deck? The zombie one?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1183,7 +1183,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍は大きく伸びをした。",
-      "english": "Shinobu gave a tremendous stretch.",
+      "english": "Shinobu stretched luxuriously.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1227,7 +1227,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……大型じゃないんだ」",
-      "english": "“...It's not a big bike.”",
+      "english": "“...It’s not a big bike.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1260,7 +1260,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「仕方ないので、５０ＣＣからはじめることにした」",
-      "english": "“I had no choice, so I'm starting at fifty cc.”",
+      "english": "“Had to start with a 50cc.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1271,7 +1271,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「だがこいつは原付だがけっこう高いぞ」",
-      "english": "“It may be a moped, but it's an expensive one.”",
+      "english": "“It’s a moped, sure, but it still costs a pretty penny.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1293,7 +1293,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「それだ」",
-      "english": "“That's the one.”",
+      "english": "“That’s the one.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1304,7 +1304,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「全然ハードじゃないじゃん」",
-      "english": "“That's not macho at all.”",
+      "english": "“That’s not macho at all.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1326,7 +1326,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「……まんまじゃん……」",
-      "english": "“...That's literally what they're called...”",
+      "english": "“...You just said ‘monkey’ twice...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1348,7 +1348,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「今月末に納車だ」",
-      "english": "“Delivery's set for the end of the month.”",
+      "english": "“Delivery’s set for the end of the month.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1425,7 +1425,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「乗ってみたい」",
-      "english": "“I want to ride it too.”",
+      "english": "“I wanna ride it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1447,7 +1447,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……こいつはフットペダルだから、\n　ちょっと難しいんだぞ？」",
-      "english": "“...It's got a foot pedal, so it's harder than it looks, you know?”",
+      "english": "“...It’s got a foot pedal, so it’s harder than it looks, you know?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1513,7 +1513,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　たいしたもので、危なげもなく手をついた。\n　椅子は音を立てて転がった。",
-      "english": "Impressively, she caught herself without the slightest trouble. The chair went clattering away.",
+      "english": "Nice save. She caught herself easily on her hands. The chair went clattering away.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1524,7 +1524,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「おまえには乗せない」",
-      "english": "“You're not getting on it.”",
+      "english": "“You’re not getting on it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1546,7 +1546,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「大事に乗るんだ！」",
-      "english": "“I'm going to take good care of it!”",
+      "english": "“I’m going to take good care of it!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1568,7 +1568,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「なんか違う。今の章二かっこわるい」",
-      "english": "“Something's off. You looked really lame just now, Shouji.”",
+      "english": "“That didn’t sound like you, Shouji. That was pretty lame.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1590,7 +1590,7 @@
       "speakerJa": "あずさ",
       "speakerEn": "Azusa",
       "japanese": "「じゃあちゃんと乗るから、とりあえずここに納車\n　しようよ」",
-      "english": "“Then I'll be really careful. Just have them deliver it here.”",
+      "english": "“Then I’ll be really careful. Just have them deliver it here.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1656,7 +1656,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　指定先を工場にして、章二は待っていた。\n　少年のような忍耐力で、入口に立っていた。",
-      "english": "Shouji had given the factory as the delivery address and was waiting there. He stood at the entrance with all the patience of a little boy.",
+      "english": "Shouji had told them to deliver it to the factory. There he stood at the entrance, waiting with all the patience of a little boy.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1667,7 +1667,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「章二、中で待ってたら？」",
-      "english": "“Why don't you wait inside, Shouji?”",
+      "english": "“Why don’t you wait inside, Shouji?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1733,7 +1733,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「僕もつきあおうと思って」",
-      "english": "“Thought I'd keep you company.”",
+      "english": "“Thought I’d keep you company.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1755,7 +1755,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　カップを差し出す。",
-      "english": "He held out a cup.",
+      "english": "Shinobu held out a cup.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1799,7 +1799,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　あとは静かでおだやかな時間が流れるのみであった。",
-      "english": "After that, time passed quietly and peacefully.",
+      "english": "And so the time slipped by in peace and quiet.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1843,7 +1843,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　あまりにも遅れているため、忍がそう提案したの\nだった。",
-      "english": "The delivery was so late that Shinobu finally made the suggestion.",
+      "english": "By then the delivery was long overdue.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1854,7 +1854,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　章二は携帯を取り出す。\n　アンテナを見ると、五本とも立っている。",
-      "english": "Shouji took out his phone. All five signal bars were showing.",
+      "english": "Shouji pulled out his phone and checked the signal. All five bars.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1920,7 +1920,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「ちっ、使えない店だぜ。醒めるな」",
-      "english": "“Tch. What a useless shop. Way to kill the mood.”",
+      "english": "“Tch. Bunch of idiots down at that store. Takes all the fun out of it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1953,7 +1953,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　二人は諦めて、工場に入った。\n　結局この日、原付が納車されることはなかった。",
-      "english": "The two of them gave up and went into the factory. In the end, the moped never arrived that day.",
+      "english": "They gave up and went inside the factory. The moped never did come that day.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1964,7 +1964,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　原付を乗せたトラックごと、どこかに失踪してし\nまったのだそうだ。",
-      "english": "Apparently the entire delivery truck, moped and all, vanished somewhere.",
+      "english": "Word was the whole truck had disappeared, moped and all.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1975,7 +1975,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　返金はされなかったという―――",
-      "english": "Apparently, no refund was issued—",
+      "english": "Nor, by all accounts, did he get his money back—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -1997,7 +1997,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「あ、章二だ」",
-      "english": "“Oh, there's Shouji.”",
+      "english": "“Oh, there’s Shouji.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2008,7 +2008,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……おまえらか」",
-      "english": "“...It's you two.”",
+      "english": "“...It’s you two.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2019,7 +2019,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「最近、朝も夕方も顔を出さない裏切り者の章二だ\n　わ」",
-      "english": "“Look who it is—Shouji the traitor, who never shows his face in the morning or the evening anymore.”",
+      "english": "“Why, it’s Shouji the traitor. We never see him anymore, morning or night.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2030,7 +2030,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「言うなメガネ……不可抗力だ」",
-      "english": "“Don't call me that, Four-eyes... It was beyond my control.”",
+      "english": "“Lay off, Four-Eyes... Circumstances beyond my control.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2041,7 +2041,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「これ外してどんなことになっても知らないわよ？\n　あんた責任とれんの、ああ？」",
-      "english": "“If I take these off, whatever happens is on you. Got that? You ready to take responsibility, huh?”",
+      "english": "“You want me to take these off? You gonna answer for whatever happens next? Huh?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2074,7 +2074,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「顔の一部なのよ……」",
-      "english": "“They're part of my face...”",
+      "english": "“They’re part of my face...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2085,7 +2085,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「わからん」",
-      "english": "“I don't get it.”",
+      "english": "“I don’t get it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2096,7 +2096,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「とりあえず久しぶりだけど……\n　なんかボロボロなのはどうして？」",
-      "english": "“Anyway, it's been a while... Why do you look like hell?”",
+      "english": "“Anyway, it’s been a while... Why do you look like hell?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2107,7 +2107,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　壁に背をつけて、その場でへたり込む章二だった。",
-      "english": "Shouji leaned against the wall, slid down it, and crumpled to the floor.",
+      "english": "Shouji put his back to the wall and slid to the floor.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2129,7 +2129,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……もう限界だ」",
-      "english": "“...I've reached my limit.”",
+      "english": "“...I can’t go another step.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2140,7 +2140,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　衣服は汚れ、髪は乱れ、肌も張りを失っている。",
-      "english": "His clothes were filthy, his hair disheveled, and his skin drawn.",
+      "english": "His clothes were filthy, his hair a mess, his face drawn.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2151,7 +2151,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「あんた、ちょっと臭うわよ？　お風呂入ってる？」",
-      "english": "“You kind of stink. Have you been taking baths?”",
+      "english": "“You smell a little, you know. When did you last take a bath?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2162,7 +2162,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「入ってない」",
-      "english": "“No.”",
+      "english": "“Haven’t.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2184,7 +2184,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「話せば長いことなんだが……」",
-      "english": "“It's a long story...”",
+      "english": "“It’s a long story...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2239,7 +2239,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　息も絶え絶えに何か呟く。\n　仲間の顔を見て、張りつめていた糸が切れたのか\nも知れない。",
-      "english": "He mumbled something, barely breathing. Perhaps the sight of his friends had finally snapped the thread that had kept him going.",
+      "english": "He was mumbling something between gasps. Maybe the sight of his friends had finally snapped that last taut thread.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2261,7 +2261,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「え、なに？　三日もほとんど何も口にしてない？\n　捜査であと一歩のところまで追いつめて、食料調\n　達せずに山奥に追跡？」",
-      "english": "“What? You've barely eaten anything in three days? You almost had your target cornered, then chased them into the mountains without stopping for food?”",
+      "english": "“What? You’ve barely eaten in three days? You were this close to cracking the case and you chased someone deep into the mountains without stopping for food?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2305,7 +2305,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「任せるな任せるな」",
-      "english": "“Don't dump it on us! Don't!”",
+      "english": "“Oh no you don’t. Oh no you don’t.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2349,7 +2349,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「わからない……」",
-      "english": "“I don't know...”",
+      "english": "“I don’t know...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2371,7 +2371,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　笛子は少しだけ眉をひそめた。\n　すぐに元に戻る。若干の穏やかなものになって。",
-      "english": "Fueko frowned for just a moment. When her face settled again, it had softened a little.",
+      "english": "For a moment Fueko’s brow creased. Then it cleared, her expression a little softer than before.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2393,7 +2393,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「今度つきあうから、参考書選び」",
-      "english": "“I'll help you pick out study guides another time.”",
+      "english": "“I’ll go with you another time to pick out those study guides.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2404,7 +2404,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「いーわよ。別にすぐいるってもんでもないし」",
-      "english": "“Fine. It's not like I need them right away.”",
+      "english": "“Fine. It’s not like I need them right away.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2415,7 +2415,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「それよりそこの難民をなんとかしないとね」",
-      "english": "“Anyway, we'd better do something about our refugee over there.”",
+      "english": "“Anyway, we’d better do something about our refugee over there.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2437,7 +2437,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「ごちそーさま。\n　便乗していいもの食べさせてもらいました」",
-      "english": "“Thanks for the meal. I got to tag along and have something wonderful too.”",
+      "english": "“Thanks for lunch. What a treat, and all I had to do was be here.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2459,7 +2459,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　卓上に並べられた大量の皿。\n　三人でたいらげた、忍の手料理だ。",
-      "english": "A mountain of empty plates covered the table. The three of them had polished off Shinobu's cooking.",
+      "english": "A mountain of empty plates covered the table. The three of them had polished off Shinobu’s cooking.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2481,7 +2481,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「あ、洗うわね」",
-      "english": "“Oh, I'll do the dishes.”",
+      "english": "“Oh, I’ll do the dishes.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2492,7 +2492,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「いいのに」",
-      "english": "“You don't have to.”",
+      "english": "“You don’t have to.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2503,7 +2503,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「体で返すわ」",
-      "english": "“I'll repay you with my body.”",
+      "english": "“I’ll repay you with my body.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2525,7 +2525,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　笛子、気づかない。",
-      "english": "Fueko did not notice.",
+      "english": "Fueko was oblivious.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2536,7 +2536,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「さーて、やるか」",
-      "english": "“All right, let's do this.”",
+      "english": "“All right, let’s do this.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2591,7 +2591,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「うわ、いい香り。ふれーばーふれーばー。\n　どこの紅茶？」",
-      "english": "“Oh, that smells wonderful. Flavor, flavor. What kind of tea is it?”",
+      "english": "“Oh, that smells heavenly. The flavor, the flavor! Whose tea is this?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2679,7 +2679,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「いやー、あの若さで一軒家持つだけのことはある\n　ってことね……勉強しよ、私も」",
-      "english": "“No wonder she owns her own house at her age. I'd better study harder myself.”",
+      "english": "“Well, I guess you don’t get a house of your own that young for nothing... Time I hit the books, too.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2701,7 +2701,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「同じ店のものと思われるスコーンもあるよ」",
-      "english": "“Looks like there are scones from the same shop too.”",
+      "english": "“We also have what appear to be scones from the same establishment.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2734,7 +2734,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　手掴みでわしゃわしゃ食べる二人だ。",
-      "english": "The two of them shoveled the scones down with their bare hands.",
+      "english": "The two of them were grabbing scones by the handful and wolfing them down.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2756,7 +2756,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　争奪戦。\n　別腹とはよく言ったもので―――",
-      "english": "A feeding frenzy. They weren't kidding about having a separate stomach for dessert—",
+      "english": "A feeding frenzy. They weren’t kidding about having a separate stomach for dessert—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2767,7 +2767,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　スコーンをたいらげて、三人は同時に吐息を落と\nした。",
-      "english": "When they'd demolished the scones, all three of them sighed at once.",
+      "english": "When they’d demolished the scones, all three of them sighed at once.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2778,7 +2778,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「食った」",
-      "english": "“I'm stuffed.”",
+      "english": "“I’m stuffed.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2811,7 +2811,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「こんな幸せな土曜日、滅多にないわ……」",
-      "english": "“Saturdays this perfect don't come often...”",
+      "english": "“It’s not every Saturday I get to be this happy...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2822,7 +2822,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「これでこの汗くさい男がいなければどんなにいい\n　か」",
-      "english": "“If only this sweaty man weren't here, it would be even better.”",
+      "english": "“Just think how much happier I’d be without this sweaty guy here.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2833,7 +2833,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……なめるなよ、この汗を……」",
-      "english": "“...Don't mock this sweat...”",
+      "english": "“...You have no idea what this sweat cost me...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2932,7 +2932,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「お金返してもらえなかったっていう？」",
-      "english": "“The one they wouldn't refund?”",
+      "english": "“The one they wouldn’t refund?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -2987,7 +2987,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「盗難届けは出したがこんなご時世だ。\n　そうそう見つかるものでもないと思ってた」",
-      "english": "“I reported it stolen, but these are the times we live in. I wasn't expecting it to turn up anytime soon.”",
+      "english": "“I reported it stolen, but the way things are these days, I didn’t think it’d turn up anytime soon.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3009,7 +3009,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「といっても本職の警察じゃないからな。\n　毎日歩き回ったわけじゃない」",
-      "english": "“I'm no real cop or anything. It's not like I spent every day walking the streets.”",
+      "english": "“Now, I’m not a cop by trade. I wasn’t out pounding the pavement every day.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3031,7 +3031,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……オレ自らがデザインした代紋が塗装された、\n　原付をな―――」",
-      "english": "“...A moped bearing the crest I designed myself—”",
+      "english": "“...A moped with my very own crest painted on it. Designed it myself—”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3064,7 +3064,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「いやそれ、ノーズアートじゃないし……」",
-      "english": "“That isn't nose art...”",
+      "english": "“That isn’t nose art...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3097,7 +3097,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「ああ……オレは徒歩だったから、走って追いかけ\n　た。ホシはフルフェイスをかぶっていたから、顔\n　はわからない。捕まえるしかなかった」",
-      "english": "“Yeah... I was on foot, so I ran after it. The perp had a full-face helmet on, so I couldn't see their face. I had to catch the rider.”",
+      "english": "“Yeah... I was on foot, so I took off running. The perp was wearing a full-face helmet. Couldn’t see their face. Only one thing to do. Catch ’em.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3108,7 +3108,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「オレは走った。信号待ちでなんとか距離を詰めた\n　りもしたが、結局無理だった」",
-      "english": "“I ran. I managed to close the distance whenever it stopped at a red light, but in the end it was hopeless.”",
+      "english": "“I ran and ran. I’d gain a little ground at the red lights, but there was no way I could catch up.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3152,7 +3152,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「すでに体力は限界だった。走り続けていたからな」",
-      "english": "“I was already at the limit of my endurance. I'd been running nonstop.”",
+      "english": "“By then I was running on fumes. I hadn’t stopped running once.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3174,7 +3174,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「目覚めたのは夜、峠のような場所だった。\n　オレはそこにうち捨てられていた」",
-      "english": "“I woke up that night somewhere that looked like a mountain pass. I'd been dumped there.”",
+      "english": "“I woke up that night somewhere that looked like a mountain pass. I’d been dumped there.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3185,7 +3185,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「……危ない……危なすぎる」",
-      "english": "“...That's dangerous... Way too dangerous.”",
+      "english": "“...That’s dangerous... Way too dangerous.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3218,7 +3218,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「無一文で、峠を降りて場所を確認しここまで戻る\n　のに……三日かかった……」",
-      "english": "“I didn't have a cent. I came down from the pass, figured out where I was, and made my way back here... It took three days...”",
+      "english": "“Broke, not a yen to my name. By the time I’d walked down from the pass, figured out where I was and made it back here... three days had gone by...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3229,7 +3229,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「むしろよく三日で帰れたと」",
-      "english": "“Honestly, it's impressive that you made it back in only three days.”",
+      "english": "“I’m amazed you made it back in three days.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3262,7 +3262,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「腹がくちくなると、嵐のような感情が嘘のように\n　消え去ってしまった」",
-      "english": "“The minute my belly was full, the storm of feeling inside me vanished as if it had all been a lie.”",
+      "english": "“One full belly and that whole storm of feeling blew over. Like it was never there.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3273,7 +3273,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「あんた原付で死にかけたんだけど……\n　それって単に安堵、じゃなくて？」",
-      "english": "“You nearly died over a moped... Isn't that just relief?”",
+      "english": "“You nearly died over a moped... Isn’t that just relief?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3306,7 +3306,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　二人は遠い目をした。",
-      "english": "The two men gazed into the distance.",
+      "english": "They both gazed into the distance.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3317,7 +3317,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「わからない……」",
-      "english": "“I don't understand...”",
+      "english": "“I don’t understand...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3372,7 +3372,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　忍は重々しい口ぶりで、まるで世界の破滅に抗す\nる重要人物であるかのような峻厳な態度でもって、\n章二に告げた。",
-      "english": "With all the grave solemnity and stern bearing of a great man defying the end of the world, Shinobu told Shouji:",
+      "english": "Shinobu addressed him in grave tones, his bearing as stern as that of some great man standing between the world and its destruction.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3416,7 +3416,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「確かにな……」",
-      "english": "“You've got a point...”",
+      "english": "“You’ve got a point...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3427,7 +3427,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「……このままにはしておけねぇ。オレの金、オレ\n　の三日、オレの原付……そいつは絶対に取り戻す\n　べきものだからな」",
-      "english": "“...I can't let this stand. My money, my three days, my moped... I have to take back what's mine, every last bit of it.”",
+      "english": "“...I can’t let this stand. My money, my three days, my moped... I have to take back what’s mine, every last bit of it.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3438,7 +3438,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　野獣のような男の双眼が、ぎらぎらと輝きを取り\n戻していくのが笛子にもわかった。",
-      "english": "Even Fueko could see a beast's savage gleam returning to his eyes.",
+      "english": "Even Fueko could see a beast’s savage gleam returning to his eyes.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3449,7 +3449,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「世界を敵に回そうとも、原チャ返せって感じだな」",
-      "english": "“The whole world can turn against me—just give me back my damn moped.”",
+      "english": "“Even if I have to take on the whole damn world, all I gotta say is, give me back my moped.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3471,7 +3471,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「さすが章二だ」",
-      "english": "“That's Shouji for you.”",
+      "english": "“That’s Shouji for you.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3482,7 +3482,7 @@
       "speakerJa": "章二",
       "speakerEn": "Shouji",
       "japanese": "「こうしちゃいられねぇ……飯も食ったし、一旦知\n　り合いを当たって情報収集だ」",
-      "english": "“No time to sit around... I’ve eaten. First I’ll hit up some people I know for information.”",
+      "english": "“Can’t sit around here... Now that I’ve eaten, I’ll start by asking around. See what my contacts know.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3526,7 +3526,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「いやぁ、あんたアジテーターの才能あるわねー」",
-      "english": "“You'd make one hell of a rabble-rouser, you know.”",
+      "english": "“You’d make one hell of a rabble-rouser, you know.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3537,7 +3537,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「まさかあんな映画みたいなことしてるとは思わな\n　かったから……そこまで行くならと思って」",
-      "english": "“I had no idea he'd done anything straight out of a movie... Once he'd come that far, I figured he might as well keep going.”",
+      "english": "“I had no idea he was off doing things you only see in the movies... I figured if he’d gone that far...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3548,7 +3548,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「もう引き返せないわよね」",
-      "english": "“There's no turning back now.”",
+      "english": "“There’s no turning back now.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3559,7 +3559,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「もし返ってこなくても、十年後くらいにはいい思\n　い出になるはずだし」",
-      "english": "“Even if he never gets it back, ten years from now it should make a good memory.”",
+      "english": "“And even if he never gets it back, give it ten years and he’ll look back on this fondly.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -3581,7 +3581,7 @@
       "speakerJa": "笛子",
       "speakerEn": "Fueko",
       "japanese": "「さて、肉肉しいのがいなくなったところで、\n　ベノア茶おかわり」",
-      "english": "“Now that the big slab of man-meat is gone, another cup of Benoist.”",
+      "english": "“Well, now that the side of beef is gone, I’ll have another cup of Benoist.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

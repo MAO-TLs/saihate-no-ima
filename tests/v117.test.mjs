@@ -11,7 +11,7 @@ test('v1.1.7 projects exactly nine speaker labels and six structured lists',()=>
     const row=read(file).lines.find(r=>r.ref===c.ref);
     assert.equal(row[c.field],c.after);
     if(c.field==='speakerEn'){assert.equal(c.before,'Jean');assert.equal(c.after,'Gene');}
-    else {assert.equal(c.before.replace(/\s/g,''),c.after.replace(/\s/g,''));assert.equal(c.after.trim().split('\n').length,6);}
+    else {assert.equal(c.after.split('→').length,13);assert.equal(c.after.trim().split('\n').length,6);}
   }
 });
 test('v1.1.7 release metadata distinguishes repairs from unverified font appearance',()=>{
@@ -19,6 +19,6 @@ test('v1.1.7 release metadata distinguishes repairs from unverified font appeara
   assert.match(notes,/Update-v1\.1\.6\.cmd/);
   assert.match(notes,/Undo-v1\.1\.7-update\.cmd/);
   assert.match(notes,/distorted-letter appearance has not been confirmed fixed/);
-  assert.equal(read('index.json').version,'1.1.11');
-  assert.equal(read('concordance.json').version,'1.1.11');
+  assert.equal(read('index.json').version,'2.0.0');
+  assert.equal(read('concordance.json').version,'2.0.0');
 });

@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　周辺個体に対し無差別信号を発し、神経組織に対しダメージを与える。\n　局地戦などで敵歩兵部隊に対しての使用が想定されており、その意図として\nは敵内部に混乱と恐慌を引き起こすことであった。",
-      "english": "It broadcasts an indiscriminate signal to surrounding individuals, damaging their neural tissue. Envisioned for use against enemy infantry in local engagements, it was intended to sow confusion and panic within the opposing force.",
+      "english": "It sends out a signal that indiscriminately damages the neural tissue of those nearby. The idea was to sow confusion and panic in the enemy ranks, particularly among infantry in local engagements.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　基本的に人体へのクラッキングは、非常に難度が高いとされる。\n　生体が本来持つ情報防御力は極めて高いためだ。\n　よって広域に作用する本技術も、そう過大な期待がかけられていたわけでは\nない。",
-      "english": "Cracking the human body is generally considered extremely difficult. This is because the body's innate information defenses are exceptionally strong. Consequently, no great expectations were placed on this technology, despite its wide area of effect.",
+      "english": "Cracking the human body is generally considered extremely difficult, given the strength of a living organism’s innate information defenses. Expectations for this wide-area technique were therefore modest.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　冷静な思考力にわずかでも介入できれば、あとは物理的な制圧力で状況を変\nえることができる。\n　すなわち実働部隊との連携が強く意図されていた。",
-      "english": "If calm judgment could be impaired even slightly, physical suppression could then change the situation. It was therefore designed to operate in close coordination with field units.",
+      "english": "Even a slight impairment of the enemy’s ability to think clearly might give physical suppression a chance to turn the tide. Close coordination with field units was central to the design.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -66,7 +66,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　しかし中には、特異な資質により半径数十メートルの人間を廃人にしてしま\nうほどの静的エネルギーを持った能力者も存在した。",
-      "english": "A few operators, however, possessed unusual qualities and enough static energy to destroy the minds of everyone within a radius of several dozen meters.",
+      "english": "A few exceptionally gifted ability users, however, had enough static energy to leave everyone within a radius of several dozen meters a mental wreck.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -88,7 +88,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　専用の人員として、独自の精神構造と強度を持つよう育成された。\n　作用値６０以上という数字を鵜呑みにするなら、水準レベルの生体防御を突\nき抜けて対象を廃化に至らしめる力を秘めている。",
-      "english": "Raised specifically for this role, she was conditioned to possess a unique mental structure and strength. If the reported effect rating of sixty or higher is taken at face value, she had the power to punch through standard biological defenses and reduce a target to ruination.",
+      "english": "She was raised for this one task, with special training to give her a mental structure and strength all her own. If we take the reported effect rating of at least 60 at face value, she could breach standard biological defenses and leave the target’s mind in ruins.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -110,7 +110,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　基本的に情報の逆流は気にしなくとも良い。\n　無差別に放射するものであり、当然使用に際しては自らの危険は省みないこ\nとが求められる。",
-      "english": "Information blowback is not, in principle, a concern. The signal radiates indiscriminately, so naturally its operator is expected to show no regard for her own safety.",
+      "english": "As a rule, there’s no need to worry about information flowing back. The signal radiates in all directions without distinction. The operator is, of course, expected to disregard her own safety.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -121,7 +121,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　現実の兵器にある無反動砲と同様、使用と同時に位置が気取られる類の能力\nであるし、またそういうものと割り切って遮蔽空間が多い場所で運用するしか\nないのである。",
-      "english": "Like a recoilless rifle, the ability gives away its operator's position the moment it is used. That limitation simply has to be accepted, and the ability deployed where there is ample cover.",
+      "english": "Like a recoilless rifle, it gives away the operator’s position the instant she uses it. There’s nothing for it but to accept that fact and deploy her where there’s plenty of cover.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -132,7 +132,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　理想はジャングルなどの湿地帯か、建物内部。",
-      "english": "Ideal conditions are found in wetlands such as jungles, or inside buildings.",
+      "english": "Ideally, in wet terrain such as a jungle, or inside a building.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -143,7 +143,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　シャーリーを中心に放射された信号は、接触した個体に揺さぶりをかけ、信\n号配列を瞬時に組み替える。",
-      "english": "Signals radiated outward from Shirley destabilize every individual they contact and instantly rewrite that individual's signal sequence.",
+      "english": "The signal radiates from Shirley. It destabilizes each individual it reaches, instantly rearranging that individual’s signal sequence.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -154,7 +154,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そして廃化ないしは狂乱状態に陥らせると同時に、自らを新たな発信源と\nする。",
-      "english": "The victim is driven into a state of ruination or frenzy and simultaneously becomes a new source of transmission.",
+      "english": "In the same instant, the target’s mind is left in ruins or driven into a frenzy, and the target in turn begins broadcasting the signal.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -165,7 +165,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　対象が複数存在すれば、連鎖的に伝搬していく。\n　手順と能力次第で、効果範囲は最大１００メートル半径ほどにも達すること\nがある。",
-      "english": "When multiple targets are present, the effect spreads in a chain. Depending on the procedure and the operator's ability, its effective area may reach a radius of up to one hundred meters.",
+      "english": "With multiple targets, the effect spreads in a chain reaction. Depending on technique and ability, it can extend to a radius of roughly 100 meters.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -176,7 +176,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　しかし欠点があり、行使者自らもまたその影響範囲から逃れることはできな\nい。",
-      "english": "There is one drawback: the operator herself cannot escape the ability's area of effect.",
+      "english": "There is, however, a drawback. The operator herself is always within range.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -187,7 +187,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　特にシャーリー・磯下のそれは致死性レベルにあるため、行使と同時に自壊\nしてしまう可能性が高い。",
-      "english": "In Shirley Isoshita's case, the effect reaches lethal levels, making it highly likely that she will destroy herself the moment she uses it.",
+      "english": "In Shirley Isoshita’s case, the effect reaches lethal levels, making it highly likely that she will destroy herself the moment she uses it.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -220,7 +220,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そのように称されていた。",
-      "english": "Those were the names given to her.",
+      "english": "That was what they called her.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -231,7 +231,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　彼女に人格は必要ないとされ、封じ込め能力者の管理下で最低限の教育のみ\nを受けた。",
-      "english": "A personality was considered unnecessary. Under the supervision of a containment wielder, she received only the bare minimum of education.",
+      "english": "She was deemed to have no need of a personality. A containment wielder supervised what little education she received.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -264,7 +264,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　減速処置を施され、以降はお膝元である国立微生物資源研究所に実験用献体\nとして引き取られる。",
-      "english": "She underwent deceleration treatment and was subsequently taken in by the National Institute of Microbial Resources as an experimental subject.",
+      "english": "After deceleration treatment she was returned to home base, the National Institute of Microbial Resources, for use as an experimental specimen.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -297,7 +297,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　……………………。",
-      "english": "……………………",
+      "english": "........................",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -330,7 +330,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　よって作戦は志願者を募って実施された。\n　同作戦に従事した、南レイの言葉。",
-      "english": "The operation was therefore carried out using volunteers. Rei Minami, who took part in the operation, had this to say.",
+      "english": "The operation was therefore staffed by volunteers. In the words of one participant, Rei Minami:",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -341,7 +341,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……牽制目的だった、と言われればそうだな。\n　殺すつもりはなかった。\n　個人的には貴宮には外部にいて欲しかった時期だ」",
-      "english": "“…If you call it a deterrent, then yes, I suppose it was. We weren't trying to kill him. Personally, at that point I wanted Atemiya to stay outside.”",
+      "english": "“...Well, if you mean we wanted to keep him in check, yes. We didn’t intend to kill him. Personally, I wanted Atemiya on the outside back then.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -352,7 +352,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「内部もいろいろと錯綜していたし、物理的に貴宮\n　が殺害されてしまう可能性だってある。だから手\n　勢だけを連れていく予定だった」",
-      "english": "“Things inside were tangled enough already, and there was a chance Atemiya might be killed outright. That’s why I planned to take only my own people with me.”",
+      "english": "“Things were complicated enough on the inside. There was a real chance someone would kill Atemiya outright. So I planned to take only my own people.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -363,7 +363,7 @@
       "speakerJa": "南",
       "speakerEn": "Minami",
       "japanese": "「……しかし、一部にこちらの意図を越えた意志が\n　介入してきて、それでシャーリーが投入された。\n　彼女はもともと灰野の子飼いだったからな」",
-      "english": "“…But another will imposed itself on part of the operation, exceeding anything we intended, and Shirley was deployed as a result. She was Haino's creature to begin with.”",
+      "english": "“...But somewhere along the line somebody else’s will came into play, and things went further than we intended. That’s how Shirley got sent in. She’d always been Haino’s protégé.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -374,7 +374,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　※書類化の必要がある場合、後半削除を推奨",
-      "english": "* If this must be put on paper, deletion of the latter half is recommended.",
+      "english": "* If a written record is required, we recommend deleting the latter half.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -407,7 +407,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そればかりか阻害効果があるため、森はある種の\n空白……現象が否定された土地になっている。",
-      "english": "Worse, it has an inhibitory effect, making the forest a kind of blank—a land where phenomena are negated.",
+      "english": "In fact, the pollen actively inhibits them. The forest is thus a kind of blank... a land where phenomena are negated.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -418,7 +418,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ただ花粉は中心部にある樹齢数千年の大木から発\nせられており、外側に行くに従い阻害効果は薄れる。\n　作戦の実施は可能だった。",
-      "english": "The pollen, however, is released by a tree thousands of years old at the forest's center, and its inhibitory effect weakens toward the outskirts. That made the operation feasible.",
+      "english": "The pollen, however, is released by a tree thousands of years old at the forest’s center, and its inhibitory effect weakens toward the outskirts. That made the operation feasible.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -440,7 +440,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　貴宮忍が死亡することで得をする誰かの意図で。\n　果たして彼女は忍と出会った。\n　そして無効化。",
-      "english": "At the behest of someone who stood to gain from Shinobu Atemiya's death. She did encounter Shinobu. And was neutralized.",
+      "english": "At the behest of someone who stood to gain from Shinobu Atemiya’s death. Sure enough, she encountered Shinobu. Neutralized.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -462,7 +462,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「森もあの人の味方っシタ、無理っス」",
-      "english": "“Even the forest was on his side, yessir. No chance.”",
+      "english": "“Even the forest was on his side, sir. No way I could pull it off.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -473,7 +473,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　体育会系だったと言われる。\n　刷り込まれたセイフティを解除したため、シャー\nリーの学習機能が復活。",
-      "english": "She was said to be the gung-ho athletic type. Removing her implanted safety restored Shirley's learning function to working order.",
+      "english": "They say she was the gung-ho athletic type. Once the safety imprinted on her was disengaged, Shirley’s learning function came back online.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -484,7 +484,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　今まで蓄積されるだけだった情報群が、脳内で急\n速に連結。",
-      "english": "The information that had previously done nothing but accumulate began rapidly forming connections inside her brain.",
+      "english": "Information that had simply been piling up in her brain rapidly began to interconnect.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -495,7 +495,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　モンゴメリ著『赤毛のアン』を熟読。\n　そして唾棄。",
-      "english": "She pored over L. M. Montgomery's Anne of Green Gables. Then rejected it with disgust.",
+      "english": "She read L. M. Montgomery’s Anne of Green Gables closely. Then dismissed it with contempt.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -517,7 +517,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　例の国微研接収事件の際、防衛施設庁第二施設部\nからの出向人員・灰野耕一郎は死体となって発見さ\nれた。",
-      "english": "During the aforementioned seizure of the National Institute of Microbial Resources, Kouichirou Haino—seconded from the Second Facilities Department of the Defense Facilities Administration Agency—was found dead.",
+      "english": "During the seizure of the National Institute of Microbial Resources mentioned earlier, Kouichirou Haino, on assignment from the Second Facilities Department of the Defense Facilities Administration Agency, was found dead.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -528,7 +528,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　殺害者は不明。\n　解剖の結果、脳内の神経組織群の６０％以上の死\n滅が確認。",
-      "english": "His killer is unknown. An autopsy found that more than sixty percent of the neural tissue in his brain had died.",
+      "english": "Killer unknown. An autopsy confirmed that at least 60 percent of the neural tissue in his brain was dead.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -539,7 +539,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　生体防御力からの逆算から、作用値７５０以上の\n能力者による投射攻撃ではないかと推測。",
-      "english": "Calculations based on his biological defenses suggest a projection attack by an operator with an effect rating of at least 750.",
+      "english": "Working backward from his biological defenses suggests a possible projection attack by an ability user with an effect rating of at least 750.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -572,7 +572,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　灰野の身辺にはもともと、不透明な部分が多かっ\nた。",
-      "english": "Much of Haino's background had always been obscure.",
+      "english": "Much of Haino’s background had always been obscure.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -583,7 +583,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　後の調査では、西側諸国などの外国勢と結びつい\nていたのではないかとも囁かれる。",
-      "english": "Later investigations gave rise to rumors that he had ties to foreign powers, including the Western nations.",
+      "english": "In the wake of later investigations there was talk of possible ties to foreign powers, the Western nations among them.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -594,7 +594,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そして襲撃自体を手引した張本人であるとも。\n　実際、その手は長く多方面に伸びていた。",
-      "english": "It was also whispered that he had masterminded the attack itself. His reach did, in fact, extend far and wide.",
+      "english": "Even that he’d been the very one to help arrange the attack. His reach did, in fact, extend far and wide.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -649,7 +649,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　灰野は貴宮忍と同様、《王》としての資質を見い\nだされたひとりだった―――",
-      "english": "Like Shinobu Atemiya, Haino was one of those identified as possessing the makings of a ‘King’—",
+      "english": "Like Shinobu Atemiya, Haino had been singled out as having the makings of a ‘King’—",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -682,7 +682,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「平和ですよね、チクショウ！」",
-      "english": "“Sure is peaceful, goddammit!”",
+      "english": "“It sure is peaceful, damn it!”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -693,7 +693,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「……何が不満なんだ」",
-      "english": "“…And what are you so unhappy about?”",
+      "english": "“...And what are you so unhappy about?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -704,7 +704,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「組織改革とかで暇です」",
-      "english": "“This whole reorganization has left me with nothing to do.”",
+      "english": "“They’re reorganizing or something, so I’ve got nothing to do.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -715,7 +715,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「ほっとけばいいよ、あんなのは。\n　遅すぎたくらいだ」",
-      "english": "“Just leave that stuff alone. It was overdue, if anything.”",
+      "english": "“Oh, let them. It’s about time.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -726,7 +726,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「……何かご存じで？」",
-      "english": "“…You know something about it?”",
+      "english": "“...You know something about it?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -737,7 +737,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「その気になれば」",
-      "english": "“If I wanted to.”",
+      "english": "“I could if I wanted to.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -748,7 +748,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「灰野さん死んじゃったんですね」",
-      "english": "“So Mr. Haino's dead.”",
+      "english": "“So Mr. Haino’s dead.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -781,7 +781,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「そんなものだよ」",
-      "english": "“That's how it goes.”",
+      "english": "“That’s how it goes.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -792,7 +792,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「それより、いい天気に、いい風だよ」",
-      "english": "“More importantly, it's a beautiful day. Beautiful breeze, too.”",
+      "english": "“Anyway, nice day, isn’t it? Nice breeze, too.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -814,7 +814,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「……王様って何人生き残ってるんですか？」",
-      "english": "“…How many Kings are still alive?”",
+      "english": "“...How many Kings are still alive?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -836,7 +836,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「なんか、それは登録だけの話であって、実際は何\n　人か生き残ってるって噂がありましてですね」",
-      "english": "“I heard that's only what's in the registry, though. Rumor is a few others made it.”",
+      "english": "“Well, see, I hear that’s just what the registry says. Word is a few others actually survived.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -858,7 +858,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「灰野さんがそのひとりだった、という噂も」",
-      "english": "“There's even a rumor Mr. Haino was one of them.”",
+      "english": "“And there’s this rumor Mr. Haino was one of them.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -891,7 +891,7 @@
       "speakerJa": "シャーリー",
       "speakerEn": "Shirley",
       "japanese": "「実際のトコ、どうなんです？」",
-      "english": "“So what's the real story?”",
+      "english": "“So what’s the real story?”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -902,7 +902,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「うん。みんな生きてるよ」",
-      "english": "“Yeah. They're all alive.”",
+      "english": "“Yeah. They’re all alive.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -924,7 +924,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「情報だけになって、ね。\n　灰野って人は、それがいやだったんだろうな」",
-      "english": "“As information, anyway. This Haino man probably didn’t like the idea.”",
+      "english": "“Just as information, though. I guess this Haino guy didn’t like the idea.”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -935,7 +935,7 @@
       "speakerJa": "忍",
       "speakerEn": "Shinobu",
       "japanese": "「僕に偏在化されることが……」",
-      "english": "“The thought of being distributed by me…”",
+      "english": "“Of being everywhere at once, all through me...”",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

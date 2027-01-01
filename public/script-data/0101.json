@@ -17,7 +17,7 @@
           "start": 10,
           "end": 29,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 6,
           "end": 11,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -36,7 +36,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　通常、ＵＳＥＲは一個の端末として機能することが要求されるため、平均的な\nスペックに安定するよう育成される。\n　優秀な者などは加速処置を施されクラスアップすることもあるが、クラスＢま\nで含めれば結構な数とはいえ、あくまで例外的処置と言える。",
-      "english": "USERs are ordinarily expected to function as individual terminals and are therefore trained to maintain average specifications. Exceptional individuals may receive acceleration treatment and move up a class. Although their numbers are substantial if Class B is included, such treatment remains exceptional.",
+      "english": "A USER normally functions as a single terminal. Training therefore aims to keep performance steady at the average level. Outstanding USERs may undergo acceleration treatment and move up a class. Count Class B and that’s a substantial number of USERs, but the treatment is still the exception.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　本クラスに属する現象行使者は、最初から一定の目的をもって機能強化が施さ\nれる。　端末としてではなく、現場レベルで有用な現象力（実行＆制圧力）を発\n揮することが期待されるのである。",
-      "english": "Phenomenon operators in this class undergo functional enhancement for a specific purpose from the outset. Rather than act as terminals, they are expected to wield phenomenal power that is useful in the field—execution and suppression capability.",
+      "english": "In this class, enhancement serves a specific purpose from the outset. What the organization expects of these phenomenon operators is not that they serve as terminals, but that they exercise phenomenal power in the field: execution and suppression capability.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　そのためこのクラスの子供は、クラスＡ～Ｂなどと同様の兵役・訓練義務を有\nする。",
-      "english": "Children in this class are therefore subject to the same military-service and training obligations as those in Classes A through B.",
+      "english": "Children in this class thus have the same obligations to train and serve in the military as those in Classes A through B.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ただし加速処置は施されないことが多く、他のクラスに比べてスペックは劣る\nことが多い。",
-      "english": "They often receive no acceleration treatment, however, and their specifications are frequently inferior to those of other classes.",
+      "english": "Many, however, receive no acceleration treatment, and their specifications often fall short of those of other classes.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },

@@ -17,7 +17,7 @@
           "start": 11,
           "end": 30,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ],
       "japaneseHyperlinks": [
@@ -25,7 +25,7 @@
           "start": 7,
           "end": 12,
           "targetRef": "saihate:hyperlinks:0137:000009",
-          "preview": "In the past, they were also called psychics, PSI users, espers, and other names. They are people cap"
+          "preview": "Once known variously as psychics, PSI users, espers and the like. These are people who can bring about what are commonly called paranormal phenomena."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　特に優秀な者には、酵素を操り、蛋白・核酸・ビタミン・ホルモン等を抽出な\nらびに生産し、代謝に干渉する、ある種の生体ラボラトリーが実装される。\n　莫大な化学物質によって脳機能を増強することで、現象力は成立する。",
-      "english": "The most exceptional individuals have a kind of biological laboratory installed in them—one capable of manipulating enzymes and extracting or producing proteins, nucleic acids, vitamins, hormones, and other substances, thereby interfering with metabolism. Phenomenal power is realized by using vast quantities of chemicals to enhance brain function.",
+      "english": "The most gifted have a kind of biological laboratory installed in them. It can manipulate enzymes, extract and produce proteins, nucleic acids, vitamins, hormones and other substances, and thus intervene in metabolism. Phenomenal power arises from the use of vast quantities of chemicals to enhance brain function.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -58,7 +58,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　クラスＡ＋……アクセラレイテッド・チルドレンとは、このラボ能力とニュー\nロン間の神経伝達速度を加速することで、人為的にスペックを引き上げられた最\n上級能力者たちである。",
-      "english": "Class A+—the Accelerated Children—are top-tier ability users whose capabilities have been artificially enhanced through this laboratory function and the acceleration of neural transmission between neurons.",
+      "english": "Class A+—the Accelerated Children—are top-tier ability users whose performance has been artificially enhanced by speeding up both the work of this laboratory and neural transmission between neurons.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -69,7 +69,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　全ての能力が底上げされた、単体の人類としての到達点……岬に立つ者と言え\nる。",
-      "english": "With every ability enhanced, they represent the furthest point an individual human can reach—those who stand on the cape.",
+      "english": "With every ability raised to a higher level, they mark the furthest point an individual human can reach... those who stand at the tip of the cape, one might say.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }

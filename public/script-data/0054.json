@@ -11,11 +11,11 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　フランスの作曲家・エリック・サティの代表作。\n　１８８６年作曲。\n　三拍子による三曲によって構成され、当時サティが熱中していたグレゴリオ\n聖歌の影響が強く、旋律には神秘的なタッチがある。",
-      "english": "A signature work by the French composer Erik Satie. Composed in 1886. It consists of three pieces in triple meter, strongly influenced by the Gregorian chant that fascinated Satie at the time. Its melodies have a mystical quality.",
+      "english": "One of French composer Erik Satie’s best-known works. Composed in 1886. Three pieces in triple meter. The strong influence of Gregorian chant, a passion of his at the time, lends the melodies a mystical touch.",
       "hyperlinks": [
         {
-          "start": 45,
-          "end": 50,
+          "start": 28,
+          "end": 33,
           "targetRef": "saihate:hyperlinks:0037:000010",
           "preview": "Erik Satie—1866–1925"
         }
@@ -25,7 +25,7 @@
           "start": 15,
           "end": 18,
           "targetRef": "saihate:hyperlinks:0037:000010",
-          "preview": "Erik Satie— 1866–1925"
+          "preview": "Erik Satie—1866–1925"
         }
       ]
     }

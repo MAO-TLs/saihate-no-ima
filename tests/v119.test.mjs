@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 const read=f=>JSON.parse(readFileSync(new URL('../public/script-data/'+f,import.meta.url)));
 const changes=JSON.parse(readFileSync(new URL('./fixtures/v119.json',import.meta.url)));
-test('v1.1.9 projects39 approved textual corrections and their search records',()=>{
+test('v1.1.9 projects 39 approved textual corrections and their search records',()=>{
  const concordance=read('concordance.json').routes.flatMap(r=>r.scripts.flatMap(s=>s.lines));
  assert.equal(changes.filter(c=>c.field==='english').length,39);
  for(const c of changes){
@@ -11,8 +11,8 @@ test('v1.1.9 projects39 approved textual corrections and their search records',(
   assert.deepEqual(row[c.field],c.after);
   assert.deepEqual(concordance.find(r=>r[0]===c.ref)[{english:5,hyperlinks:10}[c.field]],c.after);
  }
- assert.equal(read('index.json').version,'1.1.11');
- assert.equal(read('concordance.json').version,'1.1.11');
+ assert.equal(read('index.json').version,'2.0.0');
+ assert.equal(read('concordance.json').version,'2.0.0');
 });
 test('v1.1.9 relocated reader hyperlink retains its phrase and destination',()=>{
  const c=changes.find(c=>c.field==='hyperlinks');

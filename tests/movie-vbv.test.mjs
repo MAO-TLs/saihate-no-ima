@@ -11,10 +11,10 @@ test('movie header repair, receipt binding, rollback and restoration', () => {
   assert.equal(result.status, 0, result.stdout + result.stderr);
 });
 
-test('movie-only release retains the script version and credits the contributor', () => {
+test('movie repair remains credited alongside the revised reader and credits the contributor', () => {
   const release = readFileSync(new URL('../app/page.tsx', import.meta.url), 'utf8');
-  assert.match(release, /releases\/download\/v1\.1\.12\/saihate-no-ima-v1\.1\.12\.zip/);
+  assert.match(release, /releases\/download\/v2\.0\.0\/saihate-no-ima-v2\.0\.0\.zip/);
   assert.match(release, /desidia-cyber/);
   assert.match(release, /scrolling-text twitch is separate/);
-  assert.match(readFileSync(new URL('../app/script/page.tsx', import.meta.url), 'utf8'), /Script version v1\.1\.11/);
+  assert.match(readFileSync(new URL('../app/script/page.tsx', import.meta.url), 'utf8'), /Script version v\{version\}/);
 });

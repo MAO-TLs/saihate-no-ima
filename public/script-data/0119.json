@@ -11,7 +11,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　ここで用いられているドメインという単語は、本来的には領域や領土を示す言\n葉である。",
-      "english": "The word “domain,” as used here, originally denotes a region or territory.",
+      "english": "The word “domain” originally meant a region or territory.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -22,7 +22,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　\n　インターネット上のネットワークに付される識別子としてのドメイン（或いは\nドメイン・ネーム）とは異なり、有機ネットワークでは単純に本来の意味に近い\n形で用いられている。",
-      "english": "Unlike a domain—or domain name—used to identify a network on the internet, the Organic Network uses the word in something close to its original sense.",
+      "english": "On the internet, a domain, or domain name, identifies a network. On the Organic Network, the word is used in much the same sense as it was originally.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -33,7 +33,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　物理ネットとの用語の重複については、ＵＳＥＲ群の意識的なものとされてい\nる。\n　彼らの総意として、二つのネットでは似たような言葉の使い方が（自覚的に）\nされている。",
-      "english": "The overlap with terminology from the physical net is considered deliberate on the part of USERs. By collective agreement, they consciously use similar language for both networks.",
+      "english": "The overlap in terminology with the physical net is thought to be deliberate. By common consent, USERs make a conscious effort to use similar terms on both networks.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     },
@@ -44,7 +44,7 @@
       "speakerJa": "",
       "speakerEn": "",
       "japanese": "　なお、有機ネット上のＩＰアドレスは識別番号ではなく『識別概念』である。\n　\n　よってＤＮＳシステムに該当するものは存在しない。簡素化されているといっ\nてもいいだろう。",
-      "english": "An IP address on the Organic Net, moreover, is not an identification number but an “identifying concept.”  There is therefore no equivalent of the DNS system. One might call it a simplification.",
+      "english": "An IP address on the Organic Net, incidentally, is not an identification number but an “identifying concept.” There is thus no equivalent of DNS. A simplification, one might say.",
       "hyperlinks": [],
       "japaneseHyperlinks": []
     }
